@@ -114,9 +114,9 @@ function main()
 --		tbDailog:AddOptEntry("Đổi thưởng hoạt động tháng 10", Event201010.ShowDialog, {Event201010}) 	
 --	end
 	
-	if IsIPBonus() then
-		tbDailog:AddOptEntry("Hỗ trợ cho máy sử dụng CSM", IpBonus)
-	end
+-- [stripped post-SHXT] 	if IsIPBonus() then
+-- [stripped post-SHXT] 		tbDailog:AddOptEntry("Hỗ trợ cho máy sử dụng CSM", IpBonus)
+-- [stripped post-SHXT] 	end
 	
 	--tinhpn 20100817: Online Award
 --	if (OnlineAward_StartDate() ~= 0 and OnlineAward_Check_TransferLife() ~= 0) then
@@ -128,18 +128,18 @@ function main()
 	if (ncity >= 1 and ncity <= 7 and nCurMapID == TB_MAINCITY_CITYWAR_T[ncity][2]) then
 		tbDailog:AddOptEntry("Nhận phần thưởng dành cho Thái Thú", maincity_award_entry)	
 	end
-	if tbJILIWanJia0908:IsActDate() then
-		tbDailog:AddOptEntry("Hoạt động kích tân thủ", tbJILIWanJia0908.DailogMain, {tbJILIWanJia0908} )
-	end
+-- [stripped post-SHXT] 	if tbJILIWanJia0908:IsActDate() then
+-- [stripped post-SHXT] 		tbDailog:AddOptEntry("Hoạt động kích tân thủ", tbJILIWanJia0908.DailogMain, {tbJILIWanJia0908} )
+-- [stripped post-SHXT] 	end
 		
 		
-	if FreedomEvent2010:IsActive1() == 1 then
-		tbDailog:AddOptEntry("Đạo cụ tấm áo chiến sỹ", FreedomEvent2010.LiGuanEventItemDlg, {FreedomEvent2010}) 	
-	end
+-- [stripped post-SHXT] 	if FreedomEvent2010:IsActive1() == 1 then
+-- [stripped post-SHXT] 		tbDailog:AddOptEntry("Đạo cụ tấm áo chiến sỹ", FreedomEvent2010.LiGuanEventItemDlg, {FreedomEvent2010}) 	
+-- [stripped post-SHXT] 	end
 	
-	if tbRefiningIron:CheckCondition() == 1 then
-		tbDailog:AddOptEntry("Hoạt động tôi luyện thép", tbRefiningIron.NpcTalk, {tbRefiningIron}) 	
-	end
+-- [stripped post-SHXT] 	if tbRefiningIron:CheckCondition() == 1 then
+-- [stripped post-SHXT] 		tbDailog:AddOptEntry("Hoạt động tôi luyện thép", tbRefiningIron.NpcTalk, {tbRefiningIron}) 	
+-- [stripped post-SHXT] 	end
 	
 	tbDailog:Show()
 end
