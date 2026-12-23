@@ -1085,3 +1085,4 @@ Da thỏ	6	1	1080	\spr\item\questkey\taskobj111.spr	351	1	1	Dùng may y phục r
 Lệnh bài chiêu hoán	6	1	1081	\spr\item\questkey\taskobj126.spr	41	1	1	Lập tức gọi các cao thủ quây xung quanh bảo vệ mình		100	1	0	\script\item\callbosstoken.lua	0	1	1	1	0
 Hồi thành phù (nhỏ) 	6	1	1082	\spr\item\special\Obj_TownPortal.spr	38	1	1	Sử dụng lập tức trở về thành trấn. Sử dụng tối đa 100 lần		100	1	0	\script\item\townportal_s.lua	0	1	1	0	1
 Hồi thành phù (lớn) 	6	1	1083	\spr\item\special\Obj_TownPortal.spr	38	1	1	Sử dụng lập tức trở về thành trấn. Sử dụng tối đa 1000 lần		100	1	0	\script\item\townportal_l.lua	0	1	1	0	1
+Thần Hành Phù	6	1	1266	\spr\item\special\Obj_TownPortal_l.spr	38	1	1	Thần Hành Thuật, làm cho đại hiệp đi bất cứ thành thị thôn trấn chỉ định nào		100	1	0	\script\item\ib\shenxingfu.lua	0	1	1	0	1
