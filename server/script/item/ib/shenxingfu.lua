@@ -44,7 +44,7 @@ function main(sel)
 		return 1
 	end;
 
-	local tbOpt = {"Có thể thiết lập điểm hồi sinh, và cũng có thể di chuyển đến một nơi thành thị, thị trấn, nào đó được chỉ định."}
+	local tbOpt = {"Có thể thiết lập điểm hồi sinh, và cũng có thể di chuyển đến một nơi thành thị, thị trấn,... nào đó được chỉ định."}
 		tinsert(tbOpt, "Rời khỏi./no")
 		tinsert(tbOpt, "Thiết đặt điểm hồi sinh, lần sau nếu đại hiệp sử dụng thổ địa phù sẽ đến nơi này/set_backpos")
 		tinsert(tbOpt, "Sử dụng thuật thần hành có thể đưa đại hiệp đến thành thị thôn trấn chỉ định/gototown")
