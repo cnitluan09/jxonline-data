@@ -7,11 +7,11 @@ CurWharf = 5;
 Include("\\script\\global\\station.lua")
 
 function main(sel)
-	--if (GetLevel() >= 5) then		--等级达到五级
-	--	Say("Ta có biệt hiệu là 'Lãng Lý Bạch Điều', ba đời đều sống dựa vào sông nước! Khắp Ba Lăng huyện này không có ai là đối thủ! Khách quan muốn đi đâu!", 2, "Ngồi thuyền/WharfFun", "Không ngồi/OnCancel")
-	--else		
-	--	Talk(1,"","Bên ngoài loạn lạc, xem ngươi trói gà không chặt! Ra ngoài thôn ta e không giữ được mạng đâu!")
-	--end
+	if (GetLevel() >= 5) then		--等级达到五级
+		Say("Ta có biệt hiệu là 'Lãng Lý Bạch Điều', ba đời đều sống dựa vào sông nước! Khắp Ba Lăng huyện này không có ai là đối thủ! Khách quan muốn đi đâu!", 2, "Ngồi thuyền/WharfFun", "Không ngồi/OnCancel")
+	else		
+		Talk(1,"","Bên ngoài loạn lạc, xem ngươi trói gà không chặt! Ra ngoài thôn ta e không giữ được mạng đâu!")
+	end
 end;
 
 function  OnCancel()
