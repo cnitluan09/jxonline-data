@@ -1,0 +1,21 @@
+﻿TextID	When	Where	Who	Why1	Why2	What
+8001	hôm kia	Thành Đô Phủ 	tên gọi Mã Viên ngoại	khi trên đường qua Hi Xuân Viện	phát hiện ra mình	không nhìn thấy nữa
+8002	hôm qua	Phượng Tường Phủ 	tên gọi Từ Chuyên Viên	lúc uống rượu tiệm rượu	phát giác mình	mất tích rồi!
+8003	3 ngày trước	Đại Lý	tên gọi Lý Đại Chủy	khi ở ngoài thành	n	bị lấy trộm
+8004	4 ngày trước	Biện Kinh Phủ 	tên gọi Chu Đức Phúc	Lúc từ Hi Hồng Viện đi ra	n	n
+8005	5 ngày trước	Tương Dương Phủ 	tự xưng là Lục Tú Tài	lúc từ Hi Phương Viện ra	n	n
+8006	1 tháng trước	Dương Châu Phủ 	tự xưng là Liêu Tướng Quân	Sau khi lập tức quẳng xuống đất	n	n
+8007	hai tháng trước	Lâm An Phủ 	xưng là Võ Lâm Truyền Nhân	sau khi vừa ngủ dậy	n	n
+8008	3 tháng trước	Long Môn trấn	tự xưng là Đệ tử Thiên Vương 	sau khi say rượu tỉnh lại	n	n
+8009	n	Vĩnh Lạc trấn	xưng là đệ tử Võ Đang 	buổi tối sau khi từ Y Y lầu đi ra	n	n
+8010	n	Long Tuyền thôn	xưng là Độc Cô Đao	buổi tối sau khi từ Hối Xuân Lầu đi ra	n	n
+8011	n	Thạch Cổ trấn	xưng là Chưởng Môn Đường Môn	n	n	n
+8012	n	Đạo Hương thôn	Xưng là Chưởng môn Võ Đang	n	n	n
+8013	n	Chu Tiên trấn	Tự xưng là Đại Đệ Tử Côn Lôn Phái	n	n	n
+8014	n	Giang Tân Thôn	tự xưng là chồng của Bang chủ Thiên Vương Bang	n	n	n
+8015	n	Ba Lăng huyện	Tự xưng là Hoàn Nhan Bất Liệt	n	n	n
+8016	n	Nam Nhạc trấn	Tự xưng là Tây Phương Cầu Bại	n	n	n
+8017	n	n	Tự xưng là Nam Cung Phi Tiên	n	n	n
+8018	n	n	tự xưng là Phó Chưởng Môn Dường Môn	n	n	n
+8019	n	n	tự xưng là giáo đầu Thiên Nhẫn Giáo	n	n	n
+8020	n	n	tự xưng là Cô Độc Trường Thương	n	n	n

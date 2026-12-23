@@ -1,0 +1,33 @@
+﻿
+function add462()
+		level = random(2,10);
+		AddSkillState(462, level, 0, 12 )	--增加玩家血量
+		Msg2Player("<#> Bạn nhận được <color=0xB5FDD7> hồi phục sinh lực trong nửa giây"..(level*500).."<#> điểm")	
+end
+
+function add464()
+		level = random(1,10);
+		AddSkillState(464, level, 0, 540 )	--增加玩家血量持续恢复
+		Msg2Player("<#> Bạn nhận được <color=0xB5FDD7> 30 giây hồi phục sinh lực, hồi phục mỗi nửa giây"..(level*100).."<#> điểm")	
+end
+
+function add488()
+		level = random(10,20);
+		AddSkillState(488, level, 0, 540 )	--增加玩家血量上限
+		Msg2Player("<#> Bạn nhận được <color=0xB5FDD7> mức sinh lực 30 giây tăng:"..(level*100).."<#> điểm")	
+end
+
+Tab={add462,add464,add488}
+
+function IsPickable( nItemIndex, nPlayerIndex )
+	return 1;
+end
+
+function PickUp( nItemIndex, nPlayerIndex )
+	if( IsMyItem( nItemIndex ) ) then
+		i = random(getn(Tab))
+		Tab[i]();
+		return 0;	-- 删除物品
+	end
+end
+

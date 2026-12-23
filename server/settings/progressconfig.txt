@@ -1,0 +1,24 @@
+﻿Id	Title	Time	EVENT_MOVE	EVENT_ATTACK	EVENT_SITE	EVENT_RIDE	EVENT_USEITEM	EVENT_ARRANGEITEM	EVENT_DROPITEM	EVENT_CHANGEEQUIP	EVENT_TRADE	EVENT_CHANGEFIGHTSTATE	EVENT_ATTACKED	EVENT_DEATH	EVENT_REVIVE	EVENT_BUYITEM	EVENT_SELLITEM	EVENT_TALK	comment
+1	Đang thu thập	3	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Quả Huy Hoàng
+2	Đang thu thập	8	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Quả Hoàng Kim
+3	Đang thu thập	2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Quả Huy Hoàng
+4	Đang nhặt	2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Hộp bánh chưng
+5	Đang mở	10	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Mở thuốc
+6	Bắt đầu lấy nước...	8	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Tiết trồng cây 2011, lấy nước
+7	Đang thu thập	5	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Bụi Hoa Lan Rừng
+8	Đang ăn...	3	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Thỏ 
+9	Đang trị liệu	5	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Nhiệm vụ cấp 150 Cái Bang
+10	Đang lãnh ngộ	5	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Độ tu luyện kỹ năng cấp 150
+11	Đang mở	6	1	0	1	1	0	0	0	0	0	0	0	1	1	0	0	0	Rương Thiên Chi
+12	Đang mở	0	1	0	1	1	0	0	0	0	0	0	0	1	1	0	0	0	Bao Hỗn Nguyên Linh Lộ
+13	Đang nhặt	3	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Thu thập 3 giây
+14	Đang thăng cấp	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2 giây thăng cấp
+15	Đang nhặt	5	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Kim tiền vô số
+16	Đang mở 	5	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	烟花爆竹
+17	Đang thao tác 	5	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	烟花爆竹
+18	Đang câu cá...	1.5	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Câu cá
+19	Đang đào...	2	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Đào bảo vật
+20	Đang đào giun...	5	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Câu cá
+21	Đang câu cá...	5	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Câu cá
+22	Đang bủa lưới...	3	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	Câu cá
+1000	Đang thu hoạch	5	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	hoạt động thu thập Ngôi Sao Hạnh Phúc

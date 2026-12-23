@@ -1,0 +1,10 @@
+﻿TableId	AwardName	LuaBuff	Count	Rate	AwardId	ActivityId
+7	Túi Huyền Tinh Bổ Thiên	"return {szName=\"玄晶补天包\",tbProp={6,1,1621,1,0,0},}"	1	3	41	
+7	Hoàng Trang Tu Phục Tinh Thạch	"return {szName=\"黄金装修复晶石\",tbProp={6,1,1170,1,0,0},}"	1	7	42	
+7	Tử Trang Tu Phục Tinh Thạch	"return {szName=\"紫装修复晶石\",tbProp={6,1,1169,1,0,0},}"	1	10	43	
+7	Đại Bạch Câu hoàn (Kỹ năng) 	"return {szName=\"技能大白驹丸\",tbProp={6,1,977,1,0,0},}"	2	10	44	
+7	Đại Bạch Câu hoàn	"return {szName=\"大白驹丸\",tbProp={6,1,130,1,0,0},}"	2	10	45	
+7	Tiên Thảo Lộ đặc biệt	"return {szName=\"特效仙草露\",tbProp={6,1,1181,1,0,0},nExpiredTime=10080,}"	1	12	46	
+7	Thổ địa phù (sử dụng vô hạn) 	"return {szName=\"回城符（无限使用）\",tbProp={6,1,438,1,0,0},nExpiredTime=10080,}"	1	13	47	
+7	Phúc Duyên Lộ (Đại) 	"return {szName=\"福缘露（大）\",tbProp={6,1,124,1,0,0},}"	2	15	48	
+7	kinh nghiệm 	"return {nExp=1}"	1000000	20	49	

@@ -1,0 +1,11 @@
+﻿TASK_ID_FIRST	TASK_ID_LAST	TASK_NAME	SYNC_FLAG	TASK_DESCRIBE
+ID bắt đầu?ID chiếm dụng không liên tục, hãy xóa trắng dòng) 	ID kết thúc	Tên nhiệm vụ 	0: không đồng bộ, 1: đồng bộ với client	Miêu tả nhiệm vụ 
+1002		Phần thưởng mục tiêu tuần		
+1003		Phần thưởng cá nhân mục tiêu tuần		
+1004		Điểm cống hiến mục tiêu cá nhân tuần trước		
+1005		Phần thưởng cá nhân tuần trước		
+1006		Mức độ hoàn thành mục tiêu tuần trước	1	
+1007		Thời gian thăng cấp đẳng cấp sử dụng lần trước (số ngày)		
+1043	1044	Hoạt động Phong Hỏa Anh Hùng Lệnh		
+1046		剔除帮会成员的计数		
+1047		剔除帮会成员的计数日期		

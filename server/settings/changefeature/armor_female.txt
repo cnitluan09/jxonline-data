@@ -1,0 +1,28 @@
+﻿Name	Feature	Price
+Đường Môn	59	50
+Ngũ Độc	58	50
+Cái Bang	60	50
+Thiên Nhẫn	61	50
+Võ Đang	62	50
+Côn Lôn	63	50
+Nga My	56	50
+Thúy Yên	57	50
+Long Tương	66	50
+Vũ Liệt	68	50
+Hắc Thần	64	50
+Sa Ni phục	0	50
+Nguyện Bạch cà sa	1	50
+Thất Bảo cà sa 	2	50
+Linh Xà y	6	50
+Hổ Bì y	7	50
+Cửu Vĩ Bạch Hồ trang	8	50
+Cẩm Sam	9	50
+Thanh La sam	10	50
+Trầm Hương sam	11	50
+Khảm Thiết nữ giáp	12	50
+Xích Nhạn giáp	13	50
+Tích Lịch Kim Phụng giáp	14	50
+Phá Ma y	15	50
+Bạch Điệp quần	18	50
+Nguyệt Hoa quần	19	50
+Lưu Tiên Quần	20	50

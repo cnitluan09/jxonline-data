@@ -1,0 +1,291 @@
+﻿AttributeType	Value1	Value2	Value3	Comment
+166	1500	-1	-1	Tăng chính xác
+166	2000	-1	-1	Tăng chính xác
+166	2500	-1	-1	Tăng chính xác
+85	800	-1	-1	Tăng sinh lực
+85	1200	-1	-1	Tăng sinh lực
+85	1500	-1	-1	Tăng sinh lực
+85	2000	-1	-1	Tăng sinh lực
+126	20	-1	-1	Tăng sát thương vật lý %
+126	30	-1	-1	Tăng sát thương vật lý %
+126	40	-1	-1	Tăng sát thương vật lý %
+169	400	-1	-1	Tăng sát thương vật lý nội công
+169	800	-1	-1	Tăng sát thương vật lý nội công
+169	1200	-1	-1	Tăng sát thương vật lý nội công
+170	200	-1	-1	Tăng hỏa sát nội công
+170	300	-1	-1	Tăng hỏa sát nội công
+170	400	-1	-1	Tăng hỏa sát nội công
+171	200	-1	-1	Tăng lôI sát nội công
+171	300	-1	-1	Tăng lôI sát nội công
+171	400	-1	-1	Tăng lôI sát nội công
+121	10	-1	-1	Tăng sát thương vật lý điểm
+121	20	-1	-1	Tăng sát thương vật lý điểm
+121	30	-1	-1	Tăng sát thương vật lý điểm
+126	30	-1	-1	Tăng sát thương vật lý %
+126	40	-1	-1	Tăng sát thương vật lý %
+126	50	-1	-1	Tăng sát thương vật lý %
+171	70	-1	-1	Tăng lôI sát nội công
+171	120	-1	-1	Tăng lôI sát nội công
+171	150	-1	-1	Tăng lôI sát nội công
+171	250	-1	-1	Tăng lôI sát nội công
+170	50	-1	-1	Tăng hỏa sát nội công
+170	70	-1	-1	Tăng hỏa sát nội công
+170	100	-1	-1	Tăng hỏa sát nội công
+170	120	-1	-1	Tăng hỏa sát nội công
+170	150	-1	-1	Tăng hỏa sát nội công
+170	250	-1	-1	Tăng hỏa sát nội công
+169	70	-1	-1	Tăng sát thương vật lý nội công
+169	120	-1	-1	Tăng sát thương vật lý nội công
+169	150	-1	-1	Tăng sát thương vật lý nội công
+169	250	-1	-1	Tăng sát thương vật lý nội công
+172	10	-1	-1	Tăng đọc sát nội công
+172	20	-1	-1	Tăng đọc sát nội công
+172	30	-1	-1	Tăng đọc sát nội công
+172	40	-1	-1	Tăng đọc sát nội công
+167	300	-1	-1	Tỷ lệ công kích chính xác
+167	400	-1	-1	Tỷ lệ công kích chính xác
+167	500	-1	-1	Tỷ lệ công kích chính xác
+89	800	-1	-1	Tăng nội lực
+89	1200	-1	-1	Tăng nội lực
+89	1500	-1	-1	Tăng nội lực
+139	1	-1	359	Thiên Hạ Vô Cẩu 
+139	2	-1	359	Thiên Hạ Vô Cẩu 
+139	3	-1	359	Thiên Hạ Vô Cẩu 
+139	1	-1	357	Phi Long Tại Thiên 
+139	2	-1	357	Phi Long Tại Thiên 
+139	3	-1	357	Phi Long Tại Thiên 
+139	1	-1	375	Lôi động Cửu Thiên 
+139	2	-1	375	Lôi động Cửu Thiên 
+139	3	-1	375	Lôi động Cửu Thiên 
+139	1	-1	372	Ngạo Tuyết Tiêu Phong 
+139	2	-1	372	Ngạo Tuyết Tiêu Phong 
+139	3	-1	372	Ngạo Tuyết Tiêu Phong 
+139	1	-1	339	Nhiếp Hồn Nguyệt ảnh
+139	2	-1	339	Nhiếp Hồn Nguyệt ảnh
+139	3	-1	339	Nhiếp Hồn Nguyệt ảnh
+139	1	-1	342	Cửu Cung Phi Tinh
+139	2	-1	342	Cửu Cung Phi Tinh
+139	3	-1	342	Cửu Cung Phi Tinh
+139	1	-1	302	Bạo Vũ Lê Hoa
+139	2	-1	302	Bạo Vũ Lê Hoa
+139	3	-1	302	Bạo Vũ Lê Hoa
+139	1	-1	328	Tam Nga Tề Tuyết 
+139	2	-1	328	Tam Nga Tề Tuyết 
+139	3	-1	328	Tam Nga Tề Tuyết 
+139	1	-1	380	Phong Sương Toái ảnh 
+139	2	-1	380	Phong Sương Toái ảnh 
+139	3	-1	380	Phong Sương Toái ảnh 
+139	1	-1	355	Huyền Âm Trảm 
+139	2	-1	355	Huyền Âm Trảm 
+139	3	-1	355	Huyền Âm Trảm 
+139	1	-1	353	Âm Phong Thực Cốt 
+139	2	-1	353	Âm Phong Thực Cốt 
+139	3	-1	353	Âm Phong Thực Cốt 
+139	1	-1	361	Vân Long Kích
+139	2	-1	361	Vân Long Kích
+139	3	-1	361	Vân Long Kích
+139	1	-1	362	Thiên Ngoại Lưu Tinh
+139	2	-1	362	Thiên Ngoại Lưu Tinh
+139	3	-1	362	Thiên Ngoại Lưu Tinh
+139	1	-1	325	Truy Phong Quyết 
+139	2	-1	325	Truy Phong Quyết 
+139	3	-1	325	Truy Phong Quyết 
+139	1	-1	323	Truy Tinh Trục Nguyệt 
+139	2	-1	323	Truy Tinh Trục Nguyệt 
+139	3	-1	323	Truy Tinh Trục Nguyệt 
+139	1	-1	322	Phá Thiên Trảm 
+139	2	-1	322	Phá Thiên Trảm 
+139	3	-1	322	Phá Thiên Trảm 
+139	1	-1	318	Đạt Ma Độ Giang
+139	2	-1	318	Đạt Ma Độ Giang
+139	3	-1	318	Đạt Ma Độ Giang
+139	1	-1	319	Hoành Tảo Thiên Quân
+139	2	-1	319	Hoành Tảo Thiên Quân
+139	3	-1	319	Hoành Tảo Thiên Quân
+139	1	-1	321	Vô Tướng Trảm 
+139	2	-1	321	Vô Tướng Trảm 
+139	3	-1	321	Vô Tướng Trảm 
+139	1	-1	337	Băng Tâm Tiên Tử  
+139	2	-1	337	Băng Tâm Tiên Tử  
+139	3	-1	337	Băng Tâm Tiên Tử  
+139	1	-1	336	Băng Tung Vô ảnh 
+139	2	-1	336	Băng Tung Vô ảnh 
+139	3	-1	336	Băng Tung Vô ảnh 
+139	1	-1	368	Nhân Kiếm Hợp Nhất  
+139	2	-1	368	Nhân Kiếm Hợp Nhất  
+139	3	-1	368	Nhân Kiếm Hợp Nhất  
+139	1	-1	365	Thiên Địa Vô Cực 
+139	2	-1	365	Thiên Địa Vô Cực 
+139	3	-1	365	Thiên Địa Vô Cực 
+169	200	-1	-1	增加内冰伤害
+169	300	-1	-1	增加内冰伤害
+65	60	-1	-1	增加外普比
+65	100	-1	-1	增加外普比
+114	5	-1	-1	增加全抗
+114	10	-1	-1	增加全抗
+114	15	-1	-1	增加全抗
+139	1	-1	271	Long Trảo Hổ Trảo
+139	2	-1	271	Long Trảo Hổ Trảo
+139	3	-1	271	Long Trảo Hổ Trảo
+139	1	-1	324	Thừa Long Quyết 
+139	2	-1	324	Thừa Long Quyết 
+139	3	-1	324	Thừa Long Quyết 
+139	1	-1	88	Bất Diệt Bất Tuyệt
+139	2	-1	88	Bất Diệt Bất Tuyệt
+139	3	-1	88	Bất Diệt Bất Tuyệt
+139	1	-1	91	Phật Quang Phổ Chiếu
+139	2	-1	91	Phật Quang Phổ Chiếu
+139	3	-1	91	Phật Quang Phổ Chiếu
+139	1	-1	82	Tứ Tượng Đồng Quy
+139	2	-1	82	Tứ Tượng Đồng Quy
+139	3	-1	82	Tứ Tượng Đồng Quy
+139	1	-1	111	Bích Hải Triều Sinh
+139	2	-1	111	Bích Hải Triều Sinh
+139	3	-1	111	Bích Hải Triều Sinh
+139	1	-1	108	Mục Dã Lưu Tinh
+139	2	-1	108	Mục Dã Lưu Tinh
+139	3	-1	108	Mục Dã Lưu Tinh
+139	1	-1	108	Mục Dã Lưu Tinh
+139	2	-1	108	Mục Dã Lưu Tinh
+139	3	-1	108	Mục Dã Lưu Tinh
+139	1	-1	128	Kháng Long Hữu Hối
+139	2	-1	128	Kháng Long Hữu Hối
+139	3	-1	128	Kháng Long Hữu Hối
+139	1	-1	267	Tam Hoàn Thao Nguyệt
+139	2	-1	267	Tam Hoàn Thao Nguyệt
+139	3	-1	267	Tam Hoàn Thao Nguyệt
+139	1	-1	164	Bác Cấp Nhi Phục
+139	2	-1	164	Bác Cấp Nhi Phục
+139	3	-1	164	Bác Cấp Nhi Phục
+169	200	-1	-1	增加内冰伤害
+169	300	-1	-1	增加内冰伤害
+169	500	-1	-1	增加内冰伤害
+169	600	-1	-1	增加内冰伤害
+65	60	-1	-1	增加外普比
+85	500	-1	-1	增加生命
+85	700	-1	-1	增加生命
+85	1000	-1	-1	增加生命
+139	1	-1	8	Thiếu Lâm Quyền Pháp
+139	2	-1	8	Thiếu Lâm Quyền Pháp
+139	3	-1	8	Thiếu Lâm Quyền Pháp
+139	1	-1	11	Hoành Tảo Lục Hợp
+139	2	-1	11	Hoành Tảo Lục Hợp
+139	3	-1	11	Hoành Tảo Lục Hợp
+139	1	-1	4	Thiếu Lâm Côn pháp
+139	2	-1	4	Thiếu Lâm Côn pháp
+139	3	-1	4	Thiếu Lâm Côn pháp
+139	1	-1	6	Thiếu Lâm Đao pháp
+139	2	-1	6	Thiếu Lâm Đao pháp
+139	3	-1	6	Thiếu Lâm Đao pháp
+139	1	-1	19	Ma Ha Vô Lượng
+139	2	-1	19	Ma Ha Vô Lượng
+139	3	-1	19	Ma Ha Vô Lượng
+139	1	-1	41	Huyết Chiến Bát Phương
+139	2	-1	41	Huyết Chiến Bát Phương
+139	3	-1	41	Huyết Chiến Bát Phương
+139	1	-1	31	Hàng Vân Quyết
+139	2	-1	31	Hàng Vân Quyết
+139	3	-1	31	Hàng Vân Quyết
+139	1	-1	35	Dương Quan Tam Điệp
+139	2	-1	35	Dương Quan Tam Điệp
+139	3	-1	35	Dương Quan Tam Điệp
+139	1	-1	32	Vô Tâm Trảm 
+139	2	-1	32	Vô Tâm Trảm 
+139	3	-1	32	Vô Tâm Trảm 
+139	1	-1	37	Bát Phong Trảm
+139	2	-1	37	Bát Phong Trảm
+139	3	-1	37	Bát Phong Trảm
+139	1	-1	249	Tiểu Lý Phi Đao
+139	2	-1	249	Tiểu Lý Phi Đao
+139	3	-1	249	Tiểu Lý Phi Đao
+139	1	-1	50	Truy Tâm Tiễn
+139	2	-1	50	Truy Tâm Tiễn
+139	3	-1	50	Truy Tâm Tiễn
+139	1	-1	343	Xuyên Tâm Thích 
+139	2	-1	343	Xuyên Tâm Thích 
+139	3	-1	343	Xuyên Tâm Thích 
+139	1	-1	341	Tán Hoa Tiêu 
+139	2	-1	341	Tán Hoa Tiêu 
+139	3	-1	341	Tán Hoa Tiêu 
+139	1	-1	47	Đoạt Hồn Tiêu
+139	2	-1	47	Đoạt Hồn Tiêu
+139	3	-1	47	Đoạt Hồn Tiêu
+139	1	-1	58	Thiên La Địa Võng
+139	2	-1	58	Thiên La Địa Võng
+139	3	-1	58	Thiên La Địa Võng
+139	1	-1	54	Mạn Thiên Hoa Vũ 
+139	2	-1	54	Mạn Thiên Hoa Vũ 
+139	3	-1	54	Mạn Thiên Hoa Vũ 
+139	1	-1	64	Băng Lam Huyền Tinh
+139	2	-1	64	Băng Lam Huyền Tinh
+139	3	-1	64	Băng Lam Huyền Tinh
+139	1	-1	384	Bách Độc Xuyên Tâm 
+139	2	-1	384	Bách Độc Xuyên Tâm 
+139	3	-1	384	Bách Độc Xuyên Tâm 
+139	1	-1	74	Chu Cáp Thanh Minh
+139	2	-1	74	Chu Cáp Thanh Minh
+139	3	-1	74	Chu Cáp Thanh Minh
+139	1	-1	68	U Minh Khô Lâu
+139	2	-1	68	U Minh Khô Lâu
+139	3	-1	68	U Minh Khô Lâu
+139	1	-1	71	Thiên Cương Địa Sát
+139	2	-1	71	Thiên Cương Địa Sát
+139	3	-1	71	Thiên Cương Địa Sát
+139	1	-1	385	Thôi Song Vọng Nguyệt
+139	2	-1	385	Thôi Song Vọng Nguyệt
+139	3	-1	385	Thôi Song Vọng Nguyệt
+139	1	-1	113	Phù Vân Tán Tuyết
+139	2	-1	113	Phù Vân Tán Tuyết
+139	3	-1	113	Phù Vân Tán Tuyết
+139	1	-1	105	Vũ Đả Lê Hoa
+139	2	-1	105	Vũ Đả Lê Hoa
+139	3	-1	105	Vũ Đả Lê Hoa
+139	1	-1	124	Đả Cẩu bổng
+139	2	-1	124	Đả Cẩu bổng
+139	3	-1	124	Đả Cẩu bổng
+139	1	-1	125	Bổng Đả ác Cẩu
+139	2	-1	125	Bổng Đả ác Cẩu
+139	3	-1	125	Bổng Đả ác Cẩu
+139	1	-1	274	Giáng Long Chưởng 
+139	2	-1	274	Giáng Long Chưởng 
+139	3	-1	274	Giáng Long Chưởng 
+139	1	-1	140	Phi Hồng Vô Tích 
+139	2	-1	140	Phi Hồng Vô Tích 
+139	3	-1	140	Phi Hồng Vô Tích 
+139	1	-1	141	Liệt Hỏa Tình Thiên 
+139	2	-1	141	Liệt Hỏa Tình Thiên 
+139	3	-1	141	Liệt Hỏa Tình Thiên 
+139	1	-1	142	Thâu Thiên Hoán Nhật
+139	2	-1	142	Thâu Thiên Hoán Nhật
+139	3	-1	142	Thâu Thiên Hoán Nhật
+139	1	-1	138	Thôi sơn  Điền Hải
+139	2	-1	138	Thôi sơn  Điền Hải
+139	3	-1	138	Thôi sơn  Điền Hải
+139	1	-1	148	Ma Diệm Thất Sát
+139	2	-1	148	Ma Diệm Thất Sát
+139	3	-1	148	Ma Diệm Thất Sát
+139	1	-1	158	Kiếm Phi Kinh Thiên
+139	2	-1	158	Kiếm Phi Kinh Thiên
+139	3	-1	158	Kiếm Phi Kinh Thiên
+139	1	-1	165	Vô Ngã Vô Kiếm  
+139	2	-1	165	Vô Ngã Vô Kiếm  
+139	3	-1	165	Vô Ngã Vô Kiếm  
+139	1	-1	172	Thiên Tế Tấn Lôi  
+139	2	-1	172	Thiên Tế Tấn Lôi  
+139	3	-1	172	Thiên Tế Tấn Lôi  
+139	1	-1	182	Ngũ Lôi Chánh Pháp
+139	2	-1	182	Ngũ Lôi Chánh Pháp
+139	3	-1	182	Ngũ Lôi Chánh Pháp
+139	1	-1	178	Nhất Khí Tam Thanh
+139	2	-1	178	Nhất Khí Tam Thanh
+139	3	-1	178	Nhất Khí Tam Thanh
+139	1	-1	169	Hô Phong Pháp
+139	2	-1	169	Hô Phong Pháp
+139	3	-1	169	Hô Phong Pháp
+139	1	-1	393	Bắc Minh Đáo Hải
+139	2	-1	393	Bắc Minh Đáo Hải
+139	3	-1	393	Bắc Minh Đáo Hải
+139	1	-1	86	Lưu Thủy 
+139	2	-1	86	Lưu Thủy 
+139	3	-1	86	Lưu Thủy 
+85	600	-1	-1	增加生命

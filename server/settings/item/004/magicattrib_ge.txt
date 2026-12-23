@@ -1,0 +1,416 @@
+﻿效果	是否前缀	五行要求	等级要求	属性调整类别	参数1最小值	参数1最大值	参数2最小值	参数2最大值	参数3最小值	参数3最大值	效果说明
+Sinh lực 1				85	-50	50	-1	-1	0	0	0
+Sinh lực 2				85	120	200	-1	-1	0	0	0
+Sinh lực 3				85	160	240	-1	-1	0	0	0
+Sinh lực 4				85	300	400	-1	-1	0	0	0
+Nội lực1				89	-50	50	-1	-1	0	0	0
+Nội lực2				89	120	200	-1	-1	0	0	0
+Nội lực3				89	160	240	-1	-1	0	0	0
+Nội lực4				89	300	400	-1	-1	0	0	0
+Thể lực 1				93	-50	50	-1	-1	0	0	0
+Thể lực 2				93	120	200	-1	-1	0	0	0
+Thể lực 3				93	160	240	-1	-1	0	0	0
+Thể lực 4				93	300	400	-1	-1	0	0	0
+Phục hồi Nội lực1				92	-2	2	-1	-1	0	0	0
+Phục hồi Nội lực2				92	3	6	-1	-1	0	0	0
+Phục hồi Nội lực3				92	5	8	-1	-1	0	0	0
+Phục hồi Nội lực4				92	9	12	-1	-1	0	0	0
+Phục hồi Sinh lực 1				88	-2	2	-1	-1	0	0	0
+Phục hồi Sinh lực 2				88	3	6	-1	-1	0	0	0
+Phục hồi Sinh lực 3				88	5	8	-1	-1	0	0	0
+Phục hồi Sinh lực 4				88	9	12	-1	-1	0	0	0
+Phục hồi thể lực 1				96	-2	2	-1	-1	0	0	0
+Phục hồi thể lực 2				96	3	6	-1	-1	0	0	0
+Phục hồi thể lực 3				96	5	8	-1	-1	0	0	0
+Phục hồi thể lực 4				96	9	12	-1	-1	0	0	0
+Giảm thời gian trúng độc 1				108	-10	10	-1	-1	0	0	0
+Giảm thời gian trúng độc 2				108	25	40	-1	-1	0	0	0
+Giảm thời gian trúng độc 3				108	35	50	-1	-1	0	0	0
+Giảm thời gian trúng độc 4				108	60	80	-1	-1	0	0	0
+Giảm choáng 1				110	-10	10	-1	-1	0	0	0
+Giảm choáng 2				110	25	40	-1	-1	0	0	0
+Giảm choáng 3				110	40	50	-1	-1	0	0	0
+Giảm choáng 4				110	60	80	-1	-1	0	0	0
+Giảm thời gian đóng băng 1				106	-10	10	-1	-1	0	0	0
+Giảm thời gian đóng băng 2				106	25	40	-1	-1	0	0	0
+Giảm thời gian đóng băng 3				106	35	50	-1	-1	0	0	0
+Giảm thời gian đóng băng 4				106	60	80	-1	-1	0	0	0
+Phục hồi trạng thái công kích 1				113	20	30	-1	-1	0	0	0
+Phục hồi trạng thái công kích 2				113	25	40	-1	-1	0	0	0
+Phục hồi trạng thái công kích 3				113	35	50	-1	-1	0	0	0
+Phục hồi trạng thái công kích 4				113	40	60	-1	-1	0	0	0
+Tốc độ công kích ngoại công 1				115	10	20	-1	-1	0	0	0
+Tốc độ công kích ngoại công 2				115	20	40	-1	-1	0	0	0
+Tốc độ công kích ngoại công 3				115	25	40	-1	-1	0	0	0
+Tốc độ công kích ngoại công 4				115	30	60	-1	-1	0	0	0
+Phòng thủ 1%				126	-25	25	-1	-1	6	6	0
+Phòng thủ 2%				126	50	100	-1	-1	6	6	0
+Phòng thủ 3%				126	80	120	-1	-1	6	6	0
+Phòng thủ 4%				126	100	150	-1	-1	6	6	0
+Chính xác 1				166	-100	100	-1	-1	0	0	0
+Chính xác 2				166	180	300	-1	-1	0	0	0
+Chính xác 3				166	240	360	-1	-1	0	0	0
+Chính xác 4				166	450	600	-1	-1	0	0	0
+Sức mạnh 1				97	-15	5	-1	-1	0	0	0
+Sức mạnh 2				97	12	20	-1	-1	0	0	0
+Sức mạnh 3				97	16	24	-1	-1	0	0	0
+Sức mạnh 4				97	30	40	-1	-1	0	0	0
+Sinh khí 1				99	-15	5	-1	-1	0	0	0
+Sinh khí 2				99	12	20	-1	-1	0	0	0
+Sinh khí 3				99	16	24	-1	-1	0	0	0
+Sinh khí 4				99	30	40	-1	-1	0	0	0
+Nội công 1				100	-15	5	-1	-1	0	0	0
+Nội công 2				100	12	20	-1	-1	0	0	0
+Nội công 3				100	16	24	-1	-1	0	0	0
+Nội công 4				100	30	40	-1	-1	0	0	0
+Thân pháp 1				98	-15	5	-1	-1	0	0	0
+Thân pháp 2				98	12	20	-1	-1	0	0	0
+Thân pháp 3				98	16	24	-1	-1	0	0	0
+Thân pháp 4				98	30	40	-1	-1	0	0	0
+Điểm phòng thủ ngoại công  1				121	30	50	-1	-1	0	0	0
+Điểm phòng thủ ngoại công  2				121	40	60	-1	-1	0	0	0
+Điểm phòng thủ ngoại công  3				121	50	60	-1	-1	0	0	0
+Điểm băng sát ngoại công 1				123	60	100	-1	-1	0	0	0
+Điểm băng sát ngoại công 2				123	80	120	-1	-1	0	0	0
+Điểm băng sát ngoại công 3				123	150	200	-1	-1	0	0	0
+Điểm độc sát ngoại công 1				125	20	30	-1	-1	0	0	0
+Điểm độc sát ngoại công 2				125			-1	-1	0	0	0
+Điểm độc sát ngoại công 3				125			-1	-1	0	0	0
+Kháng hỏa 1				102	-5	5	-1	-1	0	0	0
+Kháng hỏa 2				102	20	25	-1	-1	0	0	0
+Kháng hỏa 3				102	20	30	-1	-1	0	0	0
+Kháng hỏa 4				102	35	50	-1	-1	0	0	0
+Kháng hàn 1				105	-5	5	-1	-1	0	0	0
+Kháng hàn 2				105	15	25	-1	-1	0	0	0
+Kháng hàn 3				105	20	30	-1	-1	0	0	0
+Kháng hàn 4				105	35	50	-1	-1	0	0	0
+Kháng lôi 1				103	-5	5	-1	-1	0	0	0
+Kháng lôi 2				103	15	25	-1	-1	0	0	0
+Kháng lôi 3				103	25	30	-1	-1	0	0	0
+Kháng lôi 4				103	35	50	-1	-1	0	0	0
+Kháng độc 1				101	-5	5	-1	-1	0	0	0
+Kháng độc 2				101	15	25	-1	-1	0	0	0
+Kháng độc 3				101	20	30	-1	-1	0	0	0
+Kháng độc 4				101	35	50	-1	-1	0	0	0
+Phòng thủ 1				104	-5	5	-1	-1	0	0	0
+Phòng thủ 2				104	15	25	-1	-1	0	0	0
+Phòng thủ 3				104	20	30	-1	-1	0	0	0
+Phòng thủ 4				104	30	50	-1	-1	0	0	0
+May mắn 1				135	6	10	-1	-1	0	0	0
+May mắn 2				135	8	12	-1	-1	0	0	0
+May mắn 3				135	15	25	-1	-1	0	0	0
+Tốc độ chạy 1				111	-10	10	-1	-1	0	0	0
+Tốc độ chạy 2				111	25	40	-1	-1	0	0	0
+Tốc độ chạy 3				111	35	50	-1	-1	0	0	0
+Tốc độ chạy 4				111	40	50	-1	-1	0	0	0
+Phòng thủ 1				114	-5	5	-1	-1	0	0	0
+Phòng thủ 2				114	12	20	-1	-1	0	0	0
+Phòng thủ 3				114	16	24	-1	-1	0	0	0
+Phòng thủ 4				114	30	40	-1	-1	0	0	0
+Hút Sinh lực 1				136	2	6	-1	-1	0	0	0
+Hút Sinh lực 2				136	4	8	-1	-1	0	0	0
+Hút Sinh lực 3				136	6	10	-1	-1	0	0	0
+Hút Nội lực1				137	2	10	-1	-1	0	0	0
+Hút Nội lực2				137	4	8	-1	-1	0	0	0
+Hút Nội lực3				137	8	12	-1	-1	0	0	0
+Kháng sát thương vật lý 1				134	1	1	-1	-1	0	0	0
+Kháng sát thương vật lý 2				134	1	1	-1	-1	0	0	0
+Kháng sát thương vật lý 3				134	1	1	-1	-1	0	0	0
+Kháng Băng sát 1				134	1	1	-1	-1	0	0	0
+Kháng Băng sát 2				134	1	1	-1	-1	0	0	0
+Kháng Băng sát 3				134	1	1	-1	-1	0	0	0
+Kháng Hoả sát 1				134	1	1	-1	-1	0	0	0
+Kháng Hoả sát 2				134	1	1	-1	-1	0	0	0
+Kháng Hoả sát 3				134	1	1	-1	-1	0	0	0
+Kháng Lôi sát 1				134	1	1	-1	-1	0	0	0
+Kháng Lôi sát 2				134	1	1	-1	-1	0	0	0
+Kháng Lôi sát 3				134	1	1	-1	-1	0	0	0
+Giảm thời gian trúng độc				164	10	20	-1	-1	0	0	0
+Giảm tốc độ xuất chiêu				116	24	36	-1	-1	0	0	0
+Không thể phá hủy				43	1	1	-1	-1	0	0	0
+Toàn bộ kỹ năng 1				139	1	1	-1	-1	0	0	0
+Toàn bộ kỹ năng 2				139	2	2	-1	-1	0	0	0
+Toàn bộ kỹ năng 3				139	3	3	-1	-1	0	0	0
+Tỷ lệ chính xác 1				146	5	10	-1	-1	0	0	0
+Tỷ lệ chính xác 2				146	8	12	-1	-1	0	0	0
+Bỏ qua né tránh 1				58	1	2	-1	-1	0	0	0
+Bỏ qua né tránh 2				58	8	12	-1	-1	0	0	0
+Phản đòn vật lý 1				117	5	10	-1	-1	0	0	0
+Phản đòn vật lý 2				117	8	12	-1	-1	0	0	0
+Phản đòn vật lý 3				117	12	16	-1	-1	0	0	0
+Sát thương vật lý nội công 1				168			-1	-1	0	0	0
+Sát thương vật lý nội công 2				168			-1	-1	0	0	0
+Sát thương vật lý nội công 3				168			-1	-1	0	0	0
+Độc sát nội công 1				172	20	30	-1	-1	0	0	0
+Độc sát nội công 2				172			-1	-1	0	0	0
+Độc sát nội công 3				172			-1	-1	0	0	0
+Băng sát nội công 1				169	120	200	-1	-1	0	0	0
+Băng sát nội công 2				169	160	240	-1	-1	0	0	0
+Băng sát nội công 3				169	200	300	-1	-1	0	0	0
+Hoả sát nội công 1				170			-1	-1	0	0	0
+Hoả sát nội công 2				170	80	120	-1	-1	0	0	0
+Hoả sát nội công 3				170	120	200	-1	-1	0	0	0
+Lôi sát nội công 1				171			-1	-1	0	0	0
+Lôi sát nội công 2				171	100	150	-1	-1	0	0	0
+Lôi sát nội công 3				171	120	180	-1	-1	0	0	0
+Như Lai Thiên Diệp 				139	1	3	-1	-1	273	273	0
+Thiên Vương Chiến ý 				139	1	3	-1	-1	36	36	0
+Phật Pháp Vô Biên 				139	1	3	-1	-1	252	252	0
+Phật Tâm Từ Hữu				139	1	3	-1	-1	92	92	0
+Băng Cốt Tuyết Tâm				139	1	3	-1	-1	114	114	0
+Ngũ Độc Kỳ Kinh				139	1	3	-1	-1	75	75	0
+Xuyên Tâm Độc Thích				139	1	3	-1	-1	72	72	0
+Tâm Nhãn 				139	1	3	-1	-1	48	48	0
+Hàn Băng Thích 				139	1	3	-1	-1	345	345	0
+Túy Điệp Cuồng Vũ 				139	1	3	-1	-1	130	130	0
+Thiên Ma Giải Thể 				139	1	3	-1	-1	150	150	0
+Bi Tô Thanh Phong 				139	1	3	-1	-1	364	364	0
+Thái Cực Thần Công 				139	1	3	-1	-1	166	166	0
+Sương Ngạo Côn Lôn 				139	1	3	-1	-1	275	275	0
+Ki Bán phù 				139	1	3	-1	-1	174	174	0
+Thiếu Lâm Quyền Pháp				139	1	3	-1	-1	8	8	0
+Long Trảo Hổ Trảo				139	1	3	-1	-1	271	271	0
+Hàng Long Bất Vũ  				139	1	3	-1	-1	14	14	0
+La Hán Trận				139	1	3	-1	-1	16	16	0
+Dịch Cân kinh				139	1	3	-1	-1	21	21	0
+Thiếu Lâm Côn pháp				139	1	3	-1	-1	4	4	0
+Hoành Tảo Lục Hợp				139	1	3	-1	-1	11	11	0
+Kim Cang Phục Ma				139	1	3	-1	-1	10	10	0
+Thiếu Lâm Đao pháp				139	1	3	-1	-1	6	6	0
+Ma Ha Vô Lượng				139	1	3	-1	-1	19	19	0
+Thiên Vương  Chùy Pháp				139	1	3	-1	-1	26	26	0
+Vô Tâm Trảm 				139	1	3	-1	-1	32	32	0
+Kinh Lôi Trảm 				139	1	3	-1	-1	34	34	0
+Bát Phong Trảm				139	1	3	-1	-1	37	37	0
+Kim Chung Tráo				139	1	3	-1	-1	42	42	0
+Thiên Vương  Thương pháp				139	1	3	-1	-1	23	23	0
+Huyết Chiến Bát Phương				139	1	3	-1	-1	41	41	0
+Thiên Vương  Đao pháp				139	1	3	-1	-1	24	24	0
+Hồi Phong Lạc Nhạn				139	1	3	-1	-1	30	30	0
+Dương Quan Tam Điệp				139	1	3	-1	-1	35	35	0
+Thừa Long Quyết 				139	1	3	-1	-1	324	324	0
+Trảm Long quyết				139	1	3	-1	-1	29	29	0
+Hàng Vân Quyết				139	1	3	-1	-1	31	31	0
+Nga Mi Kiếm pháp				139	1	3	-1	-1	77	77	0
+Bất Diệt Bất Tuyệt				139	1	3	-1	-1	88	88	0
+Phiêu Tuyết Xuyên Vân 				139	1	3	-1	-1	80	80	0
+Nhất Diệp Tri Thu				139	1	3	-1	-1	85	85	0
+Lưu Thủy 				139	1	3	-1	-1	86	86	0
+Nga Mi Chưởng pháp				139	1	3	-1	-1	79	79	0
+Tứ Tượng Đồng Quy				139	1	3	-1	-1	82	82	0
+Phật Quang Phổ Chiếu				139	1	3	-1	-1	91	91	0
+Thanh Âm Phạn Xướng				139	1	3	-1	-1	282	282	0
+Kim Đỉnh Phật Quang 				139	1	3	-1	-1	82	82	0
+Từ Hàng Phổ D				139	1	3	-1	-1	93	93	0
+Thúy Yên Đao pháp				139	1	3	-1	-1	95	95	0
+Mục Dã Lưu Tinh				139	1	3	-1	-1	108	108	0
+Phong Hoa Tuyết Nguyệt				139	1	3	-1	-1	99	99	0
+Vũ Đả Lê Hoa				139	1	3	-1	-1	105	105	0
+Đạp Tuyết Vô Ngân 				139	1	3	-1	-1	270	270	0
+Thúy Yên Song đao				139	1	3	-1	-1	97	97	0
+Phong Quyển Tàn Tuyết				139	1	3	-1	-1	102	102	0
+Phù Vân Tán Tuyết				139	1	3	-1	-1	113	113	0
+Đường Môn ám khí 				139	1	3	-1	-1	43	43	0
+Tiểu Lý Phi Đao				139	1	3	-1	-1	249	249	0
+Tích Lịch đơn				139	1	3	-1	-1	45	45	0
+Truy Tâm Tiễn				139	1	3	-1	-1	50	50	0
+Thiên La Địa Võng				139	1	3	-1	-1	58	58	0
+Mạn Thiên Hoa Vũ 				139	1	3	-1	-1	54	54	0
+Tán Hoa Tiêu 				43	1	3	-1	-1	0	0	0
+Đoạt Hồn Tiêu				139	1	3	-1	-1	47	47	0
+Ngũ Hành Hãm Tịnh				43	1	3	-1	-1	0	0	0
+Địa Diệm Hỏa 				139	1	3	-1	-1	347	347	0
+Độc Thích Cốt 				139	1	3	-1	-1	303	303	0
+Xuyên Tâm Thích 				139	1	3	-1	-1	343	343	0
+Lôi Kích Thuật 				139	1	3	-1	-1	349	349	0
+Ngũ Độc Chưởng Pháp				139	1	3	-1	-1	62	62	0
+Thiên Cương Địa Sát thủ 				139	1	3	-1	-1	71	71	0
+Độc Sa chưởng				139	1	3	-1	-1	63	63	0
+U Minh Khô Lâu				139	1	3	-1	-1	68	68	0
+Vạn Độc Thực Tâm				139	1	3	-1	-1	73	73	0
+Ngũ Độc Đao pháp				139	1	3	-1	-1	60	60	0
+Chu Cáp Thanh Minh				139	1	3	-1	-1	74	74	0
+Huyết Đao Độc Sát				139	1	3	-1	-1	65	65	0
+Xuyên Y Phá Giáp 				139	1	3	-1	-1	356	356	0
+Cửu Thiên Cuồng Lôi 				139	1	3	-1	-1	67	67	0
+Băng Lam Huyền Tinh				139	1	3	-1	-1	64	64	0
+Xích Diệm Thực Thiên				139	1	3	-1	-1	70	70	0
+Cái Bang Chưởng Pháp				139	1	3	-1	-1	116	116	0
+Kháng Long Hữu Hối				139	1	3	-1	-1	128	128	0
+Kiến Nhân Thần Thủ 				139	1	3	-1	-1	122	122	0
+Giáng Long Chưởng 				139	1	3	-1	-1	274	274	0
+Hoạt Bất Lưu Thủ 				139	1	3	-1	-1	277	277	0
+Cái Bang Bổng pháp				139	1	3	-1	-1	115	115	0
+Diên Môn Thác Bát				139	1	3	-1	-1	119	119	0
+Đả Cẩu bổng				139	1	3	-1	-1	124	124	0
+Thiên Nhẫn  Mâu pháp				139	1	3	-1	-1	132	132	0
+Thâu Thiên Hoán Nhật				139	1	3	-1	-1	142	142	0
+Tàn Dương Như Huyết				139	1	3	-1	-1	135	135	0
+Liệt Hỏa Tình Thiên 				139	1	3	-1	-1	141	141	0
+Ngũ hành trận				139	1	3	-1	-1	146	146	0
+Thiên Nhẫn  Đao pháp				139	1	3	-1	-1	131	131	0
+Ma Viêm Thất Sát 				139	1	3	-1	-1	148	148	0
+Đơn Chỉ Liệt Diệm				139	1	3	-1	-1	145	145	0
+Thôi sơn  Điền Hải				139	1	3	-1	-1	138	138	0
+Lịch Ma Đoạt Hồn				139	1	3	-1	-1	143	143	0
+Hỏa Liên Phần Hoa				139	1	3	-1	-1	136	136	0
+ảo ảnh Phi Hồ 				139	1	3	-1	-1	137	137	0
+Phi Hồng Vô Tích 				139	1	3	-1	-1	140	140	0
+Võ Đang Kiếm pháp				139	1	3	-1	-1	151	151	0
+Tam Hoàn Thao Nguyệt				139	1	3	-1	-1	267	267	0
+Thương Hải Minh Nguyệt				139	1	3	-1	-1	155	155	0
+Kiếm Phi Kinh Thiên				139	1	3	-1	-1	158	158	0
+Thế Vân Tung				139	1	3	-1	-1	16	16	0
+Võ Đang Quyền Pháp				139	1	3	-1	-1	152	152	0
+Vô Ngã Vô Kiếm  				139	1	3	-1	-1	165	165	0
+Nộ Lôi Chỉ 				139	1	3	-1	-1	153	153	0
+Bác Cấp Nhi Phục				139	1	3	-1	-1	164	164	0
+Côn Lôn Đao pháp				139	1	3	-1	-1	167	167	0
+Cuồng Phong Sậu Điện				139	1	3	-1	-1	176	176	0
+Hô Phong Pháp				139	1	3	-1	-1	169	169	0
+Nhất Khí Tam Thanh Phù 				139	1	3	-1	-1	178	178	0
+Thanh Phong phù 				139	1	3	-1	-1	171	171	0
+Côn Lôn Kiếm pháp				139	1	3	-1	-1	168	168	0
+Ngũ Lôi Chánh Pháp				139	1	3	-1	-1	182	182	0
+Cuồng Lôi Chấn Địa 				139	1	3	-1	-1	179	179	0
+Thiên Tế Tấn Lôi  				139	1	3	-1	-1	172	172	0
+Khi Hàn Ngạo Tuyết				139	1	3	-1	-1	175	175	0
+Túy Tiên Tá Cốt				43	1	3	-1	-1	0	0	0
+Thiên Thanh Địa Trọc				139	1	3	-1	-1	173	173	0
+Khí Tâm phù 				139	1	3	-1	-1	181	181	0
+Đoạn Hồn Thích				139	1	3	-1	-1	40	40	0
+Tĩnh Tâm Quyết				139	1	3	-1	-1	33	33	0
+Tuyết ảnh				139	1	3	-1	-1	109	109	0
+Vô Hình Độc				139	1	3	-1	-1	69	69	0
+Huệ Nhãn chú 				139	1	3	-1	-1	18	18	0
+Tọa Vọng Vô Ngã 				139	1	3	-1	-1	157	157	0
+Thuần Dương Tâm pháp				139	1	3	-1	-1	156	156	0
+Thất Tinh Trận				139	1	3	-1	-1	159	159	0
+Thế Vân Tung				139	1	3	-1	-1	160	160	0
+Bổng Đả ác Cẩu				139	1	3	-1	-1	125	125	0
+Tiêu Diêu Công 				43	1	3	-1	-1	0	0	0
+Bích Hải Triều Sinh				139	1	3	-1	-1	111	111	0
+Phản đòn cận chiến 1				118	5	10	-1	-1	0	0	0
+Phản đòn cận chiến 2				118	8	12	-1	-1	0	0	0
+Phản đòn cận chiến 3				118	12	16	-1	-1	0	0	0
+Phản đòn tầm xa 1				120	5	10	-1	-1	0	0	0
+Phản đòn tầm xa 2				120	8	12	-1	-1	0	0	0
+Phản đòn tầm xa 3				120	12	16	-1	-1	0	0	0
+Sức mạnh 5				97	-55	5	-1	-1	0	0	0
+Sinh khí 5				99	-55	5	-1	-1	0	0	0
+Nội công 5				100	-55	5	-1	-1	0	0	0
+Thân pháp 5				98	-55	5	-1	-1	0	0	0
+Tốc độ công kích Nội công 1				116	10	20	-1	-1	0	0	0
+Tốc độ công kích Nội công  2				116	18	30	-1	-1	0	0	0
+Tốc độ công kích Nội công  3				116	20	40	-1	-1	0	0	0
+Tốc độ công kích Nội công  4				116	45	60	-1	-1	0	0	0
+Phục hồi trạng thái công kích 5				113	40	50	-1	-1	0	0	0
+Phòng thủ 5				104	25	30	-1	-1	0	0	0
+Tốc độ chạy 5				111	36	45	-1	-1	0	0	0
+Giảm thời gian đóng băng 5				106	40	50	-1	-1	0	0	0
+Phòng thủ 5				114	15	20	-1	-1	0	0	0
+Kháng hỏa 5				102	25	30	-1	-1	0	0	0
+Kháng hàn 5				105	25	30	-1	-1	0	0	0
+Kháng độc 5				101	25	30	-1	-1	0	0	0
+Sinh lực 5				85	80	120	-1	-1	0	0	0
+May mắn 4				135	1	2	-1	-1	0	0	0
+May mắn 5				135	1	3	-1	-1	0	0	0
+Phòng thủ 6				104	20	25	-1	-1	0	0	0
+Sức mạnh 6				97	8	12	-1	-1	0	0	0
+Thân pháp 6				98	8	12	-1	-1	0	0	0
+Tốc độ chạy 6				111	40	60	-1	-1	0	0	0
+Kháng hàn 6				105	20	25	-1	-1	0	0	0
+Kháng độc 6				101	20	25	-1	-1	0	0	0
+Bất động Minh Vương 				139	1	3	-1	-1	15	15	0
+Đạt Ma Độ Giang				139	1	3	-1	-1	318	318	0
+Hoành Tảo Lục Hợp				139	1	3	-1	-1	319	319	0
+Vô Tướng Trảm 				139	1	3	-1	-1	321	321	0
+Phá Thiên Trảm 				139	1	3	-1	-1	322	322	0
+Thôi Song Vọng Nguyệt				139	1	3	-1	-1	385	385	0
+Tam Nga Tề Tuyết 				139	1	3	-1	-1	328	328	0
+Phong Sương Toái ảnh 				139	1	3	-1	-1	380	380	0
+Mộng Điệp 				139	1	3	-1	-1	89	89	0
+Phổ Độ Chúng Sinh 				139	1	3	-1	-1	332	332	0
+Băng Tung Vô ảnh 				139	1	3	-1	-1	336	336	0
+Âm Phong Thực Cốt 				139	1	3	-1	-1	353	353	0
+Bách Độc Xuyên Tâm 				139	1	3	-1	-1	384	384	0
+Huyền Âm Trảm 				139	1	3	-1	-1	355	355	0
+Đoạn Cân Hủ Cốt 				139	1	3	-1	-1	390	390	0
+Nhiếp Hồn Nguyệt ảnh				139	1	3	-1	-1	339	339	0
+Bạo Vũ Lê Hoa				139	1	3	-1	-1	302	302	0
+Cửu Cung Phi Tinh				139	1	3	-1	-1	342	342	0
+Loạn Hoàn Kích				139	1	3	-1	-1	351	351	0
+Phi Long Tại Thiên 				139	1	3	-1	-1	357	357	0
+Thiên Hạ Vô Cẩu 				139	1	3	-1	-1	359	359	0
+Vân Long Kích				139	1	3	-1	-1	361	361	0
+Thiên Ngoại Lưu Tinh				139	1	3	-1	-1	362	362	0
+Nhiếp Hồn Loạn Tâm 				139	1	3	-1	-1	391	391	0
+Thiên Địa Vô Cực 				139	1	3	-1	-1	365	365	0
+Nhân Kiếm Hợp Nhất  				139	1	3	-1	-1	368	368	0
+Ngạo Tuyết Tiêu Phong 				139	1	3	-1	-1	372	372	0
+Lôi động Cửu Thiên 				139	1	3	-1	-1	375	375	0
+Thúc Phược Chú 				139	1	3	-1	-1	392	392	0
+Bắc Minh Đáo Hải				139	1	3	-1	-1	393	393	0
+Mê Tung ảo ảnh				139	1	3	-1	-1	90	90	0
+Túy Tiên Tá Cốt				139	1	3	-1	-1	394	394	0
+Kháng lôi 5				103	6	12	-1	-1	0	0	0
+Kháng lôi 6				103	6	18	-1	-1	0	0	0
+Kháng hỏa 6				102	5	10	-1	-1	0	0	0
+Kháng hỏa 7				102	5	15	-1	-1	0	0	0
+Phòng thủ 7				104	5	8	-1	-1	0	0	0
+Kháng hàn 7				105	5	15	-1	-1	0	0	0
+Kháng độc 7				101	5	10	-1	-1	0	0	0
+Kháng độc 8				101	5	15	-1	-1	0	0	0
+Nội lực5				89	80	120	-1	-1	0	0	0
+Tốc độ chạy 7				111	20	30	-1	-1	0	0	0
+Giảm thời gian đóng băng 6				106	20	30	-1	-1	0	0	0
+Phòng thủ 6				114	2	5	-1	-1	0	0	0
+Sinh lực 6				85	60	80	-1	-1	0	0	0
+Nội lực6				89	60	80	-1	-1	0	0	0
+Sinh lực 7				85	33	33	-1	-1	0	0	0
+Phòng thủ 8				104	30	30	-1	-1	0	0	0
+Phục hồi trạng thái công kích 5				113	50	50	-1	-1	0	0	0
+Sinh lực 8				85	187	187	-1	-1	0	0	0
+Phòng thủ 7				114	20	20	-1	-1	0	0	0
+Kháng hỏa 8				102	11	11	-1	-1	0	0	0
+Nội lực7				89	88	88	-1	-1	0	0	0
+Sinh khí 6				99	2	2	-1	-1	0	0	0
+Thể lực 5				93	41	41	-1	-1	0	0	0
+Phòng thủ 9				104	25	25	-1	-1	0	0	0
+Sinh lực 9				85	68	68	-1	-1	0	0	0
+Giảm thời gian đóng băng 7				106	20	20	-1	-1	0	0	0
+Sinh lực 10				85	30	30	-1	-1	0	0	0
+Kháng lôi 7				103	30	30	-1	-1	0	0	0
+Thể lực 6				93	96	96	-1	-1	0	0	0
+Phục hồi thể lực 5				96	2	2	-1	-1	0	0	0
+Giảm thời gian đóng băng 8				106	100	100	-1	-1	0	0	0
+Thể lực 7				93	17	17	-1	-1	0	0	0
+Sinh lực 11				85	41	41	-1	-1	0	0	0
+Kháng hỏa 9				102	25	25	-1	-1	0	0	0
+Tốc độ chạy 8				111	37	37	-1	-1	0	0	0
+Sinh khí 7				99	6	6	-1	-1	0	0	0
+Nội lực8				89	69	69	-1	-1	0	0	0
+Sinh khí 8				99	4	4	-1	-1	0	0	0
+Chính xác 5				166	249	249	-1	-1	0	0	0
+Phòng thủ 5%				126	94	94	-1	-1	6	6	0
+Phòng thủ 4				121	31	31	-1	-1	0	0	0
+Hút Sinh lực 4				136	7	7	-1	-1	0	0	0
+Điểm băng sát ngoại công 4				123	115	115	-1	-1	0	0	0
+Sinh lực 11				85	181	181	-1	-1	0	0	0
+Phục hồi Sinh lực 5				88	6	6	-1	-1	0	0	0
+Giảm thời gian đóng băng 9				106	40	40	-1	-1	0	0	0
+Nội lực8				89	139	139	-1	-1	0	0	0
+Thân pháp 7				98	20	20	-1	-1	0	0	0
+Phục hồi trạng thái công kích 6				113	40	40	-1	-1	0	0	0
+Phục hồi Sinh lực 6				88	5	5	-1	-1	0	0	0
+Giảm choáng 5				110	40	40	-1	-1	0	0	0
+Sinh lực 12				85	188	188	-1	-1	0	0	0
+Sinh lực 13				85	187	187	-1	-1	0	0	0
+Nội lực9				89	191	191	-1	-1	0	0	0
+Sinh lực 13				85	180	180	-1	-1	0	0	0
+Nội lực9				89	132	132	-1	-1	0	0	0
+Tốc độ chạy 9				111	40	40	-1	-1	0	0	0
+Sinh lực 14				85	200	200	-1	-1	0	0	0
+Sinh khí 9				99	19	19	-1	-1	0	0	0
+Kinh nghiệm 1				176	15	25	-1	-1	0	0	0
+Phòng thủ 8				114	8	12	-1	-1	0	0	0

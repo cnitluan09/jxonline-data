@@ -1,0 +1,102 @@
+﻿Name	Quality	Genre	Detail	Particular	Level	GoodsFive	Magiclevel	ItemValue	ItemRate
+tên vật phẩm 	có phải là Hoàng Kim hay không? 	Loại lớn	Phân loại	Loại nhỏ 	đẳng cấp	Ngũ Hành	Đẳng cấp Ma Pháp	Lượng giá trị 	Tỷ lệ 
+Rương cũ 	0	6	1	902	1	0	0	6000000	4000
+Thần bí khoáng thạch	0	6	1	398	1	0	0	100000000	2
+Huyền Tinh Khoáng Thạch cấp 4	0	6	1	147	4	0	0	900000	260
+Huyền Tinh Khoáng Thạch cấp 5	0	6	1	147	5	0	0	3300000	100
+Huyền Tinh Khoáng Thạch cấp 6	0	6	1	147	6	0	0	12600000	50
+Huyền Tinh Khoáng Thạch cấp 7	0	6	1	147	7	0	0	36770000	10
+Huyền Tinh Khoáng Thạch cấp 8	0	6	1	147	8	0	0	126040000	2
+Phúc Duyên Lộ (Tiểu) 	0	6	1	122	1	0	0	600000	200
+Phúc Duyên Lộ (Trung) 	0	6	1	123	1	0	0	1200000	76
+Phúc Duyên Lộ (Đại) 	0	6	1	124	1	0	0	3000000	50
+Tiên Thảo Lộ 	0	6	1	71	1	0	0	400000	200
+Tinh Hồng Bảo Thạch	0	4	353	1	1	0	0	4500000	100
+Lam Thủy Tinh	0	4	238	1	1	0	0	6000000	100
+Lục Thủy Tinh	0	4	240	1	1	0	0	6000000	100
+Tử Thủy Tinh	0	4	239	1	1	0	0	6000000	100
+Tẩy Tủy Kinh	0	6	1	22	1	0	0	42000000	10
+Võ Lâm Mật Tịch	0	6	1	26	1	0	0	55000000	10
+Định Quốc Thanh Sa Trường Sam	1	159	1	1	1	0	0	80000000	10
+Định Quốc Ô Sa Phát Quán	1	160	1	1	1	0	0	180000000	10
+Định Quốc Xích Quyên Nhuyễn Ngoa	1	161	1	1	1	0	0	15000000	10
+Định Quốc Tử Đằng Hộ uyển	1	162	1	1	1	0	0	15000000	10
+Định Quốc Ngân Tàm Yêu đái	1	163	1	1	1	0	0	15000000	10
+An Bang Băng Tinh Thạch Hạng Liên	1	164	1	1	1	0	0	260000000	10
+An Bang Cúc Hoa Thạch Chỉ hoàn	1	165	1	1	1	0	0	260000000	10
+An Bang Điền Hoàng Thạch Ngọc Bội	1	166	1	1	1	0	0	180000000	10
+An Bang Kê Huyết Thạch Giới Chỉ 	1	167	1	1	1	0	0	260000000	10
+Kim Cang Bất phá. Đồng hành Mật tịch 	0	6	1	834	6	0	0	5000000	100
+Bách Độc Bất Xâm. Đồng hành Mật tịch 	0	6	1	835	6	0	0	5000000	100
+Băng Tuyết Sơ Dung. Đồng hành Mật tịch 	0	6	1	836	6	0	0	5000000	100
+Chân Hỏa Kháng Lực. Đồng hành Mật tịch 	0	6	1	837	6	0	0	5000000	100
+Lôi Đình Hộ giáp. Đồng hành Mật tịch 	0	6	1	838	6	0	0	5000000	100
+Bình Hoà Khí Quyết. Đồng hành Mật tịch 	0	6	1	849	6	0	0	5000000	90
+Hư Không Thiểm ảnh. Đồng hành Mật tịch 	0	6	1	850	6	0	0	5000000	90
+Hội Thần Tĩnh tâm. Đồng hành Mật tịch 	0	6	1	851	6	0	0	5000000	90
+Vô Niệm Vô Kinh. Đồng hành Mật tịch 	0	6	1	852	6	0	0	5000000	90
+Ngũ Hành Vô Tướng. Đồng hành Mật tịch 	0	6	1	853	6	0	0	5000000	90
+Di Khí Phiêu Tung. Đồng hành Mật tịch 	0	6	1	854	6	0	0	5000000	90
+Hoa Khí Điệp Vũ. Đồng hành Mật tịch 	0	6	1	855	6	0	0	5000000	90
+Vô Nhân Vô Ngã. Đồng hành Mật tịch 	0	6	1	901	6	0	0	5000000	90
+Tính Ngạo Tam Đông. Đồng hành Mật tịch 	0	6	1	859	6	0	0	5000000	90
+Điểm Huyết Tiệt Mạch. Đồng hành Mật tịch 	0	6	1	860	6	0	0	5000000	90
+Vạn Độc Bất Phục. Đồng hành Mật tịch 	0	6	1	861	6	0	0	5000000	90
+Thân Khinh Như Yến. Đồng hành Mật tịch 	0	6	1	862	6	0	0	5000000	90
+Ngưng Âm Quy Nguyên. Đồng hành Mật tịch 	0	6	1	863	6	0	0	5000000	90
+Dịch Cốt Kinh. Đồng hành Mật tịch 	0	6	1	864	6	0	0	5000000	90
+Thúc Thân Thuật. Đồng hành Mật tịch 	0	6	1	865	6	0	0	5000000	90
+Hoãn Thân Thuật. Đồng hành Mật tịch 	0	6	1	866	6	0	0	5000000	90
+Huyền Mục Định Thân Thuật. Đồng hành Mật tịch 	0	6	1	867	6	0	0	5000000	90
+ích Thọ Âm Dương. Đồng hành Mật tịch 	0	6	1	868	6	0	0	5000000	90
+An Phủ Chi Ngữ. Đồng hành Mật tịch 	0	6	1	869	6	0	0	5000000	90
+Tam Sinh Hữu Hạnh. Đồng hành Mật tịch 	0	6	1	870	6	0	0	5000000	90
+Quỷ Mê Ma Hoặc. Đồng hành Mật tịch 	0	6	1	871	6	0	0	5000000	90
+Đoạt Mệnh Triền Nhiễu. Đồng hành Mật tịch 	0	6	1	872	6	0	0	5000000	90
+Yêu Hồ Trái ảnh. Đồng hành Mật tịch 	0	6	1	873	6	0	0	5000000	90
+Hoặc Thần Loạn Tâm. Đồng hành Mật tịch 	0	6	1	874	6	0	0	5000000	90
+Cô Thân Toái ảnh. Đồng hành Mật tịch 	0	6	1	875	6	0	0	5000000	90
+Tử Vong Ki Bán. Đồng hành Mật tịch 	0	6	1	876	6	0	0	5000000	90
+Thâm Hồn Niệm Xướng. Đồng hành Mật tịch 	0	6	1	877	6	0	0	5000000	90
+Cập Hồn Chú. Đồng hành Mật tịch 	0	6	1	878	6	0	0	5000000	90
+Hóa Tủy Vô ý. Đồng hành Mật tịch 	0	6	1	879	6	0	0	5000000	90
+Dung Cốt Vô Tung. Đồng hành Mật tịch 	0	6	1	880	6	0	0	5000000	90
+ám Độc Chi Thủ. Đồng hành Mật tịch 	0	6	1	882	6	0	0	5000000	90
+Tam Phục Chi Khí. Đồng hành Mật tịch 	0	6	1	883	6	0	0	5000000	90
+Kim Cang Bất phá. Đồng hành Mật tịch 	0	6	1	834	7	0	0	6000000	40
+Bách Độc Bất Xâm. Đồng hành Mật tịch 	0	6	1	835	7	0	0	6000000	40
+Băng Tuyết Sơ Dung. Đồng hành Mật tịch 	0	6	1	836	7	0	0	6000000	40
+Chân Hỏa Kháng Lực. Đồng hành Mật tịch 	0	6	1	837	7	0	0	6000000	40
+Lôi Đình Hộ giáp. Đồng hành Mật tịch 	0	6	1	838	7	0	0	6000000	40
+Bình Hoà Khí Quyết. Đồng hành Mật tịch 	0	6	1	849	7	0	0	6000000	30
+Hư Không Thiểm ảnh. Đồng hành Mật tịch 	0	6	1	850	7	0	0	6000000	30
+Hội Thần Tĩnh tâm. Đồng hành Mật tịch 	0	6	1	851	7	0	0	6000000	30
+Vô Niệm Vô Kinh. Đồng hành Mật tịch 	0	6	1	852	7	0	0	6000000	30
+Ngũ Hành Vô Tướng. Đồng hành Mật tịch 	0	6	1	853	7	0	0	6000000	30
+Di Khí Phiêu Tung. Đồng hành Mật tịch 	0	6	1	854	7	0	0	6000000	30
+Hoa Khí Điệp Vũ. Đồng hành Mật tịch 	0	6	1	855	7	0	0	6000000	30
+Vô Nhân Vô Ngã. Đồng hành Mật tịch 	0	6	1	901	7	0	0	6000000	30
+Tính Ngạo Tam Đông. Đồng hành Mật tịch 	0	6	1	859	7	0	0	6000000	30
+Điểm Huyết Tiệt Mạch. Đồng hành Mật tịch 	0	6	1	860	7	0	0	6000000	30
+Vạn Độc Bất Phục. Đồng hành Mật tịch 	0	6	1	861	7	0	0	6000000	30
+Thân Khinh Như Yến. Đồng hành Mật tịch 	0	6	1	862	7	0	0	6000000	30
+Ngưng Âm Quy Nguyên. Đồng hành Mật tịch 	0	6	1	863	7	0	0	6000000	30
+Dịch Cốt Kinh. Đồng hành Mật tịch 	0	6	1	864	7	0	0	6000000	30
+Thúc Thân Thuật. Đồng hành Mật tịch 	0	6	1	865	7	0	0	6000000	30
+Hoãn Thân Thuật. Đồng hành Mật tịch 	0	6	1	866	7	0	0	6000000	30
+Huyền Mục Định Thân Thuật. Đồng hành Mật tịch 	0	6	1	867	7	0	0	6000000	30
+ích Thọ Âm Dương. Đồng hành Mật tịch 	0	6	1	868	7	0	0	6000000	30
+An Phủ Chi Ngữ. Đồng hành Mật tịch 	0	6	1	869	7	0	0	6000000	30
+Tam Sinh Hữu Hạnh. Đồng hành Mật tịch 	0	6	1	870	7	0	0	6000000	30
+Quỷ Mê Ma Hoặc. Đồng hành Mật tịch 	0	6	1	871	7	0	0	6000000	30
+Đoạt Mệnh Triền Nhiễu. Đồng hành Mật tịch 	0	6	1	872	7	0	0	6000000	30
+Yêu Hồ Trái ảnh. Đồng hành Mật tịch 	0	6	1	873	7	0	0	6000000	30
+Hoặc Thần Loạn Tâm. Đồng hành Mật tịch 	0	6	1	874	7	0	0	6000000	30
+Cô Thân Toái ảnh. Đồng hành Mật tịch 	0	6	1	875	7	0	0	6000000	30
+Tử Vong Ki Bán. Đồng hành Mật tịch 	0	6	1	876	7	0	0	6000000	30
+Thâm Hồn Niệm Xướng. Đồng hành Mật tịch 	0	6	1	877	7	0	0	6000000	30
+Cập Hồn Chú. Đồng hành Mật tịch 	0	6	1	878	7	0	0	6000000	30
+Hóa Tủy Vô ý. Đồng hành Mật tịch 	0	6	1	879	7	0	0	6000000	30
+Dung Cốt Vô Tung. Đồng hành Mật tịch 	0	6	1	880	7	0	0	6000000	30
+ám Độc Chi Thủ. Đồng hành Mật tịch 	0	6	1	882	7	0	0	6000000	30
+Tam Phục Chi Khí. Đồng hành Mật tịch 	0	6	1	883	7	0	0	6000000	30

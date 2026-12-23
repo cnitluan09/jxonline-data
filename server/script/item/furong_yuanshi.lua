@@ -1,0 +1,11 @@
+﻿
+Include("\\script\\lib\\string.lua")
+
+function GetDesc(nItem)
+	local series = GetItemSeries(nItem)
+	return "<color=blue>Phối hợp Huyền Tinh Khoáng Thạch có thể kích hoạt"..toSeries(series).."<color=blue> <color=dblue>thuộc tính ẩn<color> thứ 4 trên trang bị màu xanh"
+end
+
+function main(nItem)
+	return 1
+end

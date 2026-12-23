@@ -1,0 +1,51 @@
+﻿NAME	GENRE	DETAILTYPE	PARTICULAR	VALUE%
+Cửu Tiết Xương Vĩ Ngoa	0	5	0	85
+Thiên Tàm Ngoa	0	5	1	100
+Kim Lũ hài	0	5	2	45
+Phi Phụng Ngoa	0	5	3	50
+Thiên Tàm Yêu Đái	0	6	0	85
+Bạch Kim Yêu Đái	0	6	1	100
+Tỳ Lô mão	0	7	0	75
+Ngũ lão quán	0	7	1	45
+Tu La Phát kết	0	7	2	90
+Thông Thiên Phát Quán	0	7	3	100
+Yểm Nhật khôi	0	7	4	90
+Trích Tinh hoàn	0	7	5	80
+Ô Tàm Mão	0	7	6	55
+Quan Âm Phát Quán	0	7	7	40
+Âm Dương Vô Cực quán	0	7	8	35
+Huyền Tê Diện Tráo	0	7	9	45
+Long Huyết Đầu hoàn	0	7	10	40
+Long Lân Khôi	0	7	11	35
+Thanh Tinh Thoa	0	7	12	50
+Kim Phụng Triển Sí 	0	7	13	40
+Long Phụng Huyết Ngọc Trạc	0	8	0	60
+Thiên Tàm Hộ Uyển	0	8	1	100
+Thất Bảo Cà Sa	0	2	0	65
+Chân Vũ Thánh Y	0	2	1	40
+Thiên Nhẫn Mật Trang	0	2	2	85
+Giáng Sa Bào	0	2	3	95
+Đường Nghê giáp	0	2	4	100
+Vạn Lưu Quy Tông Y	0	2	5	55
+Tuyền Long bào	0	2	6	50
+Thất Bảo cà sa 	0	2	7	35
+Long Tiêu đạo y	0	2	8	25
+Cửu Vĩ Bạch Hồ trang	0	2	9	50
+Trầm Hương sam	0	2	10	35
+Tích Lịch Kim Phụng giáp	0	2	11	50
+Vạn Chúng Tề Tâm Y	0	2	12	30
+Lưu Tiên Quần	0	2	13	25
+Thất Bảo Cà Sa	0	2	14	65
+Chân Vũ Thánh Y	0	2	15	40
+Thiên Nhẫn Mật Trang	0	2	16	85
+Giáng Sa Bào	0	2	17	95
+Đường Nghê giáp	0	2	18	100
+Vạn Lưu Quy Tông Y	0	2	19	55
+Tuyền Long bào	0	2	20	50
+Thất Bảo cà sa 	0	2	21	35
+Long Tiêu đạo y	0	2	22	25
+Cửu Vĩ Bạch Hồ trang	0	2	23	50
+Trầm Hương sam	0	2	24	35
+Tích Lịch Kim Phụng giáp	0	2	25	50
+Vạn Chúng Tề Tâm Y	0	2	26	30
+Lưu Tiên Quần	0	2	27	25

@@ -1,0 +1,11 @@
+﻿TableId	AwardName	LuaBuff	Count	Rate	AwardId	ActivityId	News	
+71	Tiên Thảo Lộ	{tbProp={6,1,71,1,0,0},}	1	5	632	17		
+71	Cẩm nang thay đổi trời đất	{tbProp={6,1,1781,1,0,0}, tbParam = {60},}	1	3	633	17		
+71	Huyền Viên Lệnh	{tbProp={6,1,2351,1,0,0},}	1	0.008	634	17		
+71	Thương Lang Lệnh	{tbProp={6,1,2352,1,0,0},}	1	0.05	635	17		
+71	Vân Lộc Lệnh	{tbProp={6,1,2353,1,0,0},}	1	2	636	17		
+71	Tiên Thảo Lộ đặc biệt	{tbProp={6,1,1181,1,0,0},}	3	2	637	17		
+71	Đại Lực hoàn	{tbProp={6,0,3,1,0,0},}	1	25	638	17		
+71	Phi Tốc hoàn	{tbProp={6,0,6,1,0,0},}	1	25	639	17		
+71	Quả Huy Hoàng (cao) 	{tbProp={6,1,906,1,0,0},nExpiredTime=10080,}	1	10	640	17		
+71	Khiêu chiến Lễ bao	{tbProp={6,1,2006,1,0,0},}	1	27.942	641	17		

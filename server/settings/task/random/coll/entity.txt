@@ -1,0 +1,98 @@
+﻿TaskName	TaskType	Genre	Detail	Particular	Level	GoodsFive	Quality	GoodsNum	DelGoods	Money	KillNpcName	TalkNpcName	TalkNpcMap	TaskText
+Tên nhiệm vụ 	Loại hình nhiệm vụ 	Tổng loại	Phân loại	Loại nhỏ 	đẳng cấp	Ngũ Hành	Mã số Hoàng Kim	Số lượng	có thể xóa  	Giá 	Mã số thống kê số lượng quái bị giết	Tên nhân vật Đối thoại	Khu vực nhân vật Đối thoại	Miêu tả nhiệm vụ 
+Ngẫu nhiên_Thu thập_Trường Mệnh hoàn	Đối thoại											Vệ binh thành môn 	Lâm An	
+Ngẫu nhiên_Thu thập_Trường Mệnh hoàn	thu thập vật phẩm 	6	0	1	n	n		2	1					
+
+Ngẫu nhiên_Thu thập_Gia Bào hoàn	Đối thoại											Vệ binh thành môn 	Lâm An	
+Ngẫu nhiên_Thu thập_Gia Bào hoàn	thu thập vật phẩm 	6	0	2	n	n		2	1					
+
+Ngẫu nhiên_Thu thập_Đại Lực hoàn	Đối thoại											Vệ binh thành môn 	Lâm An	
+Ngẫu nhiên_Thu thập_Đại Lực hoàn	thu thập vật phẩm 	6	0	3	n	n		1	1					
+
+Ngẫu nhiên_Thu thập_Cao Thiểm hoàn	Đối thoại											Vệ binh thành môn 	Lâm An	
+Ngẫu nhiên_Thu thập_Cao Thiểm hoàn	thu thập vật phẩm 	6	0	4	n	n		2	1					
+
+Ngẫu nhiên_Thu thập_Cao Trung hoàn	Đối thoại											Vệ binh thành môn 	Lâm An	
+Ngẫu nhiên_Thu thập_Cao Trung hoàn	thu thập vật phẩm 	6	0	5	n	n		2	1					
+
+Ngẫu nhiên_Thu thập_Phi Tốc hoàn	Đối thoại											Vệ binh thành môn 	Lâm An
+Ngẫu nhiên_Thu thập_Phi Tốc hoàn	thu thập vật phẩm 	6	0	6	n	n		1	1				
+
+Ngẫu nhiên_Thu thập_Băng Phòng hoàn	Đối thoại											Vệ binh thành môn 	Lâm An
+Ngẫu nhiên_Thu thập_Băng Phòng hoàn	thu thập vật phẩm 	6	0	7	n	n		2	1				
+
+Ngẫu nhiên_Thu thập_Lôi phòng hoàn	Đối thoại											Vệ binh thành môn 	Lâm An
+Ngẫu nhiên_Thu thập_Lôi phòng hoàn	thu thập vật phẩm 	6	0	8	n	n		2	1				
+
+Ngẫu nhiên_Thu thập_Hỏa phòng hoàn	Đối thoại											Vệ binh thành môn 	Lâm An
+Ngẫu nhiên_Thu thập_Hỏa phòng hoàn	thu thập vật phẩm 	6	0	9	n	n		2	1				
+
+Ngẫu nhiên_Thu thập_Độc phòng hoàn	Đối thoại											Vệ binh thành môn 	Lâm An
+Ngẫu nhiên_Thu thập_Độc phòng hoàn	thu thập vật phẩm 	6	0	10	n	n		2	1				
+
+
+Ngẫu nhiên_Thu thập_Huyền Thiết Nguyên Khoáng	Đối thoại											Thợ rèn	Thành Đô
+Ngẫu nhiên_Thu thập_Huyền Thiết Nguyên Khoáng	thu thập vật phẩm 	6	1	149	n	n		3	1				
+
+Ngẫu nhiên_Thu thập_Khổng Tước Nguyên Thạch 	Đối thoại											Thợ rèn	Thành Đô
+Ngẫu nhiên_Thu thập_Khổng Tước Nguyên Thạch 	thu thập vật phẩm 	6	1	150	n	n		2	1				
+
+Ngẫu nhiên_Thu thập_Mật Ngân Nguyên Khoáng	Đối thoại											Thợ rèn	Thành Đô
+Ngẫu nhiên_Thu thập_Mật Ngân Nguyên Khoáng	thu thập vật phẩm 	6	1	151	n	n		3	1				
+
+Ngẫu nhiên_Thu thập_Phù Dung Nguyên Thạch 	Đối thoại											Thợ rèn	Thành Đô
+Ngẫu nhiên_Thu thập_Phù Dung Nguyên Thạch 	thu thập vật phẩm 	6	1	152	n	n		2	1				
+
+Ngẫu nhiên_Thu thập_Chu Sa Nguyên Khoáng	Đối thoại											Thợ rèn	Thành Đô
+Ngẫu nhiên_Thu thập_Chu Sa Nguyên Khoáng	thu thập vật phẩm 	6	1	153	n	n		3	1				
+
+Ngẫu nhiên_Thu thập_Chung Nhũ Nguyên Thạch 	Đối thoại											Thợ rèn	Thành Đô
+Ngẫu nhiên_Thu thập_Chung Nhũ Nguyên Thạch 	thu thập vật phẩm 	6	1	154	n	n		2	1				
+
+Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 	Đối thoại											Niếp Thí Trần	Tương Dương
+Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 	thu thập vật phẩm 	6	1	400	90	0		1	1				
+
+Ngẫu nhiên_Thu thập__Sát Thủ Giản cấp 90 (Mộc) 	Đối thoại											Niếp Thí Trần	Tương Dương
+Ngẫu nhiên_Thu thập__Sát Thủ Giản cấp 90 (Mộc) 	thu thập vật phẩm 	6	1	400	90	1		1	1				
+
+Ngẫu nhiên_Thu thập_ Sát Thủ Giản cấp 90 (Thủy) 	Đối thoại											Niếp Thí Trần	Tương Dương
+Ngẫu nhiên_Thu thập_ Sát Thủ Giản cấp 90 (Thủy) 	thu thập vật phẩm 	6	1	400	90	2		1	1				
+
+Ngẫu nhiên_Thu thập_ Sát Thủ Giản cấp 90 (Hỏa) 	Đối thoại											Niếp Thí Trần	Tương Dương
+Ngẫu nhiên_Thu thập_ Sát Thủ Giản cấp 90 (Hỏa) 	thu thập vật phẩm 	6	1	400	90	3		1	1				
+
+Ngẫu nhiên_Thu thập_ Sát Thủ Giản cấp 90 (Thổ) 	Đối thoại											Niếp Thí Trần	Tương Dương
+Ngẫu nhiên_Thu thập_ Sát Thủ Giản cấp 90 (Thổ) 	thu thập vật phẩm 	6	1	400	90	4		1	1				
+
+Ngẫu nhiên_Thu thập_Pháo Hoa	Đối thoại											Học trò thợ rèn 	Thành Đô
+Ngẫu nhiên_Thu thập_Pháo Hoa	thu thập vật phẩm 	6	0	11	n	n		5	1				
+
+Ngẫu nhiên_Thu thập_Phi Phong	Đối thoại											Võ lâm truyền nhân	Đại Lý
+Ngẫu nhiên_Thu thập_Phi Phong	thu thập vật phẩm 	6	1	15	n	n		2	1				
+
+Ngẫu nhiên_Thu thập_Tâm Tâm	Đối thoại											Nguyệt Hạ lão nhân	Giang Tân Thôn
+Ngẫu nhiên_Thu thập_Tâm Tâm	thu thập vật phẩm 	6	1	18	n	n		1	1				
+
+Ngẫu nhiên_Thu thập_Thiên sơn  Bảo Lộ 	Đối thoại											Chủ dược điếm 	Long Môn trấn
+Ngẫu nhiên_Thu thập_Thiên sơn  Bảo Lộ 	thu thập vật phẩm 	6	1	72	n	n		1	1				
+
+Ngẫu nhiên_Thu thập_Bách Quả Lộ 	Đối thoại											Chủ dược điếm 	Lâm An
+Ngẫu nhiên_Thu thập_Bách Quả Lộ 	thu thập vật phẩm 	6	1	73	n	n		1	1				
+
+Ngẫu nhiên_Thu thập_Tiểu Phúc Duyên	Đối thoại											Lễ Quan	Biện Kinh
+Ngẫu nhiên_Thu thập_Tiểu Phúc Duyên	thu thập vật phẩm 	6	1	122	n	n		1	1				
+
+Ngẫu nhiên_Thu thập_Đại Phúc Duyên	Đối thoại											Lễ Quan	Biện Kinh
+Ngẫu nhiên_Thu thập_Đại Phúc Duyên	thu thập vật phẩm 	6	1	124	n	n		1	1				
+
+随机_收集_一级玄晶	对话													铁匠	凤翔
+随机_收集_一级玄晶	收集物品	6	1	147	1	n		10	1						
+
+随机_收集_二级玄晶	对话													铁匠	凤翔
+随机_收集_二级玄晶	收集物品	6	1	147	2	n		5	1						
+
+随机_收集_三级玄晶	对话													铁匠	凤翔
+随机_收集_三级玄晶	收集物品	6	1	147	3	n		2	1						
+
+随机_收集_四级玄晶	对话													铁匠	凤翔
+随机_收集_四级玄晶	收集物品	6	1	147	4	n		1	1						

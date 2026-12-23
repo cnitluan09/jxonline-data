@@ -1,0 +1,129 @@
+﻿穴位名称	所属经脉ID	穴位ID（同时也是等级）	失败回退到几级	成功概率（概率基数10000）	说明文字	魔法属性ID_1	魔法属性ID_2	魔法属性ID_3	消耗真元数量	消耗护脉丹数量
+Thừa Khấp	1	1	0	10000	Ngoại công	2897	0	0	2000	1000
+Thừa Tương	1	2	0	10000	Nội công	2905	0	0	1600	800
+Liêm Tuyền	1	3	1	8000	Thân pháp	2914	0	0	1400	700
+Thiên Đột	1	4	2	7500	Sức mạnh	2922	0	0	1200	600
+Tuyền Ki	1	5	3	7000	Giới hạn sinh mệnh %	2931	0	0	1000	500
+Hoa Cái	1	6	4	5000	Hiệu quả hồi phục sinh mệnh	2939	0	0	1000	500
+Tử Cung	1	7	5	4500	Trị số cường hóa ngũ hành	2948	0	0	1000	500
+Ngọc Đường	1	8	6	4000	Trị số nhược hóa ngũ hành	2956	0	0	1000	500
+Đãn Trung	1	9	7	3900	Toàn kháng	2965	0	0	1000	500
+Trung Đình	1	10	8	3800	Bỏ qua kháng tất cả	2973	0	0	1000	500
+Cưu Vĩ	1	11	9	3700	Tăng lực sát thương	2982	0	0	1000	500
+Cự Khuyết	1	12	10	3600	Bổ sung đối với kỹ năng công kích	2990	0	0	1000	500
+Thượng Oản	1	13	11	3500	Trọng Kích	2999	0	0	1000	500
+Trung Oản	1	14	12	3400	Trọng Kích tuyệt đối	3007	0	0	1000	500
+Kiến Lí	1	15	13	3300	Hóa Giải sát thương	3016	0	0	1000	500
+Hạ Oản	1	16	14	3300	Triệt tiêu hóa giải sát thương	3024	0	0	1000	500
+Tiền Đình	2	1	0	10000	Hóa Giải sát thương	3009	0	0	2000	1000
+Bách Hội	2	2	0	10000	Triệt tiêu hóa giải sát thương	3017	0	0	1600	800
+Hậu Đình	2	3	1	8000	Ngoại công	2898	0	0	1400	700
+Cường Gian	2	4	2	7500	Nội công	2906	0	0	1200	600
+Não Hộ	2	5	3	7000	Thân pháp	2915	0	0	1000	500
+Phong Phủ	2	6	4	5000	Sức mạnh	2923	0	0	1000	500
+Nha Môn	2	7	5	4500	Giới hạn sinh mệnh %	2932	0	0	1000	500
+Đại Trùy	2	8	6	4000	Hiệu quả hồi phục sinh mệnh	2940	0	0	1000	500
+Dao Đạo	2	9	7	3900	Trị số cường hóa ngũ hành	2949	0	0	1000	500
+Thân Trụ	2	10	8	3800	Trị số nhược hóa ngũ hành	2957	0	0	1000	500
+Thần Đạo	2	11	9	3700	Toàn kháng	2966	0	0	1000	500
+Linh Đài	2	12	10	3600	Bỏ qua kháng tất cả	2974	0	0	1000	500
+Chí Dương	2	13	11	3500	Tăng lực sát thương	2983	0	0	1000	500
+Cân Súc	2	14	12	3400	Bổ sung đối với kỹ năng công kích	2991	0	0	1000	500
+Trung Xu	2	15	13	3300	Trọng Kích	3000	0	0	1000	500
+Tích Trung	2	16	14	3300	Trọng Kích tuyệt đối	3008	0	0	1000	500
+U Môn	3	1	0	0	Trọng Kích	2993	0	0	2000	1000
+Thông Cốc	3	2	0	0	Trọng Kích tuyệt đối	3001	0	0	1600	800
+Âm Đô	3	3	1	0	Hóa Giải sát thương	3010	0	0	1400	700
+Thạch Quan	3	4	2	0	Triệt tiêu hóa giải sát thương	3018	0	0	1200	600
+Thương Khúc	3	5	3	0	Ngoại công	2899	0	0	1000	500
+Khí Xung	3	6	4	0	Nội công	2907	0	0	1000	500
+Manh Du	3	7	5	0	Thân pháp	2916	0	0	1000	500
+Trung Chú	3	8	6	0	Sức mạnh	2924	0	0	1000	500
+Tứ Mãn	3	9	7	0	Giới hạn sinh mệnh %	2933	0	0	1000	500
+Khí Huyệt	3	10	8	0	Hiệu quả hồi phục sinh mệnh	2941	0	0	1000	500
+Đại Hách	3	11	9	0	Trị số cường hóa ngũ hành	2950	0	0	1000	500
+Hoành Cốt	3	12	10	0	Trị số nhược hóa ngũ hành	2958	0	0	1000	500
+Thái ất	3	13	11	0	Toàn kháng	2967	0	0	1000	500
+Quan Môn	3	14	12	0	Bỏ qua kháng tất cả	2975	0	0	1000	500
+Quy Lai	3	15	13	0	Tăng lực sát thương	2984	0	0	1000	500
+Thủy Đạo	3	16	14	0	Bổ sung đối với kỹ năng công kích	2992	0	0	1000	500
+Ngũ Xu	4	1	0	0	Tăng lực sát thương	2977	0	0	2000	1000
+Thiên Xung	4	2	0	0	Bổ sung đối với kỹ năng công kích	2985	0	0	1600	800
+Mục Song	4	3	1	0	Trọng Kích	2994	0	0	1400	700
+Thừa Linh	4	4	2	0	Trọng Kích tuyệt đối	3002	0	0	1200	600
+Quang Minh	4	5	3	0	Hóa Giải sát thương	3011	0	0	1000	500
+Huyền Chung	4	6	4	0	Triệt tiêu hóa giải sát thương	3019	0	0	1000	500
+Duy Đạo	4	7	5	0	Ngoại công	2900	0	0	1000	500
+Phù Bạch	4	8	6	0	Nội công	2908	0	0	1000	500
+Hoàn Cốt	4	9	7	0	Thân pháp	2917	0	0	1000	500
+Bổn Thần	4	10	8	0	Sức mạnh	2925	0	0	1000	500
+Dương Bạch	4	11	9	0	Giới hạn sinh mệnh %	2934	0	0	1000	500
+Chính Doanh	4	12	10	0	Hiệu quả hồi phục sinh mệnh	2942	0	0	1000	500
+Não Không	4	13	11	0	Trị số cường hóa ngũ hành	2951	0	0	1000	500
+Ngoại Khiêu	4	14	12	0	Trị số nhược hóa ngũ hành	2959	0	0	1000	500
+Khiêu Khư	4	15	13	0	Toàn kháng	2968	0	0	1000	500
+Dương Phụ	4	16	14	0	Bỏ qua kháng tất cả	2976	0	0	1000	500
+Tình Minh	5	1	0	10000	Toàn kháng	2961	0	0	2000	1000
+Nhân Nghênh	5	2	0	10000	Bỏ qua kháng tất cả	2969	0	0	1600	800
+Bồn Khuyết	5	3	1	8000	Tăng lực sát thương	2978	0	0	1400	700
+Nhũ Căn	5	4	2	7500	Bổ sung đối với kỹ năng công kích	2986	0	0	1200	600
+Vị Kinh	5	5	3	7000	Trọng Kích	2995	0	0	1000	500
+Thận Kinh	5	6	4	5000	Trọng Kích tuyệt đối	3003	0	0	1000	500
+Âm Cốc	5	7	5	4500	Hóa Giải sát thương	3012	0	0	1000	500
+Giao Tín	5	8	6	4000	Triệt tiêu hóa giải sát thương	3020	0	0	1000	500
+Chiếu Hải	5	9	7	3900	Ngoại công	2901	0	0	1000	500
+Nhiên Cốc	5	10	8	3800	Nội công	2909	0	0	1000	500
+Hoành Cốc	5	11	9	3700	Thân pháp	2918	0	0	1000	500
+Âm Khí Xung	5	12	10	3600	Sức mạnh	2926	0	0	1000	500
+Bất Dung	5	13	11	3500	Giới hạn sinh mệnh %	2935	0	0	1000	500
+Lương Môn	5	14	12	3400	Hiệu quả hồi phục sinh mệnh	2943	0	0	1000	500
+Hoành Tì	5	15	13	3300	Trị số cường hóa ngũ hành	2952	0	0	1000	500
+Phong Long	5	16	14	3300	Trị số nhược hóa ngũ hành	2960	0	0	1000	500
+Phong Trì	6	1	0	10000	Trị số cường hóa ngũ hành	2945	0	0	2000	1000
+Tình Minh	6	2	0	10000	Trị số nhược hóa ngũ hành	2953	0	0	1600	800
+Thừa Khấp	6	3	1	8000	Toàn kháng	2962	0	0	1400	700
+Cự Liêu	6	4	2	7500	Bỏ qua kháng tất cả	2970	0	0	1200	600
+Địa Thương	6	5	3	7000	Tăng lực sát thương	2979	0	0	1000	500
+Thiên Liêu	6	6	4	5000	Bổ sung đối với kỹ năng công kích	2987	0	0	1000	500
+Cự Cốt	6	7	5	4500	Trọng Kích	2996	0	0	1000	500
+Kiên Liêu	6	8	6	4000	Trọng Kích tuyệt đối	3004	0	0	1000	500
+Phụ Dương	6	9	7	3900	Hóa Giải sát thương	3013	0	0	1000	500
+Thân Mạch	6	10	8	3800	Triệt tiêu hóa giải sát thương	3021	0	0	1000	500
+Bộc Tham	6	11	9	3700	Ngoại công	2902	0	0	1000	500
+Cư Liêu	6	12	10	3600	Nội công	2910	0	0	1000	500
+Ngũ Xứ	6	13	11	3500	Thân pháp	2919	0	0	1000	500
+Thừa Quang	6	14	12	3400	Sức mạnh	2927	0	0	1000	500
+Lạc Tức	6	15	13	3300	Giới hạn sinh mệnh %	2936	0	0	1000	500
+Thừa Sơn	6	16	14	3300	Hiệu quả hồi phục sinh mệnh	2944	0	0	1000	500
+Nội Quan	7	1	0	10000	Giới hạn sinh mệnh %	2929	0	0	2000	1000
+Liêm Tuyền	7	2	0	10000	Hiệu quả hồi phục sinh mệnh	2937	0	0	1600	800
+Thiên Đột	7	3	1	8000	Trị số cường hóa ngũ hành	2946	0	0	1400	700
+Kỳ Môn	7	4	2	7500	Trị số nhược hóa ngũ hành	2954	0	0	1200	600
+Phúc Ai	7	5	3	7000	Toàn kháng	2963	0	0	1000	500
+Đại Hoành	7	6	4	5000	Bỏ qua kháng tất cả	2971	0	0	1000	500
+Phủ Xá	7	7	5	4500	Tăng lực sát thương	2980	0	0	1000	500
+Xung Môn	7	8	6	4000	Bổ sung đối với kỹ năng công kích	2988	0	0	1000	500
+Trúc Tân	7	9	7	3900	Trọng Kích	2997	0	0	1000	500
+Thiểu Xung	7	10	8	3800	Trọng Kích tuyệt đối	3005	0	0	1000	500
+Thiểu Phủ	7	11	9	3700	Hóa Giải sát thương	3014	0	0	1000	500
+Thần Môn	7	12	10	3600	Triệt tiêu hóa giải sát thương	3022	0	0	1000	500
+Thủy Phân	7	13	11	3500	Ngoại công	2903	0	0	1000	500
+Khí Hải	7	14	12	3400	Nội công	2911	0	0	1000	500
+Trung Cực	7	15	13	3300	Thân pháp	2920	0	0	1000	500
+Khúc Cốt	7	16	14	3300	Sức mạnh	2928	0	0	1000	500
+Ngoại Quan	8	1	0	10000	Thân pháp	2913	0	0	2000	1000
+á Môn	8	2	0	10000	Sức mạnh	2921	0	0	1600	800
+Phong Phủ	8	3	1	8000	Giới hạn sinh mệnh %	2930	0	0	1400	700
+Phong Trì	8	4	2	7500	Hiệu quả hồi phục sinh mệnh	2938	0	0	1200	600
+Não Không	8	5	3	7000	Trị số cường hóa ngũ hành	2947	0	0	1000	500
+Thừa Linh	8	6	4	5000	Trị số nhược hóa ngũ hành	2955	0	0	1000	500
+Chính Doanh	8	7	5	4500	Toàn kháng	2964	0	0	1000	500
+Mục Song	8	8	6	4000	Bỏ qua kháng tất cả	2972	0	0	1000	500
+Đầu Lâm Khấp	8	9	7	3900	Tăng lực sát thương	2981	0	0	1000	500
+Dương Bạch	8	10	8	3800	Bổ sung đối với kỹ năng công kích	2989	0	0	1000	500
+Bổn Thần	8	11	9	3700	Trọng Kích	2998	0	0	1000	500
+Đầu Duy	8	12	10	3600	Trọng Kích tuyệt đối	3006	0	0	1000	500
+Kiên Tịnh	8	13	11	3500	Hóa Giải sát thương	3015	0	0	1000	500
+Thiên Liêu	8	14	12	3400	Triệt tiêu hóa giải sát thương	3023	0	0	1000	500
+Noãn Du	8	15	13	3300	Ngoại công	2904	0	0	1000	500
+Dương Giao	8	16	14	3300	Nội công	2912	0	0	1000	500

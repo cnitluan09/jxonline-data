@@ -1,0 +1,107 @@
+﻿mID	Type	TypeName	Name	Worth	P1	P2	P3	P4	P5	P6	P7	P8	P9	P10	P11	P12	Message	Announce
+1	1	Trang bị Hoàng Kim	Động Sát Bạch Kim Điêu Long Giới	0	143												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+2	1	Trang bị Hoàng Kim	Động Sát Bạch Ngọc Càn Khôn Bội	1000000000	144												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+3	1	Trang bị Hoàng Kim	Động Sát Bạch Kim Tú Phụng Giới	2000000000	145												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+4	1	Trang bị Hoàng Kim	Động Sát Phỉ Thúy Ngọc Hạng Khuyên	2000000000	146												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+5	1	Trang bị Hoàng Kim	An Bang Băng Tinh Thạch Hạng Liên	1200000000	164												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+6	1	Trang bị Hoàng Kim	An Bang Cúc Hoa Thạch Chỉ hoàn	400000000	165												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+7	1	Trang bị Hoàng Kim	An Bang Điền Hoàng Thạch Ngọc Bội	400000000	166												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+8	1	Trang bị Hoàng Kim	An Bang Kê Huyết Thạch Giới Chỉ 	500000000	167												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+9	1	Trang bị Hoàng Kim	Hiệp Cốt Thiết Huyết Sam	400000000	186												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+10	1	Trang bị Hoàng Kim	Hiệp Cốt Đa Tình Hoàn	1200000000	187												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+11	1	Trang bị Hoàng Kim	Hiệp Cốt Đan Tâm Giới	400000000	188												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+12	1	Trang bị Hoàng Kim	Hiệp Cốt Tình ý Kết	400000000	189												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+13	1	Trang bị Hoàng Kim	Nhu Tình Cân Quốc Nghê Thường	400000000	190												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+14	1	Trang bị Hoàng Kim	Nhu Tình Thục Nữ Hạng Liên	1200000000	191												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+15	1	Trang bị Hoàng Kim	Nhu Tình  Phụng Nghi Giới Chỉ 	400000000	192												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+16	1	Trang bị Hoàng Kim	Nhu Tình  Tuệ Tâm Ngọc Bội	400000000	193												Lễ quan tặng bạn 1 <name>.	<player>Lễ quan tặng bạn <player>1 bộ Trang bị Hoàng Kim:<name>, Chúc <player> Cát Tường Như ý 
+17	2	Mật tịch kỹ năng	Tụ Tiễn thuật. Bạo Vũ Lê Hoa	20000000	6	1	27	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+18	2	Mật tịch kỹ năng	Hãm Tĩnh thuật.Loạn Hoàn Kích	6000000	6	1	28	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+19	2	Mật tịch kỹ năng	Thái Cực Quyền Phổ. Quyển 3	40000000	6	1	33	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+20	2	Mật tịch kỹ năng	Thái Cực Kiếm Phổ. Quyển 2	60000000	6	1	34	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+21	2	Mật tịch kỹ năng	Vân Long Kích. Mâu pháp	30000000	6	1	35	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+22	2	Mật tịch kỹ năng	Lưu Tinh. Đao pháp	60000000	6	1	36	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+23	2	Mật tịch kỹ năng	Thiên Vương Chùy Pháp. Quyển 1	30000000	6	1	37	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+24	2	Mật tịch kỹ năng	Thiên Vương Thương pháp. Quyển 2	70000000	6	1	38	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+25	2	Mật tịch kỹ năng	Thiên Vương Đao pháp.Quyển 3	15000000	6	1	39	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+26	2	Mật tịch kỹ năng	Thúy Yên Đao pháp	30000000	6	1	40	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+27	2	Mật tịch kỹ năng	Thúy Yên Song đao	15000000	6	1	41	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+28	2	Mật tịch kỹ năng	Diệt Kiếm Mật Tịch	35000000	6	1	42	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+29	2	Mật tịch kỹ năng	Nga Mi  Phật Quang Chưởng Mật Tịch	45000000	6	1	43	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+30	2	Mật tịch kỹ năng	Phi Đao thuật. Nhiếp Hồn Nguyệt ảnh	30000000	6	1	45	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+31	2	Mật tịch kỹ năng	Phi Tiêu thuật. Cửu Cung Phi Tinh	20000000	6	1	46	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+32	2	Mật tịch kỹ năng	Ngũ Độc Chưởng Pháp. Quyển 1	20000000	6	1	47	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+33	2	Mật tịch kỹ năng	Ngũ Độc Đao pháp. Quyển 2	15000000	6	1	48	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+34	2	Mật tịch kỹ năng	Ngũ Độc Nhiếp Tâm thuật. Quyển 3	6000000	6	1	49	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+35	2	Mật tịch kỹ năng	Ngự Phong thuật	10000000	6	1	50	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+36	2	Mật tịch kỹ năng	Ngự Lôi thuật	12000000	6	1	51	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+37	2	Mật tịch kỹ năng	Ngự Tâm thuật	6000000	6	1	52	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+38	2	Mật tịch kỹ năng	Nhiếp Hồn. Chú thuật	6000000	6	1	53	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+39	2	Mật tịch kỹ năng	Cái Bang Chưởng Pháp	30000000	6	1	54	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+40	2	Mật tịch kỹ năng	Cái Bang Côn pháp	20000000	6	1	55	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+41	2	Mật tịch kỹ năng	Thiếu Lâm Quyền Pháp. Quyển 1	20000000	6	1	56	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+42	2	Mật tịch kỹ năng	Thiếu Lâm Côn pháp. Quyển 2	10000000	6	1	57	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+43	2	Mật tịch kỹ năng	Thiếu Lâm Đao pháp. Quyển 3	30000000	6	1	58	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+44	2	Mật tịch kỹ năng	Phổ Độ Mật Tịch	6000000	6	1	59	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 quyển Mật tịch kỹ năng:<name>, Chúc <player> Cát Tường Như ý 
+45	2	Bảo vật	Võ Lâm Mật Tịch	70000000	6	1	26	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 món bảo vật:<name>. Chúc <player> Cát Tường Như ý 
+46	2	Bảo vật	Tẩy Tủy Kinh	35000000	6	1	22	1									Lễ quan tặng bạn 1 quyển "<name>".	<player>Lễ quan tặng bạn <player>1 món bảo vật:<name>. Chúc <player> Cát Tường Như ý 
+47	2	Bảo vật	Lam Thủy Tinh	8000000	4	238	1	1									Lễ quan tặng bạn 1 viên <name>.	<player>Lễ quan tặng bạn <player>1 món bảo vật:<name>. Chúc <player> Cát Tường Như ý 
+48	2	Bảo vật	Lục Thủy Tinh	8000000	4	240	1	1									Lễ quan tặng bạn 1 viên <name>.	<player>Lễ quan tặng bạn <player>1 món bảo vật:<name>. Chúc <player> Cát Tường Như ý 
+49	2	Bảo vật	Tử Thủy Tinh	9000000	4	239	1	1									Lễ quan tặng bạn 1 viên <name>.	<player>Lễ quan tặng bạn <player>1 món bảo vật:<name>. Chúc <player> Cát Tường Như ý 
+50	2	Bảo vật	Tinh Hồng Bảo Thạch	9000000	4	353	1	1									Lễ quan tặng bạn 1 viên <name>.	<player>Lễ quan tặng bạn <player>1 món bảo vật:<name>. Chúc <player> Cát Tường Như ý 
+51	2	Bảo vật	Miễn Tử lệnh	0														<player>Lễ quan tặng bạn <player>1 món bảo vật:<name>. Chúc <player> Cát Tường Như ý 
+52	2	Bảo vật	Trùng Sinh lệnh	0														<player>Lễ quan tặng bạn <player>1 món bảo vật:<name>. Chúc <player> Cát Tường Như ý 
+53	2	Lễ vật thông thường	Phi Phong	200000	6	1	15	1									Lễ quan tặng bạn 1 bộ <name>.	
+54	2	Lễ vật thông thường	Hoa hồng	20000	6	0	20	1									Lễ quan tặng bạn 1 đóa <name>.	
+55	2	Lễ vật thông thường	Phúc Duyên Lộ (Đại) 	3000000	6	1	124	1									Lễ quan tặng bạn 1 <name>.	
+56	2	Lễ vật thông thường	Phúc Duyên Lộ (Trung) 	1200000	6	1	123	1									Lễ quan tặng bạn 1 <name>.	
+57	2	Lễ vật thông thường	Phúc Duyên Lộ (Tiểu) 	600000	6	1	122	1									Lễ quan tặng bạn 1 <name>.	
+58	2	Lễ vật thông thường	Thiên sơn  Bảo Lộ 	500000	6	1	72	1									Lễ quan tặng bạn 1 <name>.	
+59	2	Lễ vật thông thường	Bách Quả Lộ 	500000	6	1	73	1									Lễ quan tặng bạn 1 <name>.	
+60	2	Lễ vật thông thường	Tâm Tâm Tương ánh phù 	50000	6	1	18	1									Lễ quan tặng bạn 1 <name>.	
+61	2	Mặt nạ 	Mặt nạ - Tuyết Báo	2000000	0	11	27	1									Lễ quan tặng bạn 1 <name>.	
+62	2	Mặt nạ 	Mặt nạ - Thanh lang	2000000	0	11	30	1									Lễ quan tặng bạn 1 <name>.	
+63	2	Mặt nạ 	Mặt nạ - Nhím	2000000	0	11	35	1									Lễ quan tặng bạn 1 <name>.	
+64	2	Mặt nạ 	Mặt nạ - Gấu nâu	2000000	0	11	38	1									Lễ quan tặng bạn 1 <name>.
+65	2	Mặt nạ 	Mặt nạ -Trâu rừng	2000000	0	11	40	1									Lễ quan tặng bạn 1 <name>.
+66	2	Mặt nạ 	Mặt nạ - Nhãn Kính Mãng xà 	2000000	0	11	43	1									Lễ quan tặng bạn 1 <name>.
+67	2	Mặt nạ 	Mặt nạ - Kim Điêu	0	0	11	47	1									Lễ quan tặng bạn 1 <name>.
+68	2	Mặt nạ 	Mặt nạ - Kim Miêu	2000000	0	11	54	1									Lễ quan tặng bạn 1 <name>.
+69	2	Mặt nạ 	Mặt nạ - Kim Tơ Hầu	2000000	0	11	61	1									Lễ quan tặng bạn 1 <name>.
+70	2	Mặt nạ 	Mặt nạ - Hươu đốm	2000000	0	11	65	1									Lễ quan tặng bạn 1 <name>.
+71	2	Mặt nạ 	Mặt nạ - Heo trắng	2000000	0	11	66	1									Lễ quan tặng bạn 1 <name>.
+72	3	Trạng thái tạm thời	Nội trong nửa giờ kinh nghiệm tăng 50%	200000	531	5	1	32400									Lễ quan giúp bạn tăng thêm năng lực, có thể <name>.
+73	3	Trạng thái tạm thời	Nội trong nửa giờ kinh nghiệm tăng 100%	5000000	531	10	1	32400									Lễ quan giúp bạn tăng thêm năng lực, có thể <name>.
+74	3	Trạng thái tạm thời	Nội trong nửa giờ kinh nghiệm tăng 150%	800000	531	15	1	32400									Lễ quan giúp bạn tăng thêm năng lực, có thể <name>.
+75	3	Trạng thái tạm thời	Nội trong nửa giờ kinh nghiệm tăng 200%	1200000	531	20	1	32400									Lễ quan giúp bạn tăng thêm năng lực, có thể <name>.
+76	3	Trạng thái tạm thời	Nội trong nửa giờ Sinh lực tăng 1000 điểm	500000	527	10	1	32400									Lễ quan giúp bạn tăng thêm năng lực, có thể <name>.
+77	3	Trạng thái tạm thời	Nội trong nửa giờ Nội lực tăng 1000 điểm	500000	528	10	1	32400									Lễ quan giúp bạn tăng thêm năng lực, có thể <name>.
+78	3	Trạng thái tạm thời	Nội nửa giờ Sinh lực và Nội lực hồi phục 40điểm/giây	100000	532	10	1	32400									Lễ quan giúp bạn tăng thêm năng lực, có thể <name>.
+79	3	Trạng thái tạm thời	Nội trong nửa giờ May mắn tăng 10 điểm	200000	530	5	1	32400									Lễ quan giúp bạn tăng thêm năng lực, có thể <name>.
+80	3	Trạng thái tạm thời	Nội trong nửa giờ May mắn tăng 30 điểm	500000	530	15	1	32400									Lễ quan giúp bạn tăng thêm năng lực, có thể <name>.
+81	3	Trạng thái tạm thời	Nội trong nửa giờ May mắn tăng 50 điểm	1000000	530	25	1	32400									Lễ quan giúp bạn tăng thêm năng lực, có thể <name>.
+82	3	Trạng thái tạm thời	Nội trong nửa giờ May mắn tăng 80 điểm	2000000	530	40	1	32400									Lễ quan giúp bạn tăng thêm năng lực, có thể <name>.
+83	3	Trạng thái tạm thời	Nội trong nửa giờ May mắn tăng 100 điểm	3000000	530	50	1	32400									Lễ quan giúp bạn tăng thêm năng lực, có thể <name>.
+84	3	Trạng thái tạm thời	Nội trong nửa giờ không mất máu	0													
+85	3	Trạng thái tạm thời	Nội trong nửa giờ không Nội lực	0													
+86	2	Đại Bảo hoàn (mới) 	Công Tốc hoàn	80000	6	1	218	1									Lễ quan tặng bạn 1 <name>.
+87	2	Đại Bảo hoàn (mới) 	Bào Tốc hoàn	10000	6	1	219	1									Lễ quan tặng bạn 1 <name>.
+88	2	Đại Bảo hoàn (mới) 	Phổ Phòng hoàn	10000	6	1	220	1									Lễ quan tặng bạn 1 <name>.
+89	2	Đại Bảo hoàn (mới) 	Độc Phòng hoàn	10000	6	1	221	1									Lễ quan tặng bạn 1 <name>.
+90	2	Đại Bảo hoàn (mới) 	Băng Phòng hoàn	10000	6	1	222	1									Lễ quan tặng bạn 1 <name>.
+91	2	Đại Bảo hoàn (mới) 	Hỏa Phòng hoàn	10000	6	1	223	1									Lễ quan tặng bạn 1 <name>.
+92	2	Đại Bảo hoàn (mới) 	Lôi Phòng hoàn	10000	6	1	224	1									Lễ quan tặng bạn 1 <name>.
+93	2	Đại Bảo hoàn (mới) 	Giảm Thương hoàn	10000	6	1	225	1									Lễ quan tặng bạn 1 <name>.
+94	2	Đại Bảo hoàn (mới) 	Giảm Hôn hoàn	10000	6	1	226	1									Lễ quan tặng bạn 1 <name>.
+95	2	Đại Bảo hoàn (mới) 	Giảm Độc hoàn	10000	6	1	227	1									Lễ quan tặng bạn 1 <name>.
+96	2	Đại Bảo hoàn (mới) 	Giảm Băng hoàn	10000	6	1	228	1									Lễ quan tặng bạn 1 <name>.
+97	2	Đại Bảo hoàn (mới) 	Phổ Công hoàn	10000	6	1	229	1									Lễ quan tặng bạn 1 <name>.
+98	2	Đại Bảo hoàn (mới) 	Độc Công hoàn	10000	6	1	230	1									Lễ quan tặng bạn 1 <name>.
+99	2	Đại Bảo hoàn (mới) 	Băng Công hoàn	10000	6	1	231	1									Lễ quan tặng bạn 1 <name>.
+100	2	Đại Bảo hoàn (mới) 	Hỏa Công hoàn	10000	6	1	232	1									Lễ quan tặng bạn 1 <name>.
+101	2	Đại Bảo hoàn (mới) 	Lôi Công hoàn	10000	6	1	233	1									Lễ quan tặng bạn 1 <name>.
+102	2	Đại Bảo hoàn (mới) 	Trường Mệnh hoàn	10000	6	1	234	1									Lễ quan tặng bạn 1 <name>.
+103	2	Đại Bảo hoàn (mới) 	Trường Nội hoàn	10000	6	1	235	1									Lễ quan tặng bạn 1 <name>.
+104	4	Trị kinh nghiệm	Trị kinh nghiệm 1vạn 	20000	10000												Lễ quan tặng bạn <name>.
+105	4	Trị kinh nghiệm	Trị kinh nghiệm 5 vạn	100000	50000												Lễ quan tặng bạn <name>.
+106	4	Trị kinh nghiệm	Trị kinh nghiệm 10 vạn	200000	100000												Lễ quan tặng bạn <name>.

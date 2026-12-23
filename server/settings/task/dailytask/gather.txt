@@ -1,0 +1,5 @@
+﻿TaskId	TaskName	MapId	MapName	GatherName	G	D	P	GatherCount
+1		141	Thành Đô đông	Kiếm Tâm Hải Đường	6	1	2567	3
+2		193	Đại lý bắc	Hiệp Hương Thảo	6	1	2568	3
+3		92	Dương Châu đông	Tình Nghĩa Kim Lan	6	1	2569	3
+4		167	Phượng Tường nam	Duyên Trường Thanh Liên	6	1	2570	3

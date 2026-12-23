@@ -1,0 +1,5 @@
+﻿MAPID	POSX	POSY	MAPNAME
+78	1753	3121	Tương Dương
+78	1679	3462	Tương Dương
+78	1369	3411	Tương Dương
+78	1379	3141	Tương Dương

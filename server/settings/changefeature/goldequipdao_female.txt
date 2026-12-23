@@ -1,0 +1,11 @@
+﻿Name	Feature	Price
+Đao	128	100
+Đại Phong Đao	22	100
+Đại Phong Đao	75	100
+Đao Hệ Kim	32	100
+Đao Hệ Mộc	34	100
+Đao Hệ Thủy	54	100
+Đao Hệ Hỏa	55	100
+Đao Hệ Thổ	35	100
+Đao Tím	56	100
+Đao Vàng	52	100

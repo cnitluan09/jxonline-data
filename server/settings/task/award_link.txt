@@ -1,0 +1,140 @@
+﻿Num	Name	Quality	Genre	Detail	Particular	Level	GoodsFive	Magiclevel	TaskValue
+100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1000	Tử Thủy Tinh	0	4	239	1	0	1	0	10000
+1000	Lam Thủy Tinh	0	4	238	1	0	1	0	10000
+1000	Lục Thủy Tinh	0	4	240	1	0	1	0	10000
+1100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2000	Tinh Hồng Bảo Thạch	0	4	353	1	0	1	0	10000
+2100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3000	Bàn Nhược Tâm Kinh	0	6	1	12	0	1	0	10000
+3100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4000	Tẩy Tủy Kinh	0	6	1	22	0	1	0	10000
+4100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5000	Võ Lâm Mật Tịch	0	6	1	26	0	1	0	10000
+5100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6000	Lưu Tinh. Đao pháp	0	6	1	36	0	1	0	10000
+6000	Thái Cực Quyền Phổ. Quyển 3	0	6	1	33	0	1	0	10000
+6000	Cái Bang Chưởng Pháp	0	6	1	54	0	1	0	10000
+6000	Thái Cực Kiếm Phổ. Quyển 2	0	6	1	34	0	1	0	10000
+6000	Nga Mi  Phật Quang Chưởng Mật Tịch	0	6	1	43	0	1	0	10000
+6000	Thiên Vương Thương pháp. Quyển 2	0	6	1	38	0	1	0	10000
+6000	Diệt Kiếm Mật Tịch	0	6	1	42	0	1	0	10000
+6000	Cái Bang Côn pháp	0	6	1	55	0	1	0	10000
+6000	Tụ Tiễn thuật. Bạo Vũ Lê Hoa	0	6	1	27	0	1	0	10000
+6000	Phi Đao thuật. Nhiếp Hồn Nguyệt ảnh	0	6	1	45	0	1	0	10000
+6000	Thiên Vương Chùy Pháp. Quyển 1	0	6	1	37	0	1	0	10000
+6000	Thúy Yên Đao pháp	0	6	1	40	0	1	0	10000
+6000	Thúy Yên Song đao	0	6	1	41	0	1	0	10000
+6000	Phi Tiêu thuật. Cửu Cung Phi Tinh	0	6	1	46	0	1	0	10000
+6000	Ngũ Độc Chưởng Pháp. Quyển 1	0	6	1	47	0	1	0	10000
+6000	Ngự Lôi thuật	0	6	1	51	0	1	0	10000
+6000	Ngự Phong thuật	0	6	1	50	0	1	0	10000
+6000	Vân Long Kích. Mâu pháp	0	6	1	35	0	1	0	10000
+6000	Thiên Vương Đao pháp.Quyển 3	0	6	1	39	0	1	0	10000
+6000	Ngũ Độc Đao pháp. Quyển 2	0	6	1	48	0	1	0	10000
+6000	Thiếu Lâm Đao pháp. Quyển 3	0	6	1	58	0	1	0	10000
+6000	Hãm Tĩnh thuật.Loạn Hoàn Kích	0	6	1	28	0	1	0	10000
+6000	Ngũ Độc Nhiếp Tâm thuật. Quyển 3	0	6	1	49	0	1	0	10000
+6000	Ngự Tâm thuật	0	6	1	52	0	1	0	10000
+6000	Nhiếp Hồn. Chú thuật	0	6	1	53	0	1	0	10000
+6000	Thiếu Lâm Quyền Pháp. Quyển 1	0	6	1	56	0	1	0	10000
+6000	Thiếu Lâm Côn pháp. Quyển 2	0	6	1	57	0	1	0	10000
+6000	Phổ Độ Mật Tịch	0	6	1	59	0	1	0	10000
+6100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7000	Định Quốc Ô Sa Phát Quán	1	160	0	0	0	1	0	10000
+7000	Định Quốc Thanh Sa Trường Sam	1	159	0	0	0	1	0	10000
+7000	Định Quốc Tử Đằng Hộ uyển	1	162	0	0	0	1	0	10000
+7000	Định Quốc Xích Quyên Nhuyễn Ngoa	1	161	0	0	0	1	0	10000
+7000	Định Quốc Ngân Tàm Yêu đái	1	163	0	0	0	1	0	10000
+7100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+8000	An Bang Băng Tinh Thạch Hạng Liên	1	164	0	0	0	1	0	10000
+8000	An Bang Kê Huyết Thạch Giới Chỉ 	1	167	0	0	0	1	0	10000
+8000	An Bang Điền Hoàng Thạch Ngọc Bội	1	166	0	0	0	1	0	10000
+8000	An Bang Cúc Hoa Thạch Chỉ hoàn	1	165	0	0	0	1	0	10000
+8000	Mộng Long Kim Ti Chính Hồng Cà Sa	1	2	0	0	0	1	0	10000
+8000	Tứ Không Giáng Ma Giới đao	1	11	0	0	0	1	0	10000
+8000	Phục Ma Tử Kim Côn	1	6	0	0	0	1	0	10000
+8000	Kế Nghiệp Bôn Lôi Toàn Long thương	1	21	0	0	0	1	0	10000
+8000	Ngự Long Lượng Ngân Bảo đao	1	26	0	0	0	1	0	10000
+8000	Địa Phách Hắc Diệm Xung Thiên Liên	1	87	0	0	0	1	0	10000
+8000	Băng Hàn Đơn Chỉ Phi Đao	1	71	0	0	0	1	0	10000
+8000	Sâm Hoang Phi Tinh Đoạt Hồn	1	81	0	0	0	1	0	10000
+8000	Thiên Quang Định Tâm Ngưng Thần Phù 	1	77	0	0	0	1	0	10000
+8000	Chú Phược Diệt Lôi Cảnh Phù 	1	67	0	0	0	1	0	10000
+8000	Minh ảo Tà Sát Độc Nhận	1	61	0	0	0	1	0	10000
+8000	Tê Hoàng Phụng Nghi đao	1	46	0	0	0	1	0	10000
+8000	Bích Hải Uyên Ương Liên Hoàn đao	1	51	0	0	0	1	0	10000
+8000	Vô Ma Hồng Truy Nhuyễn Tháp hài	1	40	0	0	0	1	0	10000
+8000	Vô Ma Tẩy Tượng Ngọc Khấu 	1	39	0	0	0	1	0	10000
+8000	Cập Phong Tam Thanh Phù 	1	122	0	0	0	1	0	10000
+8000	Vụ ảo Bắc Minh Đạo quán	1	136	0	0	0	1	0	10000
+8000	Sương Tinh Thiên Niên Hàn Thiết	1	126	0	0	0	1	0	10000
+8000	Lôi Khung Thiên Địa Hộ phù 	1	132	0	0	0	1	0	10000
+8000	Ma Thị sơn  Hải Phi Hồng Lý 	1	115	0	0	0	1	0	10000
+8000	Ma Hoàng án Xuất Hổ Hạng Khuyên	1	107	0	0	0	1	0	10000
+8000	Đồng Cừu Kháng Long Hộ Uyển	1	94	0	0	0	1	0	10000
+8000	Địch Khái Lục Ngọc Trượng	1	96	0	0	0	1	0	10000

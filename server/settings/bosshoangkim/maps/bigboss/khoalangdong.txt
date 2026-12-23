@@ -1,0 +1,5 @@
+﻿MAPID	POSX	POSY	MAPNAME
+75	1717	3094	Khoả Lang Động
+75	1614	3191	Khoả Lang Động
+75	1843	3169	Khoả Lang Động
+75	1793	3030	Khoả Lang Động

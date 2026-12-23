@@ -1,0 +1,20 @@
+﻿RoundStartMsg	Câu hỏi của đợt %d bắt đầu
+RoundTimeOut	Đợt này đã kết thúc
+CountDownMsg	Còn %d giây bắt đầu đợt kế tiếp, xin hãy chuẩn bị
+ActNotInDate	Hoạt động vẫn chưa bắt đầu.
+NAME	Tên
+UseTime	Thời gian sử dụng
+LimitMsg	Thật đáng tiếc, đại hiệp vẫn chưa đủ để tham gia đợt này
+AlreadyAnswer	Đợt này đã trả lời rồi.
+Question	Kết quả của %s là bao nhiêu?
+InputAnswer	Nhập đáp án
+AnswerTooLate	Trả lời quá muộn.
+Congratulate	Trả lời đúng. Thời gian sử dụng %d giây
+WrongAnswer	Trả lời sai. Kết quả đúng là %d
+ForbitWord	Nhập đáp án không chuẩn 
+NpcName	Thần toán tử
+LevelLimit	Cấp bậc không đủ %d, không thể tham gia
+InputAnswerTitle	Nhập đáp án
+LastRoundEnd	Hoạt động của ngày hôm nay đã kết thúc.
+RankTitle	Bảng xếp hạng:
+NoRank	Đợt này không có bảng xếp hạng

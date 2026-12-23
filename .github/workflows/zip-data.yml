@@ -1,0 +1,27 @@
+name: Zip Data
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  zip-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compress data into zip
+        run: |
+          zip -r -q jxonline-data.zip . \
+            -x ".git/*" ".github/*" ".gitignore" "jxonline-data.zip"
+          ls -lh jxonline-data.zip
+
+      - name: Upload zip artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: jxonline-data
+          path: jxonline-data.zip
+          retention-days: 30

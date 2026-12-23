@@ -1,0 +1,7 @@
+﻿Name	Feature	Price
+Thương	114	100
+Phá Thiên Kích	24	100
+Phá Thiên Kích	78	100
+Thương Hệ Hỏa	51	100
+Thương Hệ Kim	50	100
+Thương Hệ Kim2	48	100

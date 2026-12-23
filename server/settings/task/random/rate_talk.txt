@@ -1,0 +1,7 @@
+﻿TaskName	Rate10	Rate20	Rate30	Rate40	Rate50	Rate60	Rate70	Rate80	Rate90	Rate100
+Loại hình nhiệm vụ 	cấp độ 10	cấp độ 20	cấp độ 30	cấp độ 40	cấp độ 50	 cấp độ 60	cấp độ 70	cấp độ 80	cấp độ 90	cấp độ 100
+Ngẫu nhiên_Đối thoại_Thúy Yên Hà Mộ Tuyết	100	100	100	100	100	100	100	100	100	100
+Ngẫu nhiên_Đối thoại__ Chủ dược điếm (Tương Dương) 	100	100	100	100	100	100	100	100	100	100
+Ngẫu nhiên_Đối thoại_Vệ binh nha môn	100	100	100	100	100	100	100	100	100	100
+Ngẫu nhiên_Đối thoại_Học trò thợ rèn (Thành Đô) 	100	100	100	100	100	100	100	100	100	100
+Ngẫu nhiên_Đối thoại_ Tân Nhị Thẩm (Thành Đô) 	100	100	100	100	100	100	100	100	100	100

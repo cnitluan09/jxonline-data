@@ -1,0 +1,2 @@
+﻿Name	Feature	Price
+Vũ Khí Đường Môn	123	600

@@ -1,0 +1,255 @@
+﻿QId	Tip	Content	ChooseCount	Price	Choose1	Choose2	Choose3	Choose4	Choose5	Choose6	Choose7	Choose8	Choose9	Choose10	BeginSaleTime	EndSaleTime	BeginPayForTime	EndPayForTime	Answer	BonusRate	MaxBonus
+1	14 hào huy chương bảng 	14 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408130700	408132400	408150900	408222200	0	50	10000000
+3	15 hào huy chương bảng 	15 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408140700	408142400	408160900	408222200	3	50	10000000
+5	16 hào huy chương bảng 	16 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408150700	408152400	408170900	408222200	7	50	10000000
+7	17 hào huy chương bảng 	17 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408160700	408162400	408200900	408222200	2	50	10000000
+9	18 hào huy chương bảng 	18 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408170700	408172400	408200900	408222200	3	50	10000000
+11	19 hào huy chương bảng 	19 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408180700	408182400	408200900	408222200	7	50	10000000
+13	20 hào huy chương bảng 	20 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408190700	408192400	408210900	408222200	7	50	10000000
+15	21 hào huy chương bảng 	21 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408200700	408202400	408220900	408232200	7	50	10000000
+17	22 hào huy chương bảng 	22 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408210700	408212400	408230900	408242200	6	50	10000000
+19	23 hào huy chương bảng 	23 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408220700	408222400	408240900	408252200	3	50	10000000
+21	24 hào huy chương bảng 	24 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408230700	408232400	408250900	408262200	7	50	10000000
+23	25 hào huy chương bảng 	25 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408240700	408242400	408260900	408272200	6	50	10000000
+25	26 hào huy chương bảng 	26 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408250700	408252400	408270900	408282200	3	50	10000000
+27	27 hào huy chương bảng 	27 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408260700	408262400	408280900	408292200	5	50	10000000
+29	28 hào huy chương bảng 	28 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408270700	408272400	408290900	408302200	5	50	10000000
+31	29 hào huy chương bảng 	29 hào Trung Hoa Trung Quốc đội ở A-ten thịnh hội thượng lấy được vàng bạc huy chương đồng số lượng đan song cạnh sai 	8	5000	Chỉ cần đan 	Đan song đan 	Chỉ cần song 	Song chỉ cần 	Song song đan 	Song đan song 	Đan song song 	Song song song 			408280700	408282400	408300900	408312200	2	50	10000000
+2	14 nhật đoạt kim cạnh sai 	Nữ tử khí súng trường, nam tử hai người mười thước cầu nhảy trận chung kết quán quân người đoạt giải 	10	5000	Triệu thông minh, điền lượng / hồ giai 	Đỗ lệ, điền lượng / hồ giai 	Gia nhĩ kim na, điền lượng / hồ giai 	Triệu thông minh, hách ngươi mỗ / nữu bá lý 	Đỗ lệ, hách ngươi mỗ / nữu bá lý 	Gia nhĩ kim na, hách ngươi mỗ / nữu bá lý 	Triệu thông minh, những tuyển thủ khác 	Đỗ lệ, những tuyển thủ khác 	Những tuyển thủ khác, điền lượng / hồ giai 	Cái khác khả năng 	408130700	408132400	408150900	408222200	0	50	10000000
+4	15 nhật đoạt kim cạnh sai 	Nam tử 100 mễ bơi ếch trận chung kết quán quân, nam tử cuộc đấu bóng rỗ thắng bại 	8	5000	Tư lô đức nặc phu, Trung Hoa Trung Quốc thắng Tây Ban Nha 	Bắc đảo khang giới, Trung Hoa Trung Quốc thắng Tây Ban Nha 	Hansen, Trung Hoa Trung Quốc thắng Tây Ban Nha 	Tư lô đức nặc phu, Trung Hoa Trung Quốc phụ Tây Ban Nha 	Bắc đảo khang giới, Trung Hoa Trung Quốc phụ Tây Ban Nha 	Hansen, Trung Hoa Trung Quốc phụ Tây Ban Nha 	Những tuyển thủ khác, Trung Hoa Trung Quốc thắng Tây Ban Nha 	Những tuyển thủ khác, Trung Hoa Trung Quốc phụ Tây Ban Nha 			408140700	408142400	408160900	408222200	5	50	10000000
+6	16 nhật đoạt kim cạnh sai 	Nữ tử 100 mễ bơi ếch, nam tử thể thao đoàn thể trận chung kết quán quân 	9	5000	La tuyết đẹp, Trung Hoa Trung Quốc thể thao nam đội 	Jones, Trung Hoa Trung Quốc thể thao nam đội 	La tuyết đẹp, Mĩ Quốc thể thao nam đội 	Jones, Mĩ Quốc thể thao nam đội 	La tuyết đẹp, những quốc gia khác thể thao nam đội 	Jones, những quốc gia khác thể thao nam đội 	Những tuyển thủ khác, Trung Hoa Trung Quốc thể thao nam đội 	Những tuyển thủ khác, Mĩ Quốc thể thao nam đội 	Cái khác khả năng 		408150700	408152400	408170900	408222200	5	50	10000000
+8	17 nhật đoạt kim cạnh sai 	Nữ tử bội kiếm cá nhân hạng mục, nam tử 200 mễ môn bơi bướm quán quân, nữ tử lũy cầu bỉ tái 	8	5000	Đàm tuyết, Phil phổ tư, Trung Hoa Trung Quốc thắng Mĩ Quốc 	Đàm tuyết, những tuyển thủ khác, Trung Hoa Trung Quốc thắng Mĩ Quốc 	Những tuyển thủ khác, Phil phổ tư, Trung Hoa Trung Quốc thắng Mĩ Quốc 	Đàm tuyết, Phil phổ tư, Trung Hoa Trung Quốc phụ Mĩ Quốc 	Đàm tuyết, những tuyển thủ khác, Trung Hoa Trung Quốc phụ Mĩ Quốc 	Những tuyển thủ khác, Phil phổ tư, Trung Hoa Trung Quốc phụ Mĩ Quốc 	Những tuyển thủ khác, những tuyển thủ khác, Trung Hoa Trung Quốc thắng Mĩ Quốc 	Những tuyển thủ khác, những tuyển thủ khác, Trung Hoa Trung Quốc phụ Mĩ Quốc 			408160700	408162400	408200900	408222200	6	50	10000000
+10	18 nhật đoạt kim cạnh sai 	Nam tử thể thao cá nhân toàn năng, nam tử 69 kg cấp cử tạ quán quân 	10	5000	Dương oai, trương nước chính 	Đằng Hải tân, trương nước chính 	Paul - hắc mỗ, trương nước chính 	Dương oai, Russia tuyển thủ 	Đằng Hải tân, Russia tuyển thủ 	Paul - hắc mỗ, Russia tuyển thủ 	Dương oai, những tuyển thủ khác 	Đằng Hải tân, những tuyển thủ khác 	Những tuyển thủ khác, trương nước chính 	Cái khác khả năng 	408170700	408172400	408200900	408222200	3	50	10000000
+12	19 nhật đoạt kim cạnh sai 	Nữ tử 200 mễ bơi ếch, nam tử cử tạ 77 kg cấp quán quân 	8	5000	Đủ huy, chiêm húc cương 	Jones, chiêm húc cương 	Bill đức, chiêm húc cương 	Đủ huy, những tuyển thủ khác 	Jones, những tuyển thủ khác 	Bill đức, những tuyển thủ khác 	Những tuyển thủ khác, chiêm húc cương 	Cái khác khả năng 			408180700	408182400	408200900	408222200	6	50	10000000
+14	20 nhật đoạt kim cạnh sai 	Nữ tử nhu đạo 78 kg đã ngoài cấp, bóng bàn nữ song trận chung kết, nữ tử bính sàng quán quân 	10	5000	Tôn phúc minh, vương nam / trương di ninh, hoàng san sán 	Tôn phúc minh, bò kiếm phong / quách nhảy, hoàng san sán 	Tôn phúc minh, những tuyển thủ khác, hoàng san sán 	Những tuyển thủ khác, vương nam / trương di ninh, hoàng san sán 	Những tuyển thủ khác, bò kiếm phong / quách nhảy, hoàng san sán 	Tôn phúc minh, vương nam / trương di ninh, những tuyển thủ khác 	Tôn phúc minh, bò kiếm phong / quách nhảy, những tuyển thủ khác 	Những tuyển thủ khác, vương nam / trương di ninh, những tuyển thủ khác 	Những tuyển thủ khác, bò kiếm phong / quách nhảy, những tuyển thủ khác 	Cái khác khả năng 	408190700	408192400	408210900	408222200	8	50	10000000
+16	21 nhật đoạt kim cạnh sai 	A-ten thịnh hội bóng bàn nữ đan, nữ tử 100 mễ trận chung kết quán quân 	10	5000	Trương di ninh, a long 	Trương di ninh, tạp Lan Đức 	Trương di ninh, Wiliam mỗ tư 	Trương di ninh, lạp nặc oa 	Trương di ninh, những tuyển thủ khác 	Những tuyển thủ khác, a long 	Những tuyển thủ khác, tạp Lan Đức 	Những tuyển thủ khác, Wiliam mỗ tư 	Những tuyển thủ khác, lạp nặc oa 	Cái khác khả năng 	408200700	408202400	408220900	408232200	5	50	10000000
+18	22 nhật đoạt kim cạnh sai 	Nam tử 100 mễ trận chung kết, nữ tử cao đê giang quán quân 	9	5000	Cách lâm, Trung Hoa Trung Quốc nữ tuyển thủ 	Bảo Will, Trung Hoa Trung Quốc nữ tuyển thủ 	Cách lâm, hoắc ngươi kim na 	Bảo Will, hoắc ngươi kim na 	Cách lâm, những tuyển thủ khác 	Bảo Will, những tuyển thủ khác 	Những tuyển thủ khác, Trung Hoa Trung Quốc tuyển thủ 	Những tuyển thủ khác, hoắc ngươi kim na 	Cái khác khả năng 		408210700	408212400	408230900	408242200	9	50	10000000
+20	23 nhật đoạt kim cạnh sai 	Ngựa gỗ và xà kép và điền kinh nữ tử 20 km thi đi bộ quán quân 	10	5000	Lý tiểu bằng, lý tiểu bằng, vương lệ bình 	Lý tiểu bằng, lý tiểu bằng, tống hồng đẹp 	Lý tiểu bằng, lý tiểu bằng, Nicola cũng oa 	Những tuyển thủ khác, lý tiểu bằng, vương lệ bình 	Những tuyển thủ khác, lý tiểu bằng, tống hồng đẹp 	Những tuyển thủ khác, lý tiểu bằng, Nicola cũng oa 	Lý tiểu bằng, những tuyển thủ khác, vương lệ bình 	Lý tiểu bằng, những tuyển thủ khác, tống hồng đẹp 	Lý tiểu bằng, những tuyển thủ khác, Nicola cũng oa 	Cái khác khả năng 	408220700	408222400	408240900	408252200	10	50	10000000
+22	24 nhật đoạt kim cạnh sai 	Nữ tử nhảy sào, nam tử nhảy cầu ba thước bản quyết quán quân 	10	5000	Phí áo pháp nặc oa, tát ô đinh 	Y tân ba cũng oa, tát ô đinh 	Phí áo pháp nặc oa, bành bột 	Y tân ba cũng oa, bành bột 	Phí áo pháp nặc oa, đa bố Rose khoa khắc 	Y tân ba cũng oa, đa bố Rose khoa khắc 	Phí áo pháp nặc oa, những tuyển thủ khác 	Y tân ba cũng oa, những tuyển thủ khác 	Những tuyển thủ khác, bành bột 	Cái khác khả năng 	408230700	408232400	408250900	408262200	4	50	10000000
+24	25 nhật đoạt kim cạnh sai 	Nữ tử tạ xích trong tranh tài nước có thể không thu được huy chương, là ai thu được quán quân 	7	5000	Năng, cố nguyên, sờ Lôi Nặc 	Năng, trương văn tú, sờ Lôi Nặc 	Năng, cố nguyên, những tuyển thủ khác 	Năng, cố nguyên, những tuyển thủ khác 	Bất năng, sờ Lôi Nặc 	Bất năng, những tuyển thủ khác 	Cái khác khả năng 				408240700	408242400	408260900	408272200	6	50	10000000
+26	26 nhật đoạt kim cạnh sai 	Nhảy cầu nữ tử ba thước bản trận chung kết, nam tử người sắt tam hạng trận chung kết quán quân 	10	5000	Quách tinh tinh, Mĩ Quốc tuyển thủ 	Ngô mẫn hà, Mĩ Quốc tuyển thủ 	Quách tinh tinh, Australia tuyển thủ 	Ngô mẫn hà, Australia tuyển thủ 	Quách tinh tinh, Canada tuyển thủ 	Ngô mẫn hà, Canada tuyển thủ 	Quách tinh tinh, Anh quốc tuyển thủ 	Ngô mẫn hà, Anh quốc tuyển thủ 	Quách tinh tinh, những quốc gia khác tuyển thủ 	Cái khác khả năng 	408250700	408252400	408270900	408282200	9	50	10000000
+28	27 nhật đoạt kim cạnh sai 	Nam 110 mễ vượt rào cản trận chung kết, nữ tử 10000 mễ trận chung kết quán quân 	10	5000	Lưu bay liệng, tôn anh kiệt 	A lan - ước hàn tốn, tôn anh kiệt 	Lưu bay liệng, lạp Đức Khắc lý phu 	A lan - ước hàn tốn, lạp Đức Khắc lý phu 	Lưu bay liệng, A Đức lôi 	A lan - ước hàn tốn, A Đức lôi 	Lưu bay liệng, những tuyển thủ khác 	A lan - ước hàn tốn, những tuyển thủ khác 	Những tuyển thủ khác, tôn anh kiệt 	Cái khác khả năng 	408260700	408262400	408280900	408292200	7	50	10000000
+30	28 nhật đoạt kim cạnh sai 	 nam tử nhảy cầu mười thước thai, tĩnh thủy nam tử 500 mễ hai người bì đĩnh quán quân 	10	5000	Điền lượng, hung nha lợi 	Hách ngươi mỗ, hung nha lợi 	Sanders khăn đế, hung nha lợi 	Điền lượng, Poland 	Hách ngươi mỗ, Poland 	Sanders khăn đế, Poland 	Điền lượng, Đức 	Hách ngươi mỗ, Đức 	Sanders khăn đế, Đức 	Cái khác khả năng 	408270700	408272400	408290900	408302200	10	50	10000000
+32	29 nhật đoạt kim cạnh sai 	Chạy Ma-ra-tông bỉ tái quán quân 	7	5000	Kê-ni-a 	Ma Rốc 	Tây Ban Nha 	Italy 	Bồ Đào Nha 	Nhật Bản 	Những quốc gia khác tuyển thủ 				408280700	408282400	408300900	408312200	4	50	10000000
+1000	Trung Hoa Trung Quốc huy chương con số 	Trung Hoa Trung Quốc áo vận đại biểu đội ở 2004 niên A-ten thịnh hội thượng tướng xong vàng bạc huy chương đồng con số 	7	5000	Kê-ni-a 	Ma Rốc 	Tây Ban Nha 	Italy 	Bồ Đào Nha 	Nhật Bản 	Những quốc gia khác tuyển thủ 				408130700	408210700	408300900	408312200	921888	50	10000000
+2001		Gặp lại (đả một chữ)	4	0	Ngữ 	Quan 	Bằng 	Chúng 											2	50	10000000
+2002		Chín giờ (đả một chữ)	4	0	Nhận 	Phong 	Chử 	Hoàn 											4	50	10000000
+2003		Một ngày (đả một chữ)	4	0	Điền 	Phu 	Phu 	Cũ 											4	50	10000000
+2004		Giọng nói (đả một chữ)	4	0	Mộng 	Am 	Thâu 	Chuế 											2	50	10000000
+2005		Liêu trai (đả một chữ)	4	0	Phách 	Mộc 	Kiệt 	Sá 											4	50	10000000
+2006		Hai tháng bình (đả một chữ)	4	0	Bằng 	Béo 	Về 	Khoa 											1	50	10000000
+2007		Nhị tiểu thư (đả một chữ)	4	0	Tôn 	Muội 	Tư 	Đủ 											3	50	10000000
+2008		Tuế mạt gặp (đả một chữ)	4	0	Tịnh 	Đau nhức 	Cháo 	Tương 											1	50	10000000
+2009		Đánh Đông dẹp Bắc (đả một chữ)	4	0	Phó 	Thiến 	Chứng 	Kiết 											3	50	10000000
+2010		Người người nhường chỗ ngồi (đả một chữ)	4	0	Tọa 	Trang 	Từ 	Túng 											2	50	10000000
+2011		Đứng hai ngày (đả một chữ)	4	0	Chuyện 	ám 	Bộc 	Tàm 											2	50	10000000
+2012		Nội các tả tướng (đả một chữ)	4	0	Xinh đẹp 	Dị 	Cách 	Tiễu 											3	50	10000000
+2013		Thủ chu đãi thỏ (đả một chữ)	4	0	Kha 	Liễu 	Thắng 	Đãi 											2	50	10000000
+2014		Phàm ảnh lọt vào trong tầm mắt (đả một chữ)	4	0	Tang 	Nhàn 	Địch 	Hạm 											4	50	10000000
+2015		Trúc tiếp theo thất (đả một chữ)	4	0	Tấn 	Thích 	Giản 	Tân 											3	50	10000000
+2016		Bán xấu hổ liếc trộm (đả một chữ)	4	0	 	Thiện 	Quật 	Loan 											1	50	10000000
+2017		Trăm năm rừng trúc (đả một chữ)	4	0	Trù 	Trúc 	Bách 	Khỏa 											1	50	10000000
+2018		Giang Đông nhị kiều (đả một chữ)	4	0	ốc 	Kiều 	Giang 	Ngu 											4	50	10000000
+2019		Ngày mai nhật thực toàn phần (đả một chữ)	4	0	Nguyệt 	Hồng 	Bằng 	Hạo 											1	50	10000000
+2020		Đẩy ra nhân lại tới (đả một chữ)	4	0	Hữu 	Nghiên 	Lai 	Than 											4	50	10000000
+2021		Bến đò dư mặt trời lặn (đả một chữ)	4	0	Khửu tay 	Mịch 	Hi 	Thức 											2	50	10000000
+2022		Hoàng hôn ngày rưỡi rơi (đả một chữ)	4	0	Danh 	á 	Chỉ 	Võng 											1	50	10000000
+2023		Chim công đông nam phi (đả một chữ)	4	0	Tiêm 	Bế 	Tôn 	Giáp 											3	50	10000000
+2024		Dụng quyền đầu nói (đả một chữ)	4	0	Đốt 	Dự 	Hỉ 	Ngắn 											2	50	10000000
+2025		Nguyệt ỷ chi, chim quyên đề (đả một chữ)	4	0	Bằng 	Táng 	Hoàng 	Tô 											1	50	10000000
+2026		Trăng tàn chiếu xéo ảnh thành đôi (đả một chữ)	4	0	Tồ 	Sừng 	Đa 	Bằng 											3	50	10000000
+2027		Ký trung lưỡng gặp thật tình nhân (đả một chữ)	4	0	Cương 	Bành 	Rương 	Tiêu 											1	50	10000000
+2028		Vi công phán đoán sáng suốt khí ô sa (đả một chữ)	4	0	Mộc 	Chỉ 	Lo liệu 	Phong 											1	50	10000000
+2029		Đắc nguyệt lâu tiền trước phải nguyệt (đả một chữ)	4	0	Mễ 	Âm 	Cung 	Bằng 											4	50	10000000
+2030		Tương tư nhân đáo kết đồng tâm (đả một chữ)	4	0	Cáp 	Huyền 	Toa 	Phi 											2	50	10000000
+2031		ít tiểu ly gia lão đại quay về (đả một chữ)	4	0	Khí 	Tiêm 	Thiện 	Năng 											2	50	10000000
+2032		Vừa đi Nhật Bản tin tức vô (đả một chữ)	4	0	Hạo 	Yểu 	Khung 	Hạnh 											2	50	10000000
+2033		Trong gió khoảng không hậu lập chung tiêu (đả một chữ)	4	0	Tái 	Túc 	Hồng 	Tuần 											2	50	10000000
+2034		Nhập chở rưng rưng tây bắc ngắm (đả một chữ)	4	0	Tỉnh 	Uy 	Tư 	Mang 											4	50	10000000
+2035		Lâu biên kiều bạn cành liễu lay động (đả một chữ)	4	0	Lương 	Đắc 	Đạn 	Bân 											4	50	10000000
+2036		Hoàng Hà trên dưới thất thao thao (đả một chữ)	4	0	Khoảng không 	Kỳ 	Tích 	Phàn 											2	50	10000000
+2037		Nguyệt dời hoa ảnh đáo đài cao (đả một chữ)	4	0	Hoàn 	Sí 	án 	Năng 											4	50	10000000
+2038		Nặng loan núi non trùng điệp một cọng cỏ (đả một chữ)	4	0	Lật 	Tứ 	Truất 	Bảo 											3	50	10000000
+2039		Phạm tiến chạng vạng khứ bờ nước (đả một chữ)	4	0	Uyển 	Thay đổi 	Túng 	Thanh 											1	50	10000000
+2040		Trăng non tam tinh chiếu chi đầu (đả một chữ)	4	0	Cứu 	Thải 	Khôn 	Tế 											2	50	10000000
+2041		Trong thôn cổ thụ chi bán khô (đả một chữ)	4	0	Hà 	Tưởng 	Cổ 	Mính 											3	50	10000000
+2042		Nhất câu trăng non tà treo ngọn cây (đả một chữ)	4	0	Hào 	Lúa 	Nghiệp 	Huyền 											2	50	10000000
+2043		Biệt hậu, tân cây cỏ, đối không nguyệt (đả một chữ)	4	0	Khoái 	Dĩnh 	Tân 	Tập 											1	50	10000000
+2044		Tích nhật từ biệt hậu, thập chở phương tương phùng (đả một chữ)	4	0	Nại 	Hạnh 	Yểu 	Khổ 											4	50	10000000
+2045		Tàn tinh tam hai điểm, cô gia nhạn ngang trời phi (đả một chữ)	4	0	Chó 	Lục 	Cái 	Thị 											2	50	10000000
+2046		Khuê trung xinh đẹp nhân, xấu hổ đính uyên minh (đả một chữ)	4	0	Nhuộm 	Tổng 	Nói 	Oa 											4	50	10000000
+2047		Nhìn như từng ngọn cây cọng cỏ, yên biết đầu viên ngói trích thuỷ thành cự (đả một chữ)	4	0	Cừ 	San 	Thiên 	Hành 											1	50	10000000
+2048		Một đôi trăng sáng không chút nào tàn, rơi vào chân núi tả hữu đứng (đả một chữ)	4	0	Băng 	Cao 	Phục 	Thành 											1	50	10000000
+2049		Một mảnh mây tản che trời đính, tam con liễu rủ vũ đông phong (đả một chữ)	4	0	Tố 	Thanh 	Phạm 	Thay đổi 											1	50	10000000
+2050		Ngọa khán khoảng không sơn hàm xa cây, thua phía tây thính tiến thanh (đả một chữ)	4	0	Xây 	Khoảng không 	Bằng 	Tha 											1	50	10000000
+2051		Diêm tiền đầu viên ngói trích thuỷ (đả một chữ)	4	0	Mộc 	Bắc 	Cấp 	Truất 											1	50	10000000
+2052		Sắc thu giấu xuân (đả một chữ)	4	0	Hương 	Xâm 	U 	Nga 											1	50	10000000
+2053		Pháo đả song xa (đả một chữ)	4	0	Hân 	Thấp 	ầm 	Thư 											3	50	10000000
+2054		Tây hồ cuối mùa xuân (đả một chữ)	4	0	Rơi 	Sông 	Ương 	Mịch 											4	50	10000000
+2055		Rượu kỳ làm bạn (đả một chữ)	4	0	Thục 	Kỳ 	Tuế 	Chuy 											2	50	10000000
+2056		Lữ Bố sấm Quan Trung (đả một chữ)	4	0	Phẩm 	Lư 	Thuận 	Chỉ 											2	50	10000000
+2057		Trước nhà vừa đứt tùng (đả một chữ)	4	0	Vị 	Hoàng 	Cư 	Bằng 											3	50	10000000
+2058		Mười hai hợp nhất cân (đả một chữ)	4	0	Cần 	Sam 	Thể 	Trần 											1	50	10000000
+2059		Hoàng hôn liễu đầu cành (đả một chữ)	4	0	Sao 	Mộng 	Bưu 	Phạm 											2	50	10000000
+2060		Đầu bạc nghèo kinh thư (đả một chữ)	4	0	Yếu 	Dạ 	Cao 	Trân 											3	50	10000000
+2061		Cam lộ mộc đào lý (đả một chữ)	4	0	Ký 	Lâm 	Sinh 	Cái giỏ 											2	50	10000000
+2062		Thuyền nhân một đêm về (đả một chữ)	4	0	Phàn 	Yểu 	Trường 	Lệ 											4	50	10000000
+2063		Rừng trúc đường nhỏ ngang dọc (đả một chữ)	4	0	Thệ 	Bại 	Phũ 	Lương 											1	50	10000000
+2064		Hoàng hôn trăng non chiếu lan tiền (đả một chữ)	4	0	Tựu 	Tô 	Hạo 	Hành lang 											2	50	10000000
+2065		Xa ức cây mẫu đơn cả thành hương (đả một chữ)	4	0	Ngạc 	Biên 	Rơi 	Bảo 											3	50	10000000
+2066		Bụi cỏ thùy lộ lưỡng lả lướt (đả một chữ)	4	0	Kỳ 	Dắt 	Mãn 	Tương 											3	50	10000000
+2067		Bờ sông đoạn dương nhận tàn vu (đả một chữ)	4	0	Ngộ 	Xinh đẹp 	Lung 	Đãng 											4	50	10000000
+2068		Loạn điền rơi lả tả bán hồ âm (đả một chữ)	4	0	Miểu 	Vị 	Tô 	Thành 											2	50	10000000
+2069		Du thôi dân sơn hợp con mắt miên (đả một chữ)	4	0	Dân 	Giáp 	Chi 	Lai 											1	50	10000000
+2070		Biệt thì vừa ở ngày 30 tết tịch (đả một chữ)	4	0	Lệ 	Xóa 	ít 	Bộ 											2	50	10000000
+2071		Cốt la bờ sông kiến nguyệt minh (đả một chữ)	4	0	Trường 	Thăng 	Công 	Nhật 											4	50	10000000
+2072		Mưa tễ hà phi tà nhạn quá (đả một chữ)	4	0	Thằng 	Phạm 	Sao 	Giả 											4	50	10000000
+2073		Ngọc còn có hà, nhân sao có thể miễn (đả một chữ)	4	0	Bảo 	Túc 	Kim 	Ninh 											3	50	10000000
+2074		Vương bà rao hàng, hộ hộ dẫn âm (đả một chữ)	4	0	Đạm 	Phỉ 	Hồ 	Quắc 											3	50	10000000
+2075		Dĩ khiển đàn con ếch tác lưỡng bộ, canh khứ trăng sáng thành ba người (đả một chữ)	4	0	Giai 	Ngu xuẩn 	Điệp 	Hàn 											2	50	10000000
+2076		Cá (đả vừa thành ngữ)	4	0	Như cá gặp nước 	Dựa vào bàng thủy 	Cầu nhỏ nước chảy 	Năm xưa như nước 											1	50	10000000
+2077		Từ (đả vừa thành ngữ)	4	0	Từ đa tình 	Tiếng oán than dậy đất 	Như bóng với hình 	Bỏ mạng đồ 											3	50	10000000
+2078		Phản kích (đả vừa thành ngữ)	4	0	Hậu phát chế nhân 	Đồng quy vu tận 	Phòng hoạn chưa xảy ra 	Vết xe đổ 											1	50	10000000
+2079		Hiện đại kịch (đả vừa thành ngữ)	4	0	Minh kiến vạn lý 	Vô danh tiểu tốt 	Đến nay vi liệt 	Gặp không sợ hãi 											3	50	10000000
+2080		Phao tú cầu (đả vừa thành ngữ)	4	0	Sử không dứt thư 	Thấy trước mới thích 	Loạn trong giặc ngoài 	Tiêu, đầu kỳ sở hảo 											4	50	10000000
+2081		Tương tư đơn phương (đả vừa thành ngữ)	4	0	Nhân tâm tư định 	Ngô hạ a ngu dốt 	Thực không dám đấu diếm 	Mối tình thắm thiết 											4	50	10000000
+2082		Tuyệt thế hảo kiếm (đả vừa thành ngữ)	4	0	Ngay ngắn rõ ràng 	Cảm giác mới mẻ 	Thiên hạ Vô Song 	Làm biết không lương 											3	50	10000000
+2083		Trăng sáng bao lâu có (đả vừa thành ngữ)	4	0	Long tranh hổ đấu 	Một sớm một chiều 	Không đếm xỉa đến 	Sống chết trước mắt 											2	50	10000000
+2084		Mười lăm ánh trăng (đả vừa thành ngữ)	4	0	Sông dài mặt trời lặn 	Quang minh chánh đại 	Thiên lý cộng thiền quyên 	Nguyệt thượng tây lâu 											2	50	10000000
+2085		Đầu treo cổ tự tử, trùy thứ cổ (đả vừa thành ngữ)	4	0	ổn định và hoà bình lâu dài 	Xuân về hoa nở 	Không ngừng vươn lên 	Thanh quân trắc 											3	50	10000000
+2086		Trời cao vạn lý tống tương tư (đả vừa thành ngữ)	4	0	Trước sau vẹn toàn 	Vô danh tiểu tốt 	Cái sau vượt cái trước 	Rộng thùng thình vi hoài 											4	50	10000000
+2087		Hội hình đồ ảnh theo đuổi bộ (đả vừa thành ngữ)	4	0	Lòng như đao cắt 	Không hơn không kém 	Trông mặt mà bắt hình dong 	Miệng lưỡi lưu loát 											3	50	10000000
+2088		Chủ tể thiên hạ vi mẫu nghi (đả vừa thành ngữ)	4	0	Người nhiều hơn việc 	Sinh lão bệnh tử 	Vui mừng quá đỗi 	Cái sau vượt cái trước 											4	50	10000000
+2089		Toàn quốc trên dưới hớn hở (đả vừa thành ngữ)	4	0	Như trút được gánh nặng 	NHÂN 	Thích thú 	Một là nhất, hai là nhị 											3	50	10000000
+2090		Hầu môn vừa vào sâu tựa như biển (đả vừa thành ngữ)	4	0	Họa là từ ở miệng mà ra 	Thất nhĩ nhân xa 	Gần đất xa trời 	Cái sau vượt cái trước 											2	50	10000000
+2091		Bằng quân truyện ngữ báo bình an (đả vừa thành ngữ)	4	0	Vinh quy quê cũ 	Một giá 	Có điều làm 	Đại đồng tiểu dị 											1	50	10000000
+2092		Dặn dò nói hướng thuyết thư nhân (đả vừa thành ngữ)	4	0	Vung tay 	Tung tích không rõ 	Nói không giữ lời 	Không cánh mà bay 											3	50	10000000
+2093		Chỉ có Thất muội giá đổng lang (đả vừa thành ngữ)	4	0	Tam nguyên thi đậu 	Nói quá sự thật 	Hoang mang lo sợ 	Trước khác nay khác 											3	50	10000000
+2094		Lí Quỳ, khứ bả tống giang gọi tới! (đả vừa thành ngữ)	4	0	Vòng đi vòng lại 	Đứng núi này trông núi nọ 	Không cần nói cũng biết 	Hô phong hoán vũ 											4	50	10000000
+2095		Lỗ tai to kẻ trộm, không nhớ viên môn bắn kích thì cũng (đả vừa thành ngữ)	4	0	Rút kinh nghiệm xương máu 	Hồi quang phản chiếu 	Ai cũng có sở trường riêng 	Yêu cầu cao 											4	50	10000000
+2096		Chỗ trống (đả vừa thành ngữ)	4	0	Tốt mã dẻ cùi 	Tìm cái chết 	Đẹp không sao tả xiết 	Tú sắc khả xan 											1	50	10000000
+2097		Tức sùi bọt mép (đả vừa thành ngữ)	4	0	Tức giận bừng bừng 	Đồ háo sắc 	Suy cho cùng 	Trẻ nhỏ dễ dạy 											1	50	10000000
+2098		Chỉ cho phép thắng, không được bại (đả vừa thành ngữ)	4	0	Trời xui đất khiến 	Nhượng bộ lui binh 	Nói mà có tín 	Chỉ mong kiếm lợi 											4	50	10000000
+2099		Muôn sông nghìn núi chỉ chờ rỗi rãnh (đả vừa thành ngữ)	4	0	Nhất định phải được 	Dùng văn chở nói 	Bình chân như vại 	Đầu tàu gương mẫu 											3	50	10000000
+2100		Không nhìn được xuân hạ dữ thu đông (đả vừa thành ngữ)	4	0	Muốn ngừng mà không được 	Nơi phồn hoa 	Thị bạn đường 	Sinh thời 											4	50	10000000
+2101		Hảo thơ hảo nguyệt khánh Trung thu (đả vừa thành ngữ)	4	0	Đạo đức tốt 	Hết sức căng thẳng 	ùn ùn 	Nghiêm trang 											1	50	10000000
+2102		Không ngại ôm banh chạy ngựa gỗ kỳ (đả vừa thành ngữ)	4	0	Bất tỉnh nhân sự 	Sắp tới 	Rung đùi đắc ý 	Kỳ quái 											2	50	10000000
+2103		Hựu độ một năm, các thiêm nhất tuế (đả vừa thành ngữ)	4	0	Bài sơn đảo hải 	Ai cũng có sở trường riêng 	Đứng ra 	Vắt chày ra nước 											2	50	10000000
+2104		ánh bình minh tức khởi, vẩy nước quét nhà sân (đả vừa thành ngữ)	4	0	Sinh thời 	Thượng thừa làm 	Không hợp nhau 	Hiểu chi dĩ để ý 											4	50	10000000
+2105		Thao đao quỷ lầm tác lãng lý hoá đơn tạm (đả vừa thành ngữ)	4	0	Danh chính ngôn thuận 	Giúp người thành đạt 	Đứng núi này trông núi nọ 	Giống nhau như đúc 											1	50	10000000
+2106		Giả mạo khâm sai (đả nhất tục ngữ)	4	0	Dường như 	Đa tạ 	Giả sử 	Có lẽ 											3	50	10000000
+2107		Bát mặt gió lùa (đả nhất tục ngữ)	4	0	Giận không chỗ phát tiết 	Gặp cảnh khốn cùng 	Thượng bất chính hạ tắc loạn 	Gần mực thì đen 											1	50	10000000
+2108		Năng uống một chén vô (đả nhất tục ngữ)	4	0	Gì chứ 	Tục ngữ nói 	Lẫn vào xuống phía dưới 	Xin thương xót 											1	50	10000000
+2109		Du tử trên người y (đả nhất tục ngữ)	4	0	Nhớ tình bạn cũ 	Lung tung 	Đầu tường một cọng cỏ 	Biệt lai một bộ này 											4	50	10000000
+2110		Không bao giờ làm đuối lý sự (đả nhất tục ngữ)	4	0	Người hiền lành 	Lẫn vào xuống phía dưới 	Làm trò cười 	Gì chứ 											1	50	10000000
+2111		Năm ngoái một giọt tương tư lệ, đến nay vị chảy tới má biên (đả nhất tục ngữ)	4	0	Nói không nên lời 	Thật là lớn mặt mũi 	Không lưu tình 	Thẹn thùng 											2	50	10000000
+2112		Từ nay về sau quân vương không còn sớm triêu (đả nhất tục ngữ)	4	0	Cơ hội khó được 	Một chủ kiến 	Mốt thời thượng 	Lão không tự chủ 											2	50	10000000
+2113		Trường mũi lỗ tai to (đả nhất tục ngữ)	4	0	Giống khuông ra dáng 	Nan giải 	Nghe tiếng thiên hạ 	Làm bừa bãi 											1	50	10000000
+2114		Quá ngũ quan, trảm lục tướng (đả nhất tục ngữ)	4	0	Nhìn ở trong mắt nhớ ở trong lòng 	Nói mạnh miệng 	Gì biễu diễn 	Xuất khẩu đả thương người 											4	50	10000000
+2115		Hoàng Tuyền có đường hảo về quê (đả nhất tục ngữ)	4	0	Một vòng trừ một vòng 	Không đúng tạm được 	Quỷ mới biết được 	Không có tường nào gió không lọt qua được 											3	50	10000000
+2116		Như lý bạc băng (đả nhất tục ngữ)	4	0	Không nỡ 	Cứ theo đà này 	Giương mắt nhìn 	Chỉ có hơn chứ không kém 											1	50	10000000
+2117		Không ở nhà (đả nhất tục ngữ)	4	0	Chuồn mất 	Người thường 	Có phát hiện 	Mềm cứng rắn không ăn 											2	50	10000000
+2118		Hàm núi xa nuốt Trường Giang (đả nhất tục ngữ)	4	0	Đả đầu óc lý nguyện ý 	Ăn uống không nhỏ 	Không trúng ý 	Xen vào việc của người khác 											2	50	10000000
+2119		Làm nghề y (đả nhất tục ngữ)	4	0	Chịu không nổi 	Giá ngay miệng 	Chờ xem 	Ăn no xanh  											3	50	10000000
+2120		Nghỉ khứ ỷ nguy lan (đả nhất tục ngữ)	4	0	Động tay đông chân 	Không đáng tin cậy 	Quản được khoan 	Giả nhã nhặn 											2	50	10000000
+2121		Hàng đêm khán rơi (lễ phép dùng từ)	4	0	Thử dồn 	Đa tạ 	Làm phiền 	Khách khí 											2	50	10000000
+2122		Lang mạo (hoa cỏ danh)	4	0	Cây tường vi 	Thủy tiên 	Phù dung 	Kim quế 											3	50	10000000
+2123		Từ mẫu trên tay tuyến (côn trùng danh)	4	0	Chiếu dạ bạch 	Dệt nương 	Hàn hào trùng 	Thập tỷ muội 											2	50	10000000
+2124		Điền (nhạc khúc danh)	4	0	Trời hạn lôi 	Mùa xuân bặc phản 	Quang minh đi 	Hớn hở 											1	50	10000000
+2125		Gần vua như gần cọp (động vật danh)	4	0	Đông bắc hổ 	Linh dương 	Sông ly 	Khủng long 											4	50	10000000
+2126		Tại gia mỗi ngày sống khá giả (nhân sự dùng từ)	4	0	Nghỉ sanh 	Đi công tác 	Ghi tội 	Lên chức 											2	50	10000000
+2127		Ngắm cảnh đoàn hỉ đăng ánh sáng mặt trời đình (Trung Hoa Trung Quốc địa danh)	4	0	Thanh lưu, hàm sơn 	Macao 	Khúc, a lý 	Khách, lâm quế, bình nhạc, thượng tư, linh sơn 											4	50	10000000
+2128		Trao quyền cho cấp dưới công việc trên lâm trường cộng hoạn nạn (Trung Hoa Trung Quốc địa danh)	4	0	Mật vân, dụ dỗ 	Tuyền châu 	Thanh lưu, hàm sơn 	Đồng tử 											4	50	10000000
+2129		Hoa đào đập vào mặt lai (huyệt vị)	4	0	Không cho, khúc soa 	Không cho, ngoại lăng 	Giữa các hàng, hương phụ 	Không cho, khí trùng 											3	50	10000000
+2130		Đình tiền hoa mai tuế mạt khai (danh thắng)	4	0	Phật nằm tự 	Lộc môn sơn 	Đại phật tự 	Bạch vân quan 											2	50	10000000
+2131		Nói hòa khí (phong trào thể dục thể thao)	4	0	Đô vật 	Thi đi bộ 	Bóng chuyền 	Nhu đạo 											4	50	10000000
+2132		Từ cổ chí kim (cổ nhân danh)	4	0	Trương Phi 	Võ Tòng 	Sử tiến 	Lục du 											3	50	10000000
+2133		Mặn dương một mảnh nguyệt (cổ nhân danh)	4	0	Liễu công quyền 	Tần minh 	Lý bạch 	Đường Minh Hoàng 											2	50	10000000
+2134		Cây mộc lan người ấy (thực vật)	4	0	Tây cần 	Quả trám 	Hoa sinh 	Gia dung 											3	50	10000000
+2135		Nặng loan núi non trùng điệp (côn trùng)	4	0	Ong mật 	Đường lang 	Hắc sơn nghĩ 	Sông chuồn chuồn 											1	50	10000000
+2136		Cô gia nhạn gào thét nhiều tiếng tiếp theo (nhân danh)	4	0	Nhan Chân Khanh 	Từ bi hồng 	Lục đại niên 	Trịnh cầu gỗ 											2	50	10000000
+2137		Hậu sự chung nan kế (dược liệu danh)	4	0	Đương quy 	Địa du 	Thủy tô 	Cây tục đoạn 											4	50	10000000
+2138		áp giải sinh nhật cương (Thủy hử nhân danh nhị)	4	0	Mổ trân, mổ bảo 	Thì thiên, an nói toàn bộ 	Yến thanh, tần minh 	Tống giang, ngô dùng 											1	50	10000000
+2139		Bạch cốt tinh lộ ra nguyên hình (tục ngữ)	4	0	Chuyển biến tốt hãy thu 	Không giống hào 	Hiện tượng lạ 	Tin đồn 											3	50	10000000
+2140		Ra Thủy Phù Dung (hoa cỏ danh)	4	0	Lãnh hương 	Hạn hoa sen 	Cây kim ngân 	Cây mộc lan 											2	50	10000000
+2141		Ngày xuân cất ra hảo tửu lai (hoa cỏ danh)	4	0	Tứ quý báo xuân 	Đoàn tụ hoa 	Xuân nhất phẩm 	TRà 											1	50	10000000
+2142		Nhiễu cây không chỗ nương tựa nguyệt chính cao (từ khúc bài)	4	0	Đoàn tụ 	Dạ phi thước 	Tiểu Hồng lâu 	Mổ oan kết 											2	50	10000000
+2143		Hôm qua quý phủ thọ thôi, hôm nay hựu văn xuất giá, chờ làm hạ lễ (tống từ ngữ)	4	0	Thu thư đến canh sơ 	Không thể tránh được rơi khứ 	Trắng niên thiếu đầu 	Cũng quen biết cũ 											2	50	10000000
+2144		Tóc bạc về quê (thuốc Đông y danh)	4	0	Hợp hương 	Thương nhĩ 	Cây ngũ gia bì tố 	Đương quy 											4	50	10000000
+2145		Vô ti trúc chi loạn nhĩ (dòng họ)	4	0	Họ Mộ Dung 	Nhạc chính 	Hoàn nhan 	Nước trong 											2	50	10000000
+2146		Màu tiên bút pháp thần kỳ phú bò niên (nhân danh)	4	0	Nhan lương 	Hề văn 	Trông nom  ninh 	Dương sửa 											2	50	10000000
+2147		Lương võ đế tốn vị (nhân danh)	4	0	Tiêu nhượng 	Đỗ thiên 	Chu thông 	Vui sướng 											1	50	10000000
+2148		Giang lưu có tiếng cận hàn sơn (danh thắng cổ tích)	4	0	Xà sơn 	Viết động 	Triều âm tự 	Vô lượng quan 											3	50	10000000
+2149		Chậm lưu (địa danh)	4	0	Dịch môn 	Song giang 	Đều quân 	Từ thủy 											4	50	10000000
+2150		Bờ sông nhất cây cúi xuống phát (cây cối danh)	4	0	Cây thuỷ sam 	Chuyện mưa 	Cây dâm bụt 	Cây cọ 											1	50	10000000
+2151		Nâng chén yêu trăng sáng, _______________. 	4	0	Đối ảnh thành ba người 	ảnh đồ tùy thân ta 	Ta vũ ảnh thất thần 	Hẹn nhau mạc ngân hà 											1	50	10000000
+2152		Thùy nói thốn cây cỏ tâm, _______________. 	4	0	Báo đắc ba tháng mùa xuân huy 	Từ mẫu trong tay tuyến 	Du tử trên người y 	ý chỉ chậm chạp về 											1	50	10000000
+2153		Đông lâm kiệt thạch, _____________. 	4	0	Để xem biển cả 	Sơn đảo tủng trì 	Sóng lớn dâng lên 	Cây cối mọc thành bụi 											1	50	10000000
+2154		Tuổi già chí chưa già, ____________. 	4	0	Chí ở thiên lý 	Chí ở trăm dặm 	Chí ở một dặm 	Chí ở mười dặm 											1	50	10000000
+2155		Mặt trời chiều vô hạn hảo, ____________. 	4	0	Chỉ là cận hoàng hôn 	Hướng vãn ý không khỏe 	Đi ô-tô đăng cổ nguyên 	Mặt trời chiều vô hạn hảo 											1	50	10000000
+2156		Khi nào cộng kéo tây song chúc, _____________. 	4	0	Lại nói ba sơn dạ vũ thì 	Quân vấn ngày về không có kỳ 	Ba sơn dạ vũ phồng thu trì 	Một bầu rượu đục hỉ tương phùng 											1	50	10000000
+2157		Sừ lúa nhật giữa trưa, ____________. 	4	0	Giọt mồ hôi lúa hạ đất 	Ai biết mâm trung xan 	Nhật giữa trưa sừ lúa 	Ngẩng đầu ngắm trăng sáng 											1	50	10000000
+2158		Chẳng biết tế lá thùy tài ra, _____________. 	4	0	Hai tháng xuân phong tự kéo 	Vạn điều rũ xuống xanh biếc ti thao 	Tháng giêng xuân phong tự kéo 	Ngọc bích trang thành nhất cây cao 											1	50	10000000
+2159		Ban ngày lên ngắm gió lửa, _____________. 	4	0	Hoàng hôn uống mã bàng giao sông 	Công chủ tỳ bà u oán đa 	Mưa tuyết đều liên đại mạc 	Khoảng không kiến cây nho nhập nhà Hán 											1	50	10000000
+2160		Hoàng Hạc lâu tiền xuân thủy rộng rãi, _____________. 	4	0	Một chén hoàn ức cố nhân vô 	Đỗ lăng tiêu thứ quân 	Đáo cốt thị phong trần 	Tịch mịch liên ngô nói 											1	50	10000000
+2161		Nam triều bốn trăm tám mươi tự, _____________. 	4	0	Nhiều ít ban công mưa bụi trung 	Thủy thôn sơn quách rượu kỳ phong 	Thiên lý oanh đề xanh biếc ánh giang 	Nhiều ít ban công trong mưa gió 											1	50	10000000
+2162		Đông phong không cùng chu lang liền, _____________. 	4	0	Đồng tước xuân sâu tỏa nhị kiều 	Tự tương mài tắm nhận thức tiền triều 	Đông phong không cùng chu lang liền 	Gảy kích trầm sa thiết vị tiêu 											1	50	10000000
+2163		Thương nữ chẳng biết vong quốc hận, _____________. 	4	0	Cách giang do hát hậu đình hoa 	Yên lung hàn thủy nguyệt lung sa 	Dạ bạc Tần Hoài cận rượu 	Lúc tới hoàn hạ đỗ lăng vô 											1	50	10000000
+2164		Hai mươi bốn kiều trăng sáng dạ, _____________. 	4	0	Người ngọc nơi nào giáo thổi tiêu 	Núi xanh mơ hồ thủy xa xa 	Thu tẫn Giang Nam cây cỏ điêu 	Xa tưởng tử nê phong chiếu thôi 											1	50	10000000
+2165		Xe đỗ tọa ái phong lâm vãn, _____________. 	4	0	Sương lá hồng vu hai tháng hoa 	Bạch Vân sinh chỗ có người gia 	Xa thượng hàn núi đá kính tà 	Hoa lau sâu trạch tĩnh thùy luân 											1	50	10000000
+2166		Rút đao đoạn thủy thủy canh lưu, _____________. 	4	0	Nâng chén tiêu buồn buồn canh buồn 	Mã để nằm ngang sa dạ không thu 	Muôn đời vinh hoa sáng mộ 	Hắc sơn nam diện càng không châu 											1	50	10000000
+2167		Trước giường trăng sáng quang, _____________. 	4	0	Nghi tất nhiên thượng sương 	Ngẩng đầu ngắm trăng sáng 	Cúi đầu tư cố hương 	Nước sông hôn phục thần 											1	50	10000000
+2168		Từ mẫu trong tay tuyến, _____________. 	4	0	Du tử trên người y 	Lâm đi dầy đặc vá 	ý chỉ chậm chạp về 	Luyện tính tĩnh tê bạch 											1	50	10000000
+2169		Thùy nói thốn cây cỏ tâm, _____________. 	4	0	Báo đắc ba tháng mùa xuân huy 	Sương khói vạn lý buồn 	Vi lâu ngắm càng trung 	Hướng vãn du ngoạn sơn thuỷ chỗ 											1	50	10000000
+2170		Xanh biếc song trăng sáng ở, _____________. 	4	0	Sử sách cổ nhân khoảng không 	Du ngoạn sơn thuỷ Bạch Vân vãn 	Lưu hận thử Di Phong 	Khách buồn năng mấy ngày 											1	50	10000000
+2171		Tích người đã ngồi Bạch Vân khứ, _____________. 	4	0	Nơi đây trống không Hoàng Hạc lâu 	Bạch Vân thiên tái khoảng không lo lắng 	Hoàng hạc một đi không trở lại 	Hoàng hôn hương quan nơi nào thị 											1	50	10000000
+2172		Tình xuyên rõ ràng Hán dương cây, _____________. 	4	0	Phương thảo um tùm vẹt châu 	Hoàng hạc một đi không trở lại 	Bạch Vân thiên tái khoảng không lo lắng 	Hoàng hôn hương quan nơi nào thị 											1	50	10000000
+2173		Chính thị Giang Nam hảo phong cảnh, _____________. 	4	0	Hoa rơi tiết hựu phùng quân 	Kỳ vương trong nhà tầm thường kiến 	Thôi cửu đường tiền kỷ độ văn 	Phong đăng chiếu dạ dục canh ba 											1	50	10000000
+2174		Lạc Dương thân hữu nếu như muốn hỏi, _____________. 	4	0	Nhất phiến băng tâm ở ngọc hồ 	Hàn mưa liên giang dạ nhập ngô 	Bình minh tiễn khách sở sơn cô gia 	Phụng trửu bình minh cung vàng điện ngọc khai 											1	50	10000000
+2175		Nhưng sử Long Thành phi tương ở, _____________. 	4	0	Không giáo hồ mã độ âm sơn 	Bình minh tiễn khách sở sơn cô gia 	Hàn mưa liên giang dạ nhập ngô 	Phụng trửu bình minh cung vàng điện ngọc khai 											1	50	10000000
+2176		Đại mạc phong trần nhật mầu hôn, _____________. 	4	0	Hồng kỳ nửa cuốn ra viên môn 	Tiền quân đánh đêm thao Hà Bắc 	Dĩ báo bắt giữ dân tộc Thổ Dục Hồn 	Đêm qua phong khai lộ tỉnh đào 											1	50	10000000
+2177		Vị thành triêu mưa ấp khinh trần, _____________. 	4	0	Khách bỏ xanh liễu mầu tân 	Quế phách mới sinh thu lộ vi 	Khuyến quân canh tẫn một chén rượu 	Khinh la dĩ mỏng vị thay y phục 											1	50	10000000
+2178		Khuyến quân canh tẫn một chén rượu, _____________. 	4	0	Tây ra dương quan vô cớ nhân 	Khách bỏ xanh liễu mầu tân 	Quế phách mới sinh thu lộ vi 	Vị thành triêu mưa ấp khinh trần 											1	50	10000000
+2179		Đậu đỏ sinh miền nam, _____________. 	4	0	Xuân tới phát kỷ chi 	Nước chảy nếu như có ý định 	Mặt trời lặn mãn thu sơn 	Thanh ải nhập khán vô 											1	50	10000000
+2180		Nguyện quân chọn thêm hiệt, _____________. 	4	0	Vật ấy tối tương tư 	Đậu đỏ sinh miền nam 	Xuân thảo sang năm xanh biếc 	Khí trời muộn thu 											1	50	10000000
+2181		Độc ở tha hương vi dị khách, _____________. 	4	0	Mỗi phùng ngày hội bội tư thân 	Xa giá huýnh xuất thiên môn liễu 	Các nói quay về coi trọng uyển hoa 	Vi ngồi dương khí thịnh hành lệnh 											1	50	10000000
+2182		Xa biết huynh đệ đăng cao chỗ, _____________. 	4	0	Biến sáp thù du ít một người 	Điều không phải thần du ngoạn vật hoa 	Thần lay động ngọc bội xu cung vàng điện ngọc 	Trong núi tập tĩnh quan triêu cận 											1	50	10000000
+2183		Mạc mạc ruộng nước phi bạch lộ, _____________. 	4	0	Âm âm hạ mộc chuyển chim hoàng oanh 	Trong núi tập tĩnh quan triêu cận 	Tùng hạ thanh trai chiết lộ Kuwai 	Dã lão cùng người tranh tịch thôi 											1	50	10000000
+2184		Vọng lâu phụ tam tần, _____________. 	4	0	Sương khói ngắm ngũ tân 	Thần chinh phạm yên đặng 	Tịch khế ở vân quan 	Phong cảnh trú ly vui mừng 											1	50	10000000
+2185		Trong nước tồn tri kỷ, _____________. 	4	0	Thiên nhai nếu láng giềng 	Quân vương không chỗ sở 	Thai tạ nếu bình sinh 	Tây Lăng tùng giả lãnh 											1	50	10000000
+2186		Đông ngày phía tây mưa, _____________. 	4	0	Nói thị vô tình đã có chuyện 	Văn lang giang thượng hát thanh 	Dương liễu xanh nước sông bình 	Trên núi tầng tầng đào lý hoa 											1	50	10000000
+2187		Hoa hồng dịch suy tự lang ý, _____________. 	4	0	Dòng nước vô hạn tự nông buồn 	Cây đào núi hồng hoa rót đầy đầu 	Thục giang xuân thủy phách sơn lưu 	Vân đang lúc khói lửa là người gia 											1	50	10000000
+2188		Dã khoáng thiên thấp cây, _____________. 	4	0	Giang thanh nguyệt người thời nay 	Dời thuyền bạc yên chử 	Hoàng hôn khách buồn tân 	Đoan cư sỉ thánh minh 											1	50	10000000
+2189		Xuân miên chưa phát giác ra hiểu, _____________. 	4	0	Nơi chốn văn đề điểu 	Sơn quang hốt tây rơi 	Trì nguyệt tiệm đông thượng 	Hôm qua tiếng mưa gió 											1	50	10000000
+2190		Hôm qua tiếng mưa gió, _____________. 	4	0	Rơi biết nhiều ít 	Cảm thử nghi ngờ cố nhân 	Tám tháng hồ nước bình 	Khí chưng vân mộng trạch 											1	50	10000000
+2191		Cây xanh thôn biên hợp, _____________. 	4	0	Núi xanh quách ngoại tà 	Hoàng kim đốt quế tẫn 	Cố nhân cụ kê thử 	Yêu ta tới nông dân 											1	50	10000000
+2192		Đợi cho trùng dương nhật, _____________. 	4	0	Còn tựu cây hoa cúc 	Khai hiên mặt sân phơi 	Nâng cốc nói tang ma 	Đợi cho trùng dương nhật 											1	50	10000000
+2193		Phong minh hai bờ sông lá, _____________. 	4	0	Nguyệt chiếu nhất thuyền cô độc 	Sơn minh thính vượn buồn 	Thương Giang cấp dạ lưu 	Nghe nói hoa mai tảo 											1	50	10000000
+2194		Ba mươi công danh trần dữ đất, _____________. 	4	0	Bát nghìn dặm đường vân và nguyệt 	Một hồi buồn mộng tỉnh rượu thì 	Rượu diên ca tịch chớ từ chối tần 	Khuyến quân sờ tác độc tỉnh nhân 											1	50	10000000
+2195		Tráng sĩ cơ xan hồ lỗ thịt, _____________. 	4	0	Trò cười khát uống dân tộc Hung nô máu 	Trước mắt sơn hà khoảng không niệm xa 	Luôn luôn thì giờ hữu hạn thân 	Kế hoạch kiếp phù du nghìn vạn lần tự 											1	50	10000000
+2196		Không thể tránh được rơi khứ, _____________. 	4	0	Giống như đã từng quen biết yến trở về 	Vài lần sơ giọt mưa viên hà 	Vãn hoa hồng phiến rơi đình toa 	Khúc chằng chịt ảnh nhập lạnh ba 											1	50	10000000
+2197		Tiệc xong hựu thành khoảng không, _____________. 	4	0	Hồn mê mộng xuân trung 	Lai liền hài trung làm 	Thu ba hoành dục lưu 	ánh mắt ám cùng câu 											1	50	10000000
+2198		Hỗn loạn xuân buồn nếu như tơ liễu, _____________. 	4	0	Lả lướt trong mộng vô tầm chỗ 	Bách thảo thiên hoa hàn thực lộ 	Hai mắt đẫm lệ ỷ lâu tần độc thoại 	Hương xa thắt ở nhà ai cây 											1	50	10000000
+2199		Dịu dàng nhất thủy đang lúc, _____________. 	4	0	Đưa tình không được ngữ 	Sông ngân thanh thả cạn 	Nhỏ và dài trạc tố thủ 	Khóc chảy nước mắt như mưa 											1	50	10000000
+2200		Xa xôi sao khiên ngưu, _____________. 	4	0	Sáng trong sông ngân nữ 	Vừa đi phục mấy phần 	Trát trát lộng máy dệt 	Khóc chảy nước mắt như mưa 											1	50	10000000
+2201		Xuân phong hựu xanh biếc Giang Nam ngạn, _____________. 	4	0	Trăng sáng bao thuở chiếu ta còn 	Phong cảnh không cùng bốn mùa cùng 	Chung sơn chỉ cách sổ nặng sơn 	Kinh miệng dưa châu nhất thủy đang lúc 											1	50	10000000
+2202		Đầy vườn sắc xuân quan không được, _____________. 	4	0	Nhất chi hồng hạnh ra tường lai 	ứng với liên kịch dấu răng thương đài 	Tiểu trừ cửa sài cửu không ra 	Tổng bả tân đào hoán cũ phù 											1	50	10000000
+2203		Bách xuyên đông đáo hải, _____________. 	4	0	Bao thuở phục tây về 	Mùa xuân bố đức trạch 	Hỗn hoàng hoa lá suy 	Mùa xuân bố đức trạch 											1	50	10000000
+2204		Trẻ trung không nỗ lực, _____________. 	4	0	Lão đại đồ bi thương 	Sương mai đãi nhật hi 	Vạn vật sinh quang huy 	Hỗn hoàng hoa lá suy 											1	50	10000000
+2205		Ngoài núi núi xanh lâu ngoại lâu, _____________. 	4	0	Tây hồ ca vũ bao lâu nghỉ 	Thẳng bả Hàng Châu đương biện châu 	Phong cảnh không cùng bốn mùa cùng 	Hoa có mùi thơm ngát nguyệt có âm 											1	50	10000000
+2206		Thần tâm một mảnh kim la bàn thạch, _____________. 	4	0	Không chỉ nam phương không chịu nghỉ 	Quay về từ dương tử đại giang đầu 	Mấy ngày theo gió bắc hải du 	Ca trông nom  lâu đình thanh tinh tế 											1	50	10000000
+2207		Vương sư bắc định vùng Trung Nguyên nhật, _____________. 	4	0	Bài điếu cúng tổ tiên vô quên cáo nãi ông 	Bài điếu cúng tổ tiên vô quên cáo nhữ ông 	Nhưng bi không gặp Cửu Châu cùng 	Sau khi nguyên biết vạn sự khoảng không 											1	50	10000000
+2208		Pháo trong tiếng nhất ngày 30 tết, _____________. 	4	0	Xuân phong tống noãn nhập đồ tô 	Tổng bả tân đào hoán cũ phù 	Thiên môn vạn hộ đồng đồng nhật 	Năm được mùa lưu khách đủ kê đồn 											1	50	10000000
+2209		Sinh coi như nhân kiệt, _____________. 	4	0	Tử cũng hi sinh oanh liệt 	Đến nay tư Hạng Võ 	Trời mênh mông biển mây đang lúc 	Không chịu qua Giang Đông 											1	50	10000000
+2210		Nhận thiên lá sen vô cùng bích, _____________. 	4	0	ánh nhật hoa sen khác hồng 	Dù sao Tây hồ tháng sáu trung 	Phong cảnh không cùng bốn mùa cùng 	Lầm vào ngẫu hoa ở chỗ sâu trong 											1	50	10000000
+2211		Xuân tiêu nhất khắc thiên kim, _____________. 	4	0	Hoa có mùi thơm ngát nguyệt có âm 	Ca trông nom  lâu đình thanh tinh tế 	Bàn đu dây sân dạ nặng nề 	Hi vọng lại một thôn 											1	50	10000000
+2212		Sơn trọng thủy phục nghi không đường, _____________. 	4	0	Hi vọng lại một thôn 	Năm được mùa lưu khách đủ kê đồn 	Y quan đơn giản cổ phong tồn 	Trụ trượng không lúc nào dạ gõ cửa 											1	50	10000000
+2213		Tranh độ, tranh độ, _____________. 	4	0	Giật mình một bãi âu lộ 	Say mê chẳng biết đường về 	Thường nhớ khê đình hoàng hôn 	Lầm vào ngẫu hoa ở chỗ sâu trong 											1	50	10000000
+2214		Chuyện cũ đã thành khoảng không, _____________. 	4	0	Hoàn nếu như nhất trong mộng 	Cao lầu thùy dữ thượng 	Cố quốc mộng quay về 	Trường nhớ thu chuyện ngắm 											1	50	10000000
+2215		Dục nghèo thiên lý con mắt, _____________. 	4	0	Nâng cao một bước 	Hoàng Hà vào biển lưu 	Ban ngày dựa vào tẫn 	Ngẩng đầu ngắm trăng sáng 											1	50	10000000
+2216		Tuổi già chí chưa già, _____________. 	4	0	Chí ở thiên lý 	Chung vi đất hôi 	Du có cánh thì 	Chí lớn không ngớt 											1	50	10000000
+2217		Nhật nguyệt hành trình, _____________. 	4	0	Nếu ra trong đó 	Sóng lớn dâng lên 	Nếu ra kỳ lý 	Ca dĩ vịnh chí 											1	50	10000000
+2218		Vốn là cùng cây sinh, _____________. 	4	0	Cùng tiên gì quá mau 	Lộc thục cho rằng nước 	Đậu ở phủ trung khóc 	Chử đậu trì tác canh 											1	50	10000000
+2219		Đối rượu đương ca, _____________. 	4	0	Nhân sinh bao nhiêu 	Ô thước bay về phía nam 	Lo lắng lòng ta 	Cổ sắt xuy sanh 											1	50	10000000
+2220		_____________, tất có ta sư yên. 	4	0	Ba người đi 	Hai người đi 	Một người đi 	Bốn người đi 											1	50	10000000
+2221		Cơn gió mạnh mấy vạn lý, _____________. 	4	0	Xuy độ Ngọc môn quan 	Thở dài vị ứng với rỗi rãnh 	Trời mênh mông biển mây đang lúc 	Tư về đa khổ nhan 											1	50	10000000

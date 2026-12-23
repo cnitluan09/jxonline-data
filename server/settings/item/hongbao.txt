@@ -1,0 +1,70 @@
+﻿Name	Type	Genre	Detail	Particular	Serise	Level	Param1	Param2	Param3	Param4	Param5	Param6	Proba	Costly	Msg	Log
+Tiên Thảo Lộ 	1	6	1	71	0	1	0						200000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Định Quốc Thanh Sa Trường Sam	2	159	0	0	0	1	0						1000	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Định Quốc Ô Sa Phát Quán	2	160	0	0	0	1	0						1000	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Định Quốc Xích Quyên Nhuyễn Ngoa	2	161	0	0	0	1	0						1000	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Định Quốc Tử Đằng Hộ uyển	2	162	0	0	0	1	0						1000	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Định Quốc Ngân Tàm Yêu đái	2	163	0	0	0	1	0						1000	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+An Bang Băng Tinh Thạch Hạng Liên	2	164	0	0	0	1	0						500	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+An Bang Cúc Hoa Thạch Chỉ hoàn	2	165	0	0	0	1	0						500	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+An Bang Điền Hoàng Thạch Ngọc Bội	2	166	0	0	0	1	0						500	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+An Bang Kê Huyết Thạch Giới Chỉ 	2	167	0	0	0	1	0						500	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên Hoàng Long Long Đài	2	168	0	0	0	1	0						2000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên Hoàng Long Bạch Long Tức	2	169	0	0	0	1	0						2000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên Hoàng Long Trấn Minh Liên	2	170	0	0	0	1	0						2000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên Hoàng Long Cửu Hiện chỉ 	2	171	0	0	0	1	0						2000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên Hoàng Long Ngọc Tiêu Diêu	2	172	0	0	0	1	0						2000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên Hoàng Long Hoàng Kim Lân	2	173	0	0	0	1	0						2000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên Hoàng Long Bàn Long côi	2	174	0	0	0	1	0						2000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên Hoàng Long Long Khốc Thiên Lý 	2	175	0	0	0	1	0						2000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên Hoàng Long Nộ Long Đồng	2	176	0	0	0	1	0						2000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Kim Phong Thanh Dương Khôi	2	177	0	0	0	1	0						5000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Kim Phong Kỳ Lân Huyết	2	178	0	0	0	1	0						5000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Kim Phong Trạc Liên Quang	2	179	0	0	0	1	0						5000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Kim Phong Công Cẩn Tam Thán	2	180	0	0	0	1	0						5000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Kim Phong Đoạt Hồn Ngọc đái	2	181	0	0	0	1	0						5000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Kim Phong Hậu Nghệ dẫn cung	2	182	0	0	0	1	0						5000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Kim Phong Lan Đình Ngọc	2	183	0	0	0	1	0						5000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Kim Phong Thiên Lý Thảo Thượng Phi	2	184	0	0	0	1	0						5000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Kim Phong Đồng Tước Xuân Thâm	2	185	0	0	0	1	0						5000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Võ Lâm Mật Tịch	1	6	1	26	0	1	0						1000	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Tẩy Tủy Kinh	1	6	1	22	0	1	0						1000	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Tử Thủy Tinh	1	4	239	1	0	1	0						6000	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Lam Thủy Tinh	1	4	238	1	0	1	0						6000	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Lục Thủy Tinh	1	4	240	1	0	1	0						6000	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Tinh Hồng Bảo Thạch	1	4	353	1	0	1	0						10000	1	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Phúc Duyên Lộ (Đại) 	1	6	1	124	0	1	0						160000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Phúc Duyên Lộ (Trung) 	1	6	1	123	0	1	0						200000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Phúc Duyên Lộ (Tiểu) 	1	6	1	122	0	1	0						100000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên sơn  Bảo Lộ 	1	6	1	72	0	1	0						121400	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Bách Quả Lộ 	1	6	1	73	0	1	0						100000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiết La Hán	1	6	1	23	0	1	0						10000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Phi Phong	1	6	1	15	0	1	0						3000	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Tụ Tiễn thuật. Bạo Vũ Lê Hoa	1	6	1	27	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Hãm Tĩnh thuật.Loạn Hoàn Kích	1	6	1	28	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thái Cực Quyền Phổ. Quyển 3	1	6	1	33	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thái Cực Kiếm Phổ. Quyển 2	1	6	1	34	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Vân Long Kích. Mâu pháp	1	6	1	35	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Lưu Tinh. Đao pháp	1	6	1	36	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên Vương Chùy Pháp. Quyển 1	1	6	1	37	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên Vương Thương pháp. Quyển 2	1	6	1	38	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiên Vương Đao pháp.Quyển 3	1	6	1	39	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thúy Yên Đao pháp	1	6	1	40	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thúy Yên Song đao	1	6	1	41	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Diệt Kiếm Mật Tịch	1	6	1	42	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Nga Mi  Phật Quang Chưởng Mật Tịch	1	6	1	43	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Phi Đao thuật. Nhiếp Hồn Nguyệt ảnh	1	6	1	45	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Phi Tiêu thuật. Cửu Cung Phi Tinh	1	6	1	46	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Ngũ Độc Chưởng Pháp. Quyển 1	1	6	1	47	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Ngũ Độc Đao pháp. Quyển 2	1	6	1	48	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Ngũ Độc Nhiếp Tâm thuật. Quyển 3	1	6	1	49	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Ngự Phong thuật	1	6	1	50	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Ngự Lôi thuật	1	6	1	51	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Ngự Tâm thuật	1	6	1	52	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Nhiếp Hồn. Chú thuật	1	6	1	53	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Cái Bang Chưởng Pháp	1	6	1	54	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Cái Bang Côn pháp	1	6	1	55	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiếu Lâm Quyền Pháp. Quyển 1	1	6	1	56	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiếu Lâm Côn pháp. Quyển 2	1	6	1	57	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Thiếu Lâm Đao pháp. Quyển 3	1	6	1	58	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1
+Phổ Độ Mật Tịch	1	6	1	59	0	1	0						200	0	<player> mở Thần bí Đại Hồng Bao, nhận được 1 <name>.	1

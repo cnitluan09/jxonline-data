@@ -1,0 +1,203 @@
+﻿[MissleId]
+Type=Number
+
+[MissleName]
+Type=String
+
+[MoveKind]
+Type=IndexList
+Value=原地|直线飞行|随机飞行|环行飞行|阿基米德螺旋线|跟踪目标飞行|玩家动作类|抛物线|回旋,100
+StaticName=Loại hình hành động
+
+
+[FollowKind]
+Type=IndexList
+Value=不跟踪|跟踪NPC|跟踪子弹
+StaticName=Bám theoLoại hình
+
+
+[AnimFile1]
+Type=EventEdit
+StaticName=File ảnh động 1
+
+[SndFile1]
+Type=EventEdit
+StaticName=File tiếng 1
+
+[AnimFile2]
+Type=EventEdit
+StaticName=File ảnh động 2
+
+[SndFile2]
+Type=EventEdit
+StaticName=File tiếng 2
+
+[AnimFile3]
+Type=EventEdit
+StaticName=File ảnh động 3
+
+[SndFile3]
+Type=EventEdit
+StaticName=File tiếng 3
+
+[AnimFile4]
+Type=EventEdit
+StaticName=File ảnh động 4
+
+[SndFile4]
+Type=EventEdit
+StaticName=File tiếng 4
+
+[AnimFileB1]
+Type=EventEdit
+StaticName=File ảnh động 1
+
+[SndFileB1]
+Type=EventEdit
+StaticName=File tiếng B1
+
+[AnimFileB2]
+Type=EventEdit
+StaticName=File ảnh động B2
+
+[SndFileB2]
+Type=EventEdit
+StaticName=File tiếng B2
+
+[AnimFileB3]
+Type=EventEdit
+StaticName=File ảnh động B3
+
+[SndFileB3]
+Type=EventEdit
+StaticName=File tiếng B3
+
+[AnimFileB4]
+Type=EventEdit
+StaticName=File ảnh động B4
+
+[SndFileB4]
+Type=EventEdit
+StaticName=File tiếng B4
+
+
+[MissleHeight]
+Type=Number
+Value=
+StaticName=Cao độ của đạn
+
+
+[CollidRange]
+Type=Number
+Value=
+StaticName=Phạm vi va chạm
+
+[IsRangeDmg]
+Type=IndexList
+Value=Đúng/sai
+StaticName=Sát thương khu vực hay không
+
+[DmgRange]
+Type=Number
+StaticName=Cỡ sát thương khu vực
+
+[LifeTime]
+Type=Number
+StaticName=Thời gian sinh mệnh
+
+[Speed]
+Type=Number
+StaticName=Tốc độ chạy
+
+
+[LoopPlay]
+Type=IndexList
+StaticName=Chơi lại đoạn hoạt hình
+Value=Đúng/sai
+
+
+[ResponseSkill]
+Type=String
+StaticName=kỹ năng tương quan
+
+
+[CanDestroy]
+Type=IndexList
+Value=Đúng/sai
+StaticName=Có thể bị tiêu diệt
+
+[ColVanish]
+Type=IndexList
+Value=Đúng/sai
+StaticName=Va đập bị tiêu vong
+
+[CanSlow]
+Type=IndexList
+Value=Đúng/sai
+StaticName=Có thể giảm tốc
+
+[CanColFriend]
+Type=IndexList
+Value=Đúng/sai
+StaticName=Có thể va chạm phe bạn hữu
+
+
+[Param1]
+Type=Number
+StaticName=Tham số 1
+
+
+[Param2]
+Type=Number
+StaticName=Tham số 2
+
+[Param3]
+Type=Number
+StaticName=Tham số 3
+
+[AnimFileInfo1]
+Type=String
+
+[AnimFileInfo2]
+Type=String
+
+[AnimFileInfo3]
+Type=String
+
+[AnimFileInfo4]
+Type=String
+
+[AnimFileInfoB1]
+Type=String
+
+[AnimFileInfoB2]
+Type=String
+
+[AnimFileInfoB3]
+Type=String
+
+[AnimFileInfoB4]
+Type=String
+
+[MultiShow]
+Type=IndexList
+StaticName=Hiển thị đa hiệu quả hay không
+Value=Đúng/sai
+
+[SubLoop]
+Type=IndexList
+StaticName=Hiển thị tuần hoàn hay không
+Value=Đúng/sai
+
+[SubStart]
+Type=Number
+StaticName=Khung hình đầu tiên Play tuần hoàn
+
+[SubStop]
+Type=Number
+StaticName=Khung hình cuối cùng Play tuần hoàn
+
+
+	
+	
+

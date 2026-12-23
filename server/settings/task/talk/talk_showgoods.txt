@@ -1,0 +1,21 @@
+﻿TextID	When	Where	Who	Why1	Why2	What
+8001	gần đây ta nghe nói	n	n	ta rất muốn xem thử 	n	thế giới này có một loại
+8002	gần đây ta nghe nói	n	n	ta rất muốn biết	n	trước mắt có một loại
+8003	ta được nghe qua	n	n	ta không tin lắm	n	một vị Đại Hiệp đã từng có một bộ 
+8004	n	n	n	cả đời này ta chưa thấy qua món đồ như thế 	n	vị Đại Hiệp tên gọi Tây Môn Xuy Phong đã từng có một bộ 
+8005	n	n	n	ta sống đã lâu năm chưa thấy qua món đồ này	n	vị Đại Hiệp tên gọi Cô Độc Đao đã từng có một bộ 
+8006	n	n	n	n	n	vị Đại Hiệp tên gọi Cô Độc Kiếm đã từng có một bộ 
+8007	n	n	n	n	n	vị Mạc Hỉ Đại Hiệp  đã từng có một bộ 
+8008	n	n	n	n	n	Nam Cung Hạ Vũ Đại Hiệp đã từng có một bộ 
+8009	n	n	n	n	n	n
+8010	n	n	n	n	n	n
+8011	n	n	n	n	n	n
+8012	n	n	n	n	n	n
+8013	n	n	n	n	n	n
+8014	n	n	n	n	n	n
+8015	n	n	n	n	n	n
+8016	n	n	n	n	n	n
+8017	n	n	n	n	n	n
+8018	n	n	n	n	n	n
+8019	n	n	n	n	n	n
+8020	n	n	n	n	n	n

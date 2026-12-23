@@ -1,0 +1,13 @@
+﻿TableId	AwardName	LuaBuff	Count	Rate	AwardId	ActivityId
+1	[Không hạn chế] Thiên Hoàng Long Khí Long Đài Đầu	"return {szName=\"[无限制]天煌龙器之龙抬头\",tbProp={0,521},nQuality=1,nUsageTime=6000,}"	1	100	1	
+1	[Không hạn chế] Long Hoàng Long Khí Bạch Long Tức	"return {szName=\"[无限制]天煌龙器之白龙息\",tbProp={0,522},nQuality=1,nUsageTime=6000,}"	1	100	2	
+1	[Không hạn chế] Thiên Hoàng Long Khí Trấn Minh Chi Liên	"return {szName=\"[无限制]天煌龙器之镇冥之链\",tbProp={0,523},nQuality=1,nUsageTime=6000,}"	1	100	3	
+1	[Không hạn chế] Thiên Hoàng Long Khí Cửu Hiện Chi Chỉ	"return {szName=\"[无限制]天煌龙器之九现之指\",tbProp={0,524},nQuality=1,nUsageTime=6000,}"	1	100	4	
+1	[Không hạn chế] Thiên Hoàng Long Khí Ngọc Tiêu Dao	"return {szName=\"[无限制]天煌龙器之玉逍遥\",tbProp={0,525},nQuality=1,nUsageTime=6000,}"	1	100	5	
+1	[Không hạn chế] Thiên Hoàng Long Khí Hoàng Kim Lân	"return {szName=\"[无限制]天煌龙器之黄金鳞\",tbProp={0,526},nQuality=1,nUsageTime=6000,}"	1	100	6	
+1	[Không hạn chế] Thiên Hoàng Long Khí Bàn Long Khôi	"return {szName=\"[无限制]天煌龙器之磐龙瑰\",tbProp={0,527},nQuality=1,nUsageTime=6000,}"	1	100	7	
+1	[Không hạn chế] Thiên Hoàng Long Khí Long Khốc Thiên Lý	"return {szName=\"[无限制]天煌龙器之龙哭千里\",tbProp={0,528},nQuality=1,nUsageTime=6000,}"	1	100	8	
+1	[Không hạn chế] Thiên Hoàng Long Khí Nộ Long Chi Đồng	"return {szName=\"[无限制]天煌龙器之怒龙之瞳\",tbProp={0,529},nQuality=1,nUsageTime=6000,}"	1	100	9	
+1	Tiên Thảo Lộ đặc biệt	"return {szName=\"特效仙草露\",tbProp={6,1,1181,1,0,0},nExpiredTime=10080,}"	5	100	10	
+1	Thiên sơn  Bảo Lộ 	"return {szName=\"天山玉露\",tbProp={6,1,72,1,0,0},}"	10	100	11	
+1	Bảo hộp vận may	"return {szName=\"珍藏幸运少侠宝盒\",tbProp={6,1,2083,2,0,0},}"	1	100	12	

@@ -1,0 +1,34 @@
+﻿TaskName	Rate10	Rate20	Rate30	Rate40	Rate50	Rate60	Rate70	Rate80	Rate90	Rate100
+Tên nhiệm vụ 	cấp độ 10	cấp độ 20	cấp độ 30	cấp độ 40	cấp độ 50	 cấp độ 60	cấp độ 70	cấp độ 80	cấp độ 90	cấp độ 100
+Ngẫu nhiên_Sát quái_Tẩu Thạch	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_Phi Sa	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_Mạc Tặc	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_Sa Đạo	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_Đao Trảm (Trường Bạch bắc) 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_ Lạc Quang (Trường Bạch bắc) 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_ Hàn Thương (Trường Bạch bắc) 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_Đoạt Phách (Trường Bạch bắc) 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_ Sản Vũ 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_ Giáng Chùy 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_ Lãnh Đao 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_ Sương Đao 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_ tầng 3 Sa Mạc_ Tật Vũ 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_ tầng 3 Sa Mạc_ Tật Viêm	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_tầng 3 Sa Mạc_ Tật Vũ 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_tầng 3 Sa Mạc_ Tật Phong	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_tầng 3 Sa Mạc_ Tật Điện	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_tầng 2 Sa Mạc_ Lưu Vân	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_tầng 2 Sa Mạc_ Lưu Quang	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_tầng 2 Sa Mạc_ Lưu Phong	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_tầng 4 Dược Vương_ Kế Chủy	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_tầng 4 Dược Vương_ Xuyên sơn 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_tầng 4 Dược Vương_ Đao Khách	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_Hắc Cân (Khoả Lang động) 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_ Lang Bổng (Khoả Lang động) 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_ảnh Côn (Khoả Lang động) 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_Đao Khách (Tiến Cúc động) 	0	0	0	0	0	0	0	0	0	0
+Ngẫu nhiên_Sát quái_Đoạt Mệnh Liêm (Tiến Cúc động) 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_ Báo Đốm (Tiến Cúc động) 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_Voi (Cán Viên động) 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_Voi Hoàng Hà (Cán Viên động) 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Ngẫu nhiên_Sát quái_Nhãn Kính Xà (Cán Viên động) 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000

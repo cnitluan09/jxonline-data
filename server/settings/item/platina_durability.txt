@@ -1,0 +1,281 @@
+﻿PlatinaItem	OldLevel	MaxDurability	Comment
+0	5	1000%	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+1	5	1000%	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+2	5	1000%	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+3	5	800	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+4	5	800	[Thiên Tứ] Mộng Long Tử Kim Bàn Nhược Giới
+5	5	1000%	[Thiên Tứ] Phục Ma Tử Kim Côn
+6	5	1000%	[Thiên Tứ] Phục Ma Vô Lượng Kim Cương Uyển
+7	5	1000%	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+8	5	800	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+9	5	1000%	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+10	5	1000%	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+11	5	1000%	[Thiên Tứ] Tứ Không Đạt Ma Tăng Hài
+12	5	1000%	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+13	5	1000%	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+14	5	800	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+15	5	1000%	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+16	5	1000%	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+17	5	1000%	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+18	5	1000%	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+19	5	1000%	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+20	5	1000%	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+21	5	1000%	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+22	5	1000%	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+23	5	1000%	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+24	5	1000%	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+25	5	1000%	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+26	5	800	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+27	5	1000%	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+28	5	1000%	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+29	5	800	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+30	5	1000%	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+31	5	1000%	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+32	5	1000%	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+33	5	1000%	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+34	5	800	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+35	5	1000%	[Thiên Tứ] Vô Ma Ma Ni Quán
+36	5	1000%	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+37	5	800	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+38	5	800	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+39	5	1000%	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+40	5	1000%	[Thiên Tứ] Vô Trần Ngọc Nữ Tố Tâm Quán
+41	5	800	[Thiên Tứ] Vô Trần Thanh Tâm Hướng Thiện Châu
+42	5	800	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+43	5	800	[Thiên Tứ] Vô Trần Phật Tâm Từ Hữu Yêu Phối
+44	5	800	[Thiên Tứ] Vô Trần Phật Quang Chỉ Hoàn
+45	5	1000%	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+46	5	800	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+47	5	1000%	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+48	5	1000%	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+49	5	800	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+50	5	1000%	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+51	5	1000%	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+52	5	1000%	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+53	5	800	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+54	5	800	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+55	5	1000%	[Thiên Tứ] U Lung Kim Xà Phát Đái
+56	5	1000%	[Thiên Tứ] U Lung Xích Yết Mật Trang
+57	5	1000%	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+58	5	1000%	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+59	5	1000%	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+60	5	1000%	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+61	5	1000%	[Thiên Tứ] Minh ảo U Độc ám Y
+62	5	800	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+63	5	1000%	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+64	5	1000%	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+65	5	1000%	[Thiên Tứ] Chú Phược Phá Giáp Đầu Hoàn
+66	5	800	[Thiên Tứ] Chú Phược Diệt Lôi Cảnh Phù
+67	5	800	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+68	5	1000%	[Thiên Tứ] Chú Phược Xuyên Tâm Độc Uyển
+69	5	800	[Thiên Tứ] Chú Phược Thực Cốt Ngọc Bội
+70	5	1000%	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+71	5	1000%	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+72	5	1000%	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+73	5	800	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+74	5	1000%	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+75	5	1000%	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+76	5	800	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+77	5	1000%	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+78	5	1000%	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+79	5	800	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+80	5	1000%	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+81	5	1000%	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+82	5	1000%	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+83	5	800	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+84	5	1000%	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+85	5	1000%	[Thiên Tứ] Địa Phách Ngũ Hành Liên Hoàn Quán
+86	5	800	[Thiên Tứ] Địa Phách Hắc Diệm Xung Thiên Liên
+87	5	800	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+88	5	1000%	[Thiên Tứ] Địa Phách Khấu Tâm Trạc
+89	5	1000%	[Thiên Tứ] Địa Phách Phong Hàn Thúc Yêu
+90	5	800	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+91	5	1000%	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+92	5	1000%	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+93	5	1000%	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+94	5	800	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+95	5	1000%	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+96	5	1000%	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+97	5	1000%	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+98	5	1000%	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+99	5	800	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+100	5	1000%	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+101	5	1000%	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+102	5	1000%	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+103	5	1000%	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+104	5	800	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+105	5	1000%	[Thiên Tứ] Ma Hoàng Kim Giáp Khôi
+106	5	800	[Thiên Tứ] Ma Hoàng án Xuất Hổ Hạng Khuyên
+107	5	1000%	[Thiên Tứ] Ma Hoàng Khê Cốc Thúc Yêu Đái
+108	5	1000%	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+109	5	800	[Thiên Tứ] Ma Hoàng Dung Kim Đoạn Nhật Giới
+110	5	1000%	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+111	5	1000%	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+112	5	800	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+113	5	800	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+114	5	1000%	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+115	5	1000%	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+116	5	1000%	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+117	5	800	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+118	5	800	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+119	5	800	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+120	5	1000%	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+121	5	800	[Thiên Tứ] Cập Phong Tam Thanh Phù
+122	5	1000%	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+123	5	1000%	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+124	5	800	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+125	5	1000%	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+126	5	800	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+127	5	1000%	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+128	5	1000%	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+129	5	800	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+130	5	1000%	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+131	5	800	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+132	5	1000%	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+133	5	1000%	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+134	5	800	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+135	5	1000%	[Thiên Tứ] Vụ ảo Bắc Minh Đạo Quan
+136	5	800	[Thiên Tứ] Vụ ảo Thái Uyên Chân Vũ Liên
+137	5	800	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+138	5	800	[Thiên Tứ] Vụ ảo Thanh Anh Huyền Ngọc Bội
+139	5	1000%	[Thiên Tứ] Vụ ảo Tùng Phong Lôi ảnh Ngoa
+904	5	1000%	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+905	5	1000%	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+906	5	1000%	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+907	5	800	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+908	5	800	[Thiên Tứ] Mộng Long Tử Kim Bàn Nhược Giới
+909	5	1000%	[Thiên Tứ] Phục Ma Tử Kim Côn
+910	5	1000%	[Thiên Tứ] Phục Ma Vô Lượng Kim Cương Uyển
+911	5	1000%	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+912	5	800	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+913	5	1000%	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+914	5	1000%	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+915	5	1000%	[Thiên Tứ] Tứ Không Đạt Ma Tăng Hài
+916	5	1000%	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+917	5	1000%	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+918	5	800	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+919	5	1000%	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+920	5	1000%	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+921	5	1000%	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+922	5	1000%	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+923	5	1000%	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+924	5	1000%	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+925	5	1000%	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+926	5	1000%	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+927	5	1000%	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+928	5	1000%	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+929	5	1000%	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+930	5	800	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+931	5	1000%	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+932	5	1000%	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+933	5	800	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+934	5	1000%	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+935	5	1000%	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+936	5	1000%	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+937	5	1000%	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+938	5	800	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+939	5	1000%	[Thiên Tứ] Vô Ma Ma Ni Quán
+940	5	1000%	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+941	5	800	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+942	5	800	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+943	5	1000%	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+944	5	1000%	[Thiên Tứ] Vô Trần Ngọc Nữ Tố Tâm Quán
+945	5	800	[Thiên Tứ] Vô Trần Thanh Tâm Hướng Thiện Châu
+946	5	800	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+947	5	800	[Thiên Tứ] Vô Trần Phật Tâm Từ Hữu Yêu Phối
+948	5	800	[Thiên Tứ] Vô Trần Phật Quang Chỉ Hoàn
+949	5	1000%	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+950	5	800	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+951	5	1000%	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+952	5	1000%	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+953	5	800	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+954	5	1000%	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+955	5	1000%	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+956	5	1000%	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+957	5	800	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+958	5	800	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+959	5	1000%	[Thiên Tứ] U Lung Kim Xà Phát Đái
+960	5	1000%	[Thiên Tứ] U Lung Xích Yết Mật Trang
+961	5	1000%	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+962	5	1000%	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+963	5	1000%	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+964	5	1000%	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+965	5	1000%	[Thiên Tứ] Minh ảo U Độc ám Y
+966	5	800	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+967	5	1000%	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+968	5	1000%	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+969	5	1000%	[Thiên Tứ] Chú Phược Phá Giáp Đầu Hoàn
+970	5	800	[Thiên Tứ] Chú Phược Diệt Lôi Cảnh Phù
+971	5	800	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+972	5	1000%	[Thiên Tứ] Chú Phược Xuyên Tâm Độc Uyển
+973	5	800	[Thiên Tứ] Chú Phược Thực Cốt Ngọc Bội
+974	5	1000%	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+975	5	1000%	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+976	5	1000%	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+977	5	800	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+978	5	1000%	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+979	5	1000%	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+980	5	800	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+981	5	1000%	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+982	5	1000%	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+983	5	800	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+984	5	1000%	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+985	5	1000%	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+986	5	1000%	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+987	5	800	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+988	5	1000%	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+989	5	1000%	[Thiên Tứ] Địa Phách Ngũ Hành Liên Hoàn Quán
+990	5	800	[Thiên Tứ] Địa Phách Hắc Diệm Xung Thiên Liên
+991	5	800	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+992	5	1000%	[Thiên Tứ] Địa Phách Khấu Tâm Trạc
+993	5	1000%	[Thiên Tứ] Địa Phách Phong Hàn Thúc Yêu
+994	5	800	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+995	5	1000%	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+996	5	1000%	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+997	5	1000%	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+998	5	800	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+999	5	1000%	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+1000	5	1000%	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+1001	5	1000%	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+1002	5	1000%	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+1003	5	800	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+1004	5	1000%	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+1005	5	1000%	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+1006	5	1000%	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+1007	5	1000%	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+1008	5	800	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+1009	5	1000%	[Thiên Tứ] Ma Hoàng Kim Giáp Khôi
+1010	5	800	[Thiên Tứ] Ma Hoàng án Xuất Hổ Hạng Khuyên
+1011	5	1000%	[Thiên Tứ] Ma Hoàng Khê Cốc Thúc Yêu Đái
+1012	5	1000%	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+1013	5	800	[Thiên Tứ] Ma Hoàng Dung Kim Đoạn Nhật Giới
+1014	5	1000%	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+1015	5	1000%	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+1016	5	800	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+1017	5	800	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+1018	5	1000%	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+1019	5	1000%	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+1020	5	1000%	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+1021	5	800	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+1022	5	800	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+1023	5	800	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+1024	5	1000%	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+1025	5	800	[Thiên Tứ] Cập Phong Tam Thanh Phù
+1026	5	1000%	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+1027	5	1000%	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+1028	5	800	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+1029	5	1000%	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+1030	5	800	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+1031	5	1000%	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+1032	5	1000%	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+1033	5	800	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+1034	5	1000%	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+1035	5	800	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+1036	5	1000%	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+1037	5	1000%	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+1038	5	800	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+1039	5	1000%	[Thiên Tứ] Vụ ảo Bắc Minh Đạo Quan
+1040	5	800	[Thiên Tứ] Vụ ảo Thái Uyên Chân Vũ Liên
+1041	5	800	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+1042	5	800	[Thiên Tứ] Vụ ảo Thanh Anh Huyền Ngọc Bội
+1043	5	1000%	[Thiên Tứ] Vụ ảo Tùng Phong Lôi ảnh Ngoa

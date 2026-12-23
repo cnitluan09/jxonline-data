@@ -1,0 +1,16 @@
+﻿TableId	AwardName	LuaBuff	Count	Rate	AwardId	ActivityId	News	
+73	Cẩm nang thay đổi trời đất	{tbProp={6,1,1781,1,0,0}, tbParam = {60},}	1	5	660	17		
+73	Tử Mãng Lệnh	{tbProp={6,1,2350,1,0,0},}	1	0.005	661	17		
+73	Huyền Viên Lệnh	{tbProp={6,1,2351,1,0,0},}	1	0.01	662	17		
+73	Thương Lang Lệnh	{tbProp={6,1,2352,1,0,0},}	1	0.05	663	17		
+73	Vân Lộc Lệnh	{tbProp={6,1,2353,1,0,0},}	1	1	664	17		
+73	Bách Niên Trân Lộ	{tbProp={6,1,2266,1,0,0},nExpiredTime=10080,}	1	10	665	17		
+73	Hỗn Nguyên Linh Lộ	{tbProp={6,1,2312,1,0,0},nExpiredTime=43200,}	1	5	666	17		
+73	Huyền tinh khoáng thạch cấp 7	{tbProp={6,1,147,7,0,0},}	1	10	667	17		
+73	Huyền tinh khoáng thạch cấp 8	{tbProp={6,1,147,8,0,0},}	1	10	668	17		
+73	Thiên Niên Trân Lộ	{tbProp={6,1,2267,1,0,0},nExpiredTime=10080,}	1	2	669	17		
+73	Vạn Niên Trân Lộ	{tbProp={6,1,2268,1,0,0},nExpiredTime=10080,}	1	5	670	17		
+73	Quả Huy Hoàng (cao) 	{tbProp={6,1,906,1,0,0},nExpiredTime=10080,}	1	10	671	17		
+73	Tiên Thảo Lộ	{tbProp={6,1,71,1,0,0},}	1	31.935	671	17		
+73	Tiên Thảo Lộ đặc biệt	{tbProp={6,1,1181,1,0,0},}	1	5	671	17		
+73	Quả Hoàng Kim	{tbProp={6,1,907,1,0,0},nExpiredTime=10080,}	1	5	671	17		

@@ -1,0 +1,44 @@
+﻿TaskName	Rate
+Tên nhiệm vụ Tầng 2	Chọn cấp độ thời gian
+Ngẫu nhiên_Mật Đồ_Thu thập Dược hoàn 	5000
+Ngẫu nhiên_Mật Đồ_Thu thập Sát Thủ Giản	5000
+Ngẫu nhiên_Mật Đồ_Thu thập Khoáng Thạch	5000
+Ngẫu nhiên_Mật Đồ_Thu thập Hoa hồng	5000
+Ngẫu nhiên_Mật Đồ_Thu thập Định Quốc Đồ Phổ 	1000
+Ngẫu nhiên_Mật Đồ_Thu thập An Bang Đồ Phổ 	1000
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Đường Môn) 	1000
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Ngũ Độc) 	1000
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Nga Mi) 	1000
+Ngẫu nhiên_Mật Đồ_Thu thậpThúy Yên Mật tịch kỹ năng	1000
+Ngẫu nhiên_Mật Đồ_Thu thậpCái Bang Mật tịch kỹ năng	1000
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Nhẫn	1000
+Ngẫu nhiên_Mật Đồ_Thu thậpVõ Đang Mật tịch kỹ năng	1000
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Côn Lôn	1000
+Ngẫu nhiên_Mật Đồ_Thu thập Thiếu Lâm Mật tịch kỹ năng	1000
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Vương	1000
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Thiên Hoàng 	2000
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Kim Phong	2000
+Ngẫu nhiên_Mật Đồ_Thu thập Tàng Bảo Đồ Toái Phiến 	2000
+Ngẫu nhiên_Mật Đồ_Thu thập toàn bộ Định Quốc 	100
+Ngẫu nhiên_Mật Đồ_Thu thập một bộHiệp Cốt	100
+Ngẫu nhiên_Mật Đồ_Thu thập một bộNhu Tình	100
+Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Đại Phong Đao	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Kim Cô Bổng	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Phá Thiên Kích	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Phá Thiên Chùy	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Bá Vương Tiêu	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Túy Nguyệt Đao	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Khổng Tước Linh	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Nhẫn	5000
+Ngẫu nhiên_Mật Đồ_Thu thập Dây chuyền	5000
+Ngẫu nhiên_Mật Đồ_Thu thậpHộ Thân phù 	5000
+Ngẫu nhiên_Mật Đồ_Thu thập Hương Nang	5000
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Bội	5000
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Hộ uyển	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Thông Thiên Phát Quán	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Yểm Nhật Khôi	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Bạch Kim yêu đái	10000
+Ngẫu nhiên_Mật Đồ_Thu thậpThiên Tàm Ngoa	10000
+Ngẫu nhiên_Mật Đồ_Thu thập Phi Phụng Ngoa	10000

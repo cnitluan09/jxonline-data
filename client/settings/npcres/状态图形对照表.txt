@@ -1,0 +1,108 @@
+﻿Status	文件名	类型	播放方式	主角身后开始帧	主角身后结束帧	动画总帧数	动画总方向数	动画帧间隔	图分几瓣	说明：图只能分1、2、3瓣
+Status1	Special	Head	Loop			8	1	50	1	Choáng
+Status2	Special	Foot	Loop			8	1	50	1	Trúng độc
+Status3	Special	Body	Loop	0	29	8	1	50	1	đóng băng 
+Status4	Special	Body	Loop	10	20	8	1	50	1	đốt 
+Status5	Special	Body				8	1	50	1	hỗn loạn
+Status6	\spr\skill\五毒教\wdu_06_无形蛊.spr	Foot	Loop	0	0	30	1	18	1	Vô Hình Độc
+Status7	\spr\skill\五毒教\wdu_07_毒盾.spr	Body	Loop	0	15	20	1	12	1	Độc thuẫn
+Status8	\spr\skill\五毒教\wdu_08_冰蓝玄晶.spr	Head	Loop	0	0	30	1	18	1	Băng Lam Huyền Tinh
+Status9	\spr\skill\五毒教\wdu_09_雷动九天.spr	Head	Loop	0	0	30	1	18	1	Lôi động Cửu Thiên 
+Status10	\spr\skill\五毒教\wdu_10_赤焰蚀天.spr	Head	Loop	0	0	30	1	18	1	Xích Diệm Thực Thiên
+Status11	\spr\skill\五毒教\wdu_11_万蛊蚀心.spr	Head	Loop	0	0	30	1	18	1	Vạn Độc Thực Tâm
+Status12	\spr\skill\五毒教\wdu_12_移花接玉.spr	Head	Loop	0	0	20	1	12	1	Di Hoa Tiếp Ngọc
+Status13	\spr\skill\昆仑\kl_06_大浪蚀空.spr	Body	Loop	5	15	20	1	12	1	Đại Lãng Thực Không
+Status14	\spr\skill\昆仑\kl_07_引雷遁地.spr	Body	Loop	7	22	30	1	18	1	Dẫn Lôi Độn Địa
+Status15	\spr\skill\昆仑\kl_08_烈火红尘.spr	Body	Loop	7	22	30	1	18	1	Liệt Hỏa Hồng Trần
+Status16	\spr\skill\昆仑\kl_09_木珠兵解.spr	Body	Loop	40	40	40	1	16	1	Mộc Châu Binh Giải
+Status17	\spr\skill\昆仑\kl_10_滑不留手.spr	Body	Loop	4	12	15	1	12	1	Hoạt Bất Lưu Thủ 
+Status18	\spr\skill\武当\wd_08_人剑合一.spr	Body	Loop	7	22	30	1	18	1	Nhân Kiếm Hợp Nhất  
+Status19	\spr\skill\武当\wd_06_坐忘无我.spr	Head	Loop	0	0	36	1	21	1	Tọa Vọng Vô Ngã 
+Status20	\spr\skill\武当\wd_07_七星阵.spr	Foot	Loop	0	0	30	1	24	1	Thất Tinh Trận
+Status21	\spr\skill\天忍\mag_tr_06_火盾.spr	Body	Loop	4	12	15	1	18	1	Hỏa Thuẫn
+Status22	\spr\skill\天忍\mag_tr_07_偷天换日.spr	Head	Loop	0	0	15	1	3	1	Thâu Thiên Hoán Nhật
+Status23	\spr\skill\天忍\mag_tr_08_吸星大法.spr	Head	Loop	0	0	15	1	3	1	Hấp Tinh Đại Pháp
+Status24	\spr\skill\天忍\mag_tr_09_借力打力.spr	Head	Loop	0	0	15	1	3	1	Tá Lực Đả Lực
+Status25	\spr\skill\天忍\mag_tr_10_蚀骨血仞.spr	Head	Loop	0	0	15	1	30	1	Thực Cốt Huyết Nhẫn 
+Status26	\spr\skill\天忍\mag_tr_11_幻影飞狐.spr	Head	Loop	0	0	15	1	12	1	ảo ảnh Phi Hồ 
+Status27	\spr\skill\天忍\mag_tr_12_飞鸿无迹.spr	Head	Loop	0	0	15	1	12	1	Phi Hồng Vô Tích
+Status28	\spr\skill\天忍\mag_tr_13_厉魔夺魂.spr	Head	Loop	0	0	15	1	12	1	Lịch Ma Đoạt Hồn
+Status29	\spr\skill\天忍\mag_tr_14_五行阵.spr	Foot	Loop	0	0	15	1	18	1	Ngũ hành trận
+Status30	\spr\skill\天忍\mag_tr_15_天魔解体.spr	Head	Loop	0	0	15	1	15	1	Thiên Ma Giải Thể 
+Status31	\spr\skill\翠烟\mag_cy_06_雪盾.spr	Body	Loop	4	12	16	1	18	1	Tuyết Thuẫn
+Status32	\spr\skill\翠烟\mag_cy_07_冰盾.spr	Body	Loop	4	12	16	1	18	1	Băng Thuẫn
+Status33	\spr\skill\翠烟\mag_cy_09_雪影.spr	Body	Loop	16	16	16	1	15	1	Tuyết ảnh
+Status34	\spr\skill\翠烟\mag_cy_12_摄心术.spr	Head	Loop	0	0	18	1	6	1	Nhiếp Tâm Thuật
+Status35	\spr\skill\唐门\tm_01_毒附加.spr	Head	Loop	0	0	30	1	18	1	Tăng độc
+Status36	\spr\skill\唐门\tm_02_冰附加.spr	Head	Loop	0	0	30	1	18	1	Tăng băng
+Status37	\spr\skill\峨嵋\mag_em_06_秋风叶.spr	Foot	Loop	0	0	16	1	16	1	Thu Phong Diệp
+Status38	\spr\skill\峨嵋\mag_em_07_醉仙望月.spr	Foot	Loop	0	0	16	1	16	1	Túy Tiên Vọng Nguyệt
+Status39	\spr\skill\峨嵋\mag_em_08_流水.spr	Foot	Loop	0	0	16	1	16	1	Lưu Thủy 
+Status40	\spr\skill\峨嵋\mag_em_09_梦蝶.spr	Foot	Loop	0	0	16	1	16	1	Mộng Điệp 
+Status41	\spr\skill\峨嵋\mag_em_10_佛心慈佑.spr	Foot	Loop	0	0	15	1	15	1	Phật Tâm Từ Hữu
+Status42	\spr\skill\峨嵋\mag_em_11_风雨飘香.spr	Head	Loop	0	0	4	1	6	1	Phong Vũ Phiêu Hương
+Status43	\spr\skill\丐帮\mag_gb_11_醉蝶狂舞.spr	Body	Loop	4	12	16	1	19	1	Túy Điệp Cuồng Vũ 
+Status44	\spr\skill\丐帮\mag_gb_12_打狗阵.spr	Foot	Loop	0	0	8	1	19	1	Đả Cẩu bổng
+Status45	\spr\skill\少林\sl_07_罗汉阵.spr	Foot	Loop	0	0	10	1	8	1	La Hán Trận
+Status46	\spr\skill\天王\tw_01_火眼金睛.spr	Head	Loop	0	0	10	1	16	1	Hỏa Nhãn Kim Tình
+Status47	\spr\skill\天王\tw_02_天王战意.spr	Body	Loop	20	20	20	1	40	1	Thiên Vương Chiến ý 
+Status48	\spr\skill\天王\tw_03_沾衣十八跌.spr	Body	Loop	5	15	20	1	40	1	Triêm Y Thập Bát Điệt
+Status49	\spr\skill\天王\tw_04_金钟罩.spr	Body	Loop	5	15	20	1	20	1	Kim Chung Tráo
+Status50	\spr\skill\补充\mag_spe_眩晕.spr	Head	Loop	0	0	10	1	10	1	Hiệu quả choáng
+Status51	\spr\skill\补充\幸运星.spr	Foot	Loop	0	0	15	1	15	1	Hạnh Vận Tinh 
+Status52	\spr\skill\others\c.spr	Body	Loop	0	0	13	1	12	1	Bất động Minh Vương 
+Status53	\spr\skill\sl\慧眼咒.spr	Head	Loop	0	0	15	1	15	1	Như Lai Thiên Diệp 
+Status54	\spr\skill\wu\化险为夷.spr	Head	Loop	0	0	15	1	15	1	Như Lai Thiên Diệp 
+Status55	\spr\skill\em\em_菠萝心经.spr	Body	Loop	0	0	20	1	12	1	Thanh Âm Phạn Xướng
+Status56	\spr\skill\em\轻音梵唱.spr	Foot	Loop	0	0	20	1	12	1	3h
+Status57	\spr\skill\gb\滑不留手.spr	Body	Loop	0	0	15	1	12	1	Hoạt Bất Lưu Thủ 
+Status58	\spr\skill\tr\悲酥清风.spr	Body	Loop	0	0	15	1	12	1	Hoạt Bất Lưu Thủ 
+Status59	\spr\skill\gb\打狗阵.spr	Foot	Loop	0	0	18	1	12	1	Hoạt Bất Lưu Thủ 
+Status60	\spr\skill\昆仑\Bz_dian3_爆炸.spr	Body	Loop	0	0	8	1	8	1	Hoạt Bất Lưu Thủ 
+Status61	\spr\skill\昆仑\kl_15_岁月无情符.spr	Body	Loop	0	0	20	1	12	1	Hoạt Bất Lưu Thủ 
+Status62	\spr\skill\昆仑\kl_14_弃心符.spr	Body	Loop	0	0	20	1	12	1	Mê Tung ảo ảnh
+Status63	\spr\skill\others\奔流到海.spr	Head	Loop	0	0	15	1	15	1	Như Lai Thiên Diệp 
+Status64	\spr\skill\others\孤木遁雷.spr	Head	Loop	0	0	15	1	15	1	Như Lai Thiên Diệp 
+Status65	\spr\skill\others\金乌映雪.spr	Head	Loop	0	0	15	1	15	1	Như Lai Thiên Diệp 
+Status66	\spr\skill\others\奎木星照.spr	Head	Loop	0	0	15	1	15	1	Như Lai Thiên Diệp 
+Status67	\spr\skill\others\lucky.spr	Head	Loop	0	0	15	1	50	1	May mắn
+Status68	\spr\skill\bm\泥鳅.spr	Body	Loop	0	0	15	1	50	1	Nê Thu Công 
+Status69	\spr\skill\bm\龟命.spr	Head	Loop	0	0	15	1	50	1	Trường Sinh Quy Mệnh Quyết
+Status70	\spr\skill\bm\灵狐.spr	Head	Loop	0	0	15	1	50	1	Linh Hồ Khai Thần thuật 
+Status71	\spr\skill\bm\鸡犬.spr	Foot	Loop	0	0	15	1	50	1	Kê Khuyển Thăng Thiên 
+Status72	\spr\skill\gongcheng\1jia.spr	Foot	Loop	0	0	14	1	50	1	Đệ nhất công thành
+Status73	\spr\skill\zhongqiu\zq_sl_001.spr	Head	Loop	0	0	10	1	15	1	Bánh trung thu 
+Status74	\spr\skill\zhongqiu\zq_sl_002.spr	Head	Loop	0	0	10	1	15	1	Quế Hoa Tửu
+Status75	\spr\skill\christmas\star1.spr	Head	Loop	0	0	10	1	100	1	Hoa đăng 
+Status76	\spr\skill\christmas\star2.spr	Head	Loop	0	0	10	1	100	1	Hoa đăng 
+Status77	\spr\skill\christmas\star2.spr	MiniMap	Loop	0	0	10	1	100	1	phóng to bản đồ nhỏ 
+Status78	\spr\skill\task\taskfinish.spr	Foot	Loop	0	0	27	1	50	1	Hoàn thành nhiệm vụ 
+Status79	\spr\skill\special\skill_heart.spr	Body	Loop	0	0	20	1	40	1	Trạng thái kỹ năng
+Status80	\spr\skill\补充\mag_spe_登录.spr	Foot	Loop	0	0	20	1	50	1	Hoàn thành nhiệm vụ  Sát thủ  
+Status81	\spr\skill\others\title_yl.spr	Foot	Loop	0	0	10	1	30	1	Vòng tròn Võ Lâm Đại Hội 1
+Status82	\spr\skill\others\title_bj.spr	Foot	Loop	0	0	10	1	30	1	Vòng tròn Võ Lâm Đại Hội 2
+Status83	\spr\skill\others\title_zw.spr	Foot	Loop	0	0	11	1	30	1	Vòng tròn Võ Lâm Đại Hội 3
+Status84	\spr\skill\others\title_dg.spr	Foot	Loop	0	0	10	1	30	1	Vòng tròn Võ Lâm Đại Hội 4
+Status85	\spr\skill\others\title_ab.spr	Foot	Loop	0	0	10	1	30	1	Vòng tròn Võ Lâm Đại Hội 5
+Status86	\spr\skill\kl\一气三清符.spr	Head	Loop	0	0	15	1	30	1	Huyền Thiên Vô Cực
+Status87	\spr\skill\partner\同伴普防.spr	Head	Loop	0	0	1	1	1	1	Kỹ năng Đồng hành 
+Status88	\spr\skill\partner\同伴毒防.spr	Head	Loop	0	0	1	1	1	1	Kỹ năng Đồng hành 
+Status89	\spr\skill\partner\同伴冰防.spr	Head	Loop	0	0	1	1	1	1	Kỹ năng Đồng hành 
+Status90	\spr\skill\partner\同伴火防.spr	Head	Loop	0	0	1	1	1	1	Kỹ năng Đồng hành 
+Status91	\spr\skill\partner\同伴雷防.spr	Head	Loop	0	0	1	1	1	1	Kỹ năng Đồng hành 
+Status92	\spr\skill\partner\投石毒.spr	Foot	Loop	0	0	15	1	30	1	Kỹ năng Đồng hành 
+Status93	\spr\skill\partner\投石冰.spr	Foot	Loop	0	0	15	1	30	1	Kỹ năng Đồng hành 
+Status94	\spr\skill\partner\投石火.spr	Foot	Loop	0	0	15	1	30	1	Kỹ năng Đồng hành 
+Status95	\spr\skill\partner\青木功.spr	Foot	Loop	0	0	15	1	30	1	Kỹ năng Đồng hành 
+Status96	\spr\skill\partner\skill_bairenzhan.spr	Foot	Loop	0	0	15	1	30	1	Bách Nhân Trảm
+Status97	\spr\skill\partner\skill_qianrenzhan.spr	Body	Loop	0	0	20	1	40	1	Thiên Nhân Trảm
+Status98	\spr\skill\partner\skill_zhanshouzhe.spr	Head	Loop	0	0	15	1	30	1	Đao phủ 
+Status99	\spr\skill\partner\skill_zhanshouwang.spr	Body	Loop	0	0	20	1	40	1	Trảm đầu vương
+Status100	\spr\skill\task\skill_mupai.spr	Foot	Loop	0	0	10	1	30	1	Tín sứ lệnh  mộc
+Status101	\spr\skill\task\skill_tongpai.spr	Foot	Loop	0	0	10	1	30	1	Tín sứ lệnh  Đồng
+Status102	\spr\skill\task\skill_yinpai.spr	Foot	Loop	0	0	11	1	30	1	Tín sứ lệnh  Bạc
+Status103	\spr\skill\task\skill_jinpai.spr	Foot	Loop	0	0	10	1	30	1	Tín sứ lệnh - Vàng
+Status104	\spr\skill\task\skill_yucijinpai.spr	Foot	Loop	0	0	10	1	30	1	Ngự Tứ lệnh bài - vàng 
+Status105	\spr\skill\task\randomtask.spr	Head	Loop	0	0	20	1	37	1	trạng thái nhiệm vụ ngẫu nhiên 
+Status106	\spr\skill\补充\mag_spe_眩晕.spr	Head	Loop	0	0	10	1	10	1	choáng (Giáng Sinh) 
+Status

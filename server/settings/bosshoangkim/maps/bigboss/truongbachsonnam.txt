@@ -1,0 +1,5 @@
+﻿MAPID	POSX	POSY	MAPNAME
+321	1474	3008	Trường Bạch Sơn Nam
+321	1065	3059	Trường Bạch Sơn Nam
+321	1007	2626	Trường Bạch Sơn Nam
+321	1413	2440	Trường Bạch Sơn Nam

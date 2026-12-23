@@ -1,0 +1,3 @@
+﻿TableId	AwardName	LuaBuff	Count	Rate	AwardId	ActivityId	News
+51	Cây nêu [cấp 6]	"return {tbProp={6,1,2234,6,0,0},}"	1	100	544	12	
+51	Bùa bát quái	"return {tbProp={6,1,2224,1,0,0},}"	1	100	545	12	

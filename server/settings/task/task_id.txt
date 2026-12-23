@@ -1,0 +1,124 @@
+﻿TaskID	TaskName	EventID	TaskType	CanCancel	TaskText
+ID nhiệm vụ 	Tên nhiệm vụ 	ID sự kiện	Tất cả các vấn đề liên quan đến sự kiện	 có thể hủy bỏ	Miêu tả sơ lược nhiệm vụ 
+101	Ngẫu nhiên_Đối thoại_Thúy Yên Hà Mộ Tuyết	3	Ngẫu nhiên_Đối thoại	0	Nhiệm vụ tặng hoa cho Hà Mộ Tuyết
+102	Ngẫu nhiên_Đối thoại__ Chủ dược điếm (Tương Dương) 	3	Ngẫu nhiên_Đối thoại	0	Giao 10 Ngũ Hoa Ngọc Lộ Hoàn cho chủ Dược Điếm Tương Dương
+103	Ngẫu nhiên_Đối thoại_Vệ binh nha môn	3	Ngẫu nhiên_Đối thoại	0	Nhiệm vụ chuyển lời cho_Vệ binh nha môn
+104	Ngẫu nhiên_Đối thoại_Học trò thợ rèn (Thành Đô) 	3	Ngẫu nhiên_Đối thoại	0	Nhiệm vụ đưa pháo hoa cho học trò thợ rèn
+105	Ngẫu nhiên_Đối thoại_ Tân Nhị Thẩm (Thành Đô) 	3	Ngẫu nhiên_Đối thoại	0	Nhiệm vụ đưa 3 Ô Đầu Hoàn Thần Đơn cho Tân Nhị Thẩm (Thành Đô) 
+106	Ngẫu nhiên_Đối thoại__Dịch Quan_Dương Châu	3	Ngẫu nhiên_Đối thoại	0	Nhiệm vụ chuyển lời giúp Dịch Quan Dương Châu
+107	Ngẫu nhiên_Đối thoại__Dịch Quan_Dương Châu_01	3	Ngẫu nhiên_Đối thoại	0	Nhiệm vụ chuyển lời giúp Dịch Quan Dương Châu
+108	Ngẫu nhiên_Đối thoại_Thẩm Phong (Dương Châu) 	3	Ngẫu nhiên_Đối thoại	0	Nhiệm vụ chuyển lời giúp Thẩm Phong (Dương Châu) 
+109	Ngẫu nhiên_Đối thoại_Thẩm Phong (Dương Châu) _01	3	Ngẫu nhiên_Đối thoại	0	Nhiệm vụ chuyển lời giúp Thẩm Phong (Dương Châu) 
+
+201	Ngẫu nhiên_Thu thập_Trường Mệnh hoàn	3	Ngẫu nhiên_Thu thập	0	Mang 2 Trường Mệnh hoàn cho vệ binh Lâm An.
+202	Ngẫu nhiên_Thu thập_Gia Bào hoàn	3	Ngẫu nhiên_Thu thập	0	Mang 2 Gia Bào Hoàn cho vệ binh Lâm An 
+203	随机_收集_大力丸	3	随机_收集	0	带一个大力丸给临安的城门卫兵的任务
+204	Ngẫu nhiên_Thu thập_Cao Thiểm hoàn	3	Ngẫu nhiên_Thu thập	0	Mang 2 Cao Thiểm hoàn cho vệ binh Lâm An 
+205	Ngẫu nhiên_Thu thập_Cao Trung hoàn	3	Ngẫu nhiên_Thu thập	0	Mang 2 Cao Trung hoàn cho vệ binh Lâm An 
+206	随机_收集_飞速丸	3	随机_收集	0	带一个飞速丸给临安的城门卫兵的任务
+207	Ngẫu nhiên_Thu thập_Băng Phòng hoàn	3	Ngẫu nhiên_Thu thập	0	Mang 2 Băng Phòng hoàn cho vệ binh Lâm An 
+208	Ngẫu nhiên_Thu thập_Lôi phòng hoàn	3	Ngẫu nhiên_Thu thập	0	Mang 2 Lôi phòng hoàn cho vệ binh Lâm An 
+209	Ngẫu nhiên_Thu thập_Hỏa phòng hoàn	3	Ngẫu nhiên_Thu thập	0	Mang 2 Hỏa phòng hoàn cho vệ binh Lâm An 
+210	Ngẫu nhiên_Thu thập_Độc phòng hoàn	3	Ngẫu nhiên_Thu thập	0	Mang 2 Độc phòng hoàn cho vệ binh Lâm An 
+211	Ngẫu nhiên_Thu thập_Huyền Thiết Nguyên Khoáng	3	Ngẫu nhiên_Thu thập	0	Mang 3 Huyền Thiết Nguyên Khoáng cho Thợ rèn Thành Đô 
+212	Ngẫu nhiên_Thu thập_Khổng Tước Nguyên Thạch 	3	Ngẫu nhiên_Thu thập	0	Mang 2 Khổng Tước Nguyên Thạch cho Thợ rèn Thành Đô 
+213	Ngẫu nhiên_Thu thập_Mật Ngân Nguyên Khoáng	3	Ngẫu nhiên_Thu thập	0	Mang 3 Mật Ngân Nguyên Khoáng cho Thợ rèn Thành Đô 
+214	Ngẫu nhiên_Thu thập_Phù Dung Nguyên Thạch 	3	Ngẫu nhiên_Thu thập	0	Mang 2 Phù Dung Nguyên Thạch cho Thợ rèn Thành Đô 
+215	Ngẫu nhiên_Thu thập_Chu Sa Nguyên Khoáng	3	Ngẫu nhiên_Thu thập	0	Mang 3 Chu Sa Nguyên Khoáng cho Thợ rèn Thành Đô 
+216	Ngẫu nhiên_Thu thập_Chung Nhũ Nguyên Thạch 	3	Ngẫu nhiên_Thu thập	0	Mang 2 Chung Nhũ Nguyên Thạch cho Thợ rèn Thành Đô 
+217	Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 	3	Ngẫu nhiên_Thu thập	0	Thu thập_Sát Thủ Giản cấp 90 (Kim) cho Nhiếp Thí Trần (Tương Dương) 
+218	Ngẫu nhiên_Thu thập__Sát Thủ Giản cấp 90 (Mộc) 	3	Ngẫu nhiên_Thu thập	0	Thu thập_Sát Thủ Giản cấp 90 (Mộc) cho Nhiếp Thí Trần (Tương Dương) 
+219	Ngẫu nhiên_Thu thập_ Sát Thủ Giản cấp 90 (Thủy) 	3	Ngẫu nhiên_Thu thập	0	Thu thập_Sát Thủ Giản cấp 90 (Thủy) cho Nhiếp Thí Trần (Tương Dương) 
+220	Ngẫu nhiên_Thu thập_ Sát Thủ Giản cấp 90 (Hỏa) 	3	Ngẫu nhiên_Thu thập	0	Thu thập_Sát Thủ Giản cấp 90 (Hỏa) cho Nhiếp Thí Trần (Tương Dương) 
+221	Ngẫu nhiên_Thu thập_ Sát Thủ Giản cấp 90 (Thổ) 	3	Ngẫu nhiên_Thu thập	0	Thu thập_Sát Thủ Giản cấp 90 (Thổ) cho Nhiếp Thí Trần (Tương Dương) 
+223	随机_收集_披风	3	随机_收集	0	收集 2 个披风给大理武林盟传人的任务
+222	Ngẫu nhiên_Thu thập_Pháo Hoa	3	Ngẫu nhiên_Thu thập	0	Thu thập_5 pháo hoa cho Học trò thợ rèn (Thành Đô) 
+224	Ngẫu nhiên_Thu thập_Tâm Tâm	3	Ngẫu nhiên_Thu thập	0	Thu thập_1 Tâm Tâm Tương ánh phù cho Nguyệt Lão (Giang Tân thôn) 
+225	Ngẫu nhiên_Thu thập_Thiên sơn  Bảo Lộ 	3	Ngẫu nhiên_Thu thập	0	Thu thập_1 Thiên sơn  Bảo Lộ cho Chủ Dược Điếm (Long Môn) 
+226	Ngẫu nhiên_Thu thập_Bách Quả Lộ 	3	Ngẫu nhiên_Thu thập	0	Thu thập_1 Bách Quả Lộ cho Chủ Dược Điếm (Lâm An) 
+227	Ngẫu nhiên_Thu thập_Tiểu Phúc Duyên	3	Ngẫu nhiên_Thu thập	0	Thu thập_1 Tiểu Phúc Duyên Lộ  cho Lễ Quan (Biện Kinh) 
+228	Ngẫu nhiên_Thu thập_Đại Phúc Duyên	3	Ngẫu nhiên_Thu thập	0	Thu thập_1 Đại Phúc Duyên Lộ  cho Lễ Quan (Biện Kinh) 
+
+229	随机_收集_一级玄晶	3	随机_收集	0	收集 10 个一级玄晶给凤翔铁匠的任务
+230	随机_收集_二级玄晶	3	随机_收集	0	收集 5 个二级玄晶给凤翔铁匠的任务
+231	随机_收集_三级玄晶	3	随机_收集	0	收集 2 个三级玄晶给凤翔铁匠的任务
+232	随机_收集_四级玄晶	3	随机_收集		收集 1 个四级玄晶给凤翔铁匠的任务
+
+301	Ngẫu nhiên_Sát quái_Tẩu Thạch	3	Ngẫu nhiên_Sát quái	0	Đến Mạc Cao Quật đánh Tẩu Thạch 
+302	Ngẫu nhiên_Sát quái_Phi Sa	3	Ngẫu nhiên_Sát quái	0	Đến Mạc Cao Quật đánh Phi Sa 
+303	Ngẫu nhiên_Sát quái_Mạc Tặc	3	Ngẫu nhiên_Sát quái	0	Đến Mạc Cao Quật đánh Mạc Tặc
+304	Ngẫu nhiên_Sát quái_Sa Đạo	3	Ngẫu nhiên_Sát quái	0	Đến Mạc Cao Quật đánh Sa Đạo
+305	Ngẫu nhiên_Sát quái_Đao Trảm (Trường Bạch bắc) 	3	Ngẫu nhiên_Sát quái	0	Đến Trường Bạch bắc đánh 24 tên Đao Trảm
+306	Ngẫu nhiên_Sát quái_ Lạc Quang (Trường Bạch bắc) 	3	Ngẫu nhiên_Sát quái	0	Đến Trường Bạch bắc đánh 24 tên Lạc Quang
+307	Ngẫu nhiên_Sát quái_ Hàn Thương (Trường Bạch bắc) 	3	Ngẫu nhiên_Sát quái	0	Đến Trường Bạch bắc đánh 24 tên Hàn Thương
+308	Ngẫu nhiên_Sát quái_Đoạt Phách (Trường Bạch bắc) 	3	Ngẫu nhiên_Sát quái	0	Đến Trường Bạch bắc đánh 24 tên Đoạt Phách
+309	Ngẫu nhiên_Sát quái_ Sản Vũ 	3	Ngẫu nhiên_Sát quái	0	Đến Trường Bạch nam đánh 24 tên Sản Vũ 
+310	Ngẫu nhiên_Sát quái_ Giáng Chùy 	3	Ngẫu nhiên_Sát quái	0	Đến Trường Bạch nam đánh 24 tênGiáng Chùy
+311	Ngẫu nhiên_Sát quái_ Lãnh Đao 	3	Ngẫu nhiên_Sát quái	0	Đến Trường Bạch nam đánh 24 tên Lãnh Đao
+312	Ngẫu nhiên_Sát quái_ Sương Đao 	3	Ngẫu nhiên_Sát quái	0	Đến Trường Bạch nam đánh 24 tên Sương Đao
+313	Ngẫu nhiên_Sát quái_ tầng 3 Sa Mạc_ Tật Vũ 	3	Ngẫu nhiên_Sát quái	0	Đến tầng 3 Sa Mạc đánh 24 tên Tật Vũ 
+314	Ngẫu nhiên_Sát quái_ tầng 3 Sa Mạc_ Tật Viêm	3	Ngẫu nhiên_Sát quái	0	Đến tầng 3 Sa Mạc đánh 24 tên Tật Viêm
+315	Ngẫu nhiên_Sát quái_tầng 3 Sa Mạc_ Tật Vũ 	3	Ngẫu nhiên_Sát quái	0	Đến tầng 3 Sa Mạc đánh 24 tên  Tật Vũ 
+316	Ngẫu nhiên_Sát quái_tầng 3 Sa Mạc_ Tật Phong	3	Ngẫu nhiên_Sát quái	0	Đến tầng 3 Sa Mạc đánh 24 tên  Tật Phong
+317	Ngẫu nhiên_Sát quái_tầng 3 Sa Mạc_ Tật Điện	3	Ngẫu nhiên_Sát quái	0	Đến tầng 3 Sa Mạc đánh 24 tên Tật Điện
+318	Ngẫu nhiên_Sát quái_tầng 2 Sa Mạc_ Lưu Vân	3	Ngẫu nhiên_Sát quái	0	Đến tầng 2 Sa Mạc đánh 24 tên  Lưu Vân
+319	Ngẫu nhiên_Sát quái_tầng 2 Sa Mạc_ Lưu Quang	3	Ngẫu nhiên_Sát quái	0	Đến tầng 2 Sa Mạc đánh 24 tên  Lưu Quang
+320	Ngẫu nhiên_Sát quái_tầng 2 Sa Mạc_ Lưu Phong	3	Ngẫu nhiên_Sát quái	0	Đến tầng 2 Sa Mạc đánh 24 tên  Lưu Phong
+321	Ngẫu nhiên_Sát quái_tầng 4 Dược Vương_ Kế Chủy	3	Ngẫu nhiên_Sát quái	0	Đến tầng 4 Dược Vương động đánh 24 tên Kế Trủy
+322	Ngẫu nhiên_Sát quái_tầng 4 Dược Vương_ Xuyên sơn 	3	Ngẫu nhiên_Sát quái	0	Đến tầng 4 Dược Vương động đánh 24 tên Xuyên sơn.
+323	Ngẫu nhiên_Sát quái_tầng 4 Dược Vương_ Đao Khách	3	Ngẫu nhiên_Sát quái	0	Đến tầng 4 Dược Vương động đánh 24 tên Đao Khách
+324	Ngẫu nhiên_Sát quái_Hắc Cân (Khoả Lang động) 	3	Ngẫu nhiên_Sát quái	0	Đến Khoả Lang động đánh 24 tên Hắc Cân
+325	Ngẫu nhiên_Sát quái_ Lang Bổng (Khoả Lang động) 	3	Ngẫu nhiên_Sát quái	0	Đến Khoả Lang động đánh 24 tên Lang Bổng
+326	Ngẫu nhiên_Sát quái_ảnh Côn (Khoả Lang động) 	3	Ngẫu nhiên_Sát quái	0	Đến Khoả Lang động đánh 24 tên ảnh Côn
+327	Ngẫu nhiên_Sát quái_Đao Khách (Tiến Cúc động) 	3	Ngẫu nhiên_Sát quái	0	Đến Tiến Cúc động đánh 24 tên Đao Khách
+328	Ngẫu nhiên_Sát quái_Đoạt Mệnh Liêm (Tiến Cúc động) 	3	Ngẫu nhiên_Sát quái	0	Đến Tiến Cúc động đánh 24 tên Đoạt Mệnh Liêm
+329	Ngẫu nhiên_Sát quái_ Báo Đốm (Tiến Cúc động) 	3	Ngẫu nhiên_Sát quái	0	Đến Tiến Cúc động đánh 24 tên Báo Đốm
+330	Ngẫu nhiên_Sát quái_Voi (Cán Viên động) 	3	Ngẫu nhiên_Sát quái	0	Đến Cán Viên Đông đánh 24 con Voi
+331	Ngẫu nhiên_Sát quái_Voi Hoàng Hà (Cán Viên động) 	3	Ngẫu nhiên_Sát quái	0	Đến Cán Viên Đông đánh 24 con Voi Hoàng Hà 
+332	Ngẫu nhiên_Sát quái_Nhãn Kính Xà (Cán Viên động) 	3	Ngẫu nhiên_Sát quái	0	Đến Cán Viên Đông đánh 24 con Nhãn Kính Xà 
+
+501	Ngẫu nhiên_Mật Đồ_Thu thập Dược hoàn 	4	Ngẫu nhiên_Mật Đồ	0	Thu thập đủ Dược hoàn (PK) cho vệ binh Lâm An
+502	Ngẫu nhiên_Mật Đồ_Thu thập Sát Thủ Giản	4	Ngẫu nhiên_Mật Đồ	0	Thu thập Sát Thủ Giản cấp 90 cho Nhiếp Thí Trần (Tương Dương) 
+503	Ngẫu nhiên_Mật Đồ_Thu thập Khoáng Thạch	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Khoáng Thạch cho Thợ rèn Thành Đô
+504	Ngẫu nhiên_Mật Đồ_Thu thập Hoa hồng	4	Ngẫu nhiên_Mật Đồ	0	Thu thập 9 Hoa hồng cho Lễ Quan (Thành Đô) 
+505	随机_卷轴_收集定国图谱	4	随机_卷轴	0	收集全套定国图谱给临安城门卫兵的任务
+506	随机_卷轴_收集安邦图谱	4	随机_卷轴	0	收集全套安邦图谱给临安城门卫兵的任务
+507	Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Đường Môn) 	4	Ngẫu nhiên_Mật Đồ	0	Thu thập Mật tịch kỹ năng Đường Môn cho Quản gia Đường Môn
+508	Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Ngũ Độc) 	4	Ngẫu nhiên_Mật Đồ	0	Thu thập Mật tịch kỹ năng Ngũ Độc cho Quản gia Đường Môn 
+509	Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Nga Mi) 	4	Ngẫu nhiên_Mật Đồ	0	Thu thập Mật tịch kỹ năng Nga Mi cho Quản gia Đường Môn
+510	Ngẫu nhiên_Mật Đồ_Thu thậpThúy Yên Mật tịch kỹ năng	4	Ngẫu nhiên_Mật Đồ	0	Thu thập Mật tịch kỹ năng Thúy Yên cho Quản gia Đường Môn
+511	Ngẫu nhiên_Mật Đồ_Thu thậpCái Bang Mật tịch kỹ năng	4	Ngẫu nhiên_Mật Đồ	0	Thu thập Mật tịch kỹ năng Cái Bang cho Quản gia Đường Môn
+512	Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Nhẫn	4	Ngẫu nhiên_Mật Đồ	0	Thu thậpMật tịch kỹ năng Thiên Nhẫn cho Quản gia Đường Môn
+513	Ngẫu nhiên_Mật Đồ_Thu thậpVõ Đang Mật tịch kỹ năng	4	Ngẫu nhiên_Mật Đồ	0	Thu thập Mật tịch kỹ năng Võ Đang  cho Quản gia Đường Môn
+514	Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Côn Lôn	4	Ngẫu nhiên_Mật Đồ	0	Thu thập Mật tịch kỹ năng Côn Lôn cho Quản gia Đường Môn
+515	Ngẫu nhiên_Mật Đồ_Thu thập Thiếu Lâm Mật tịch kỹ năng	4	Ngẫu nhiên_Mật Đồ	0	Thu thập Mật tịch kỹ năng Thiếu Lâm cho Quản gia Đường Môn
+516	Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Vương	4	Ngẫu nhiên_Mật Đồ	0	Thu thập Mật tịch kỹ năng Thiên Vương cho Quản gia Đường Môn
+517	Ngẫu nhiên_Mật Đồ_Thu thập một bộ Thiên Hoàng 	4	Ngẫu nhiên_Mật Đồ	0	Thu thập bộ Thiên Hoàng Long Khí cho Trần Tam Bảo (Biện Kinh) 
+518	Ngẫu nhiên_Mật Đồ_Thu thập một bộ Kim Phong	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ trang bị Kim Phong cho Trần Tam Bảo (Biện Kinh) 
+519	Ngẫu nhiên_Mật Đồ_Thu thập Tàng Bảo Đồ Toái Phiến 	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộTàng Bảo Đồ Toái Phiến cho Đinh Viên Ngoại
+520	随机_卷轴_收集定国全套	4	随机_卷轴	0	收集定国全套给临安城门卫兵的任务
+521	随机_卷轴_收集侠骨全套	4	随机_卷轴	0	收集侠骨全套给临安城门卫兵的任务
+522	随机_卷轴_收集柔情全套	4	随机_卷轴	0	收集柔情全套给临安城门卫兵的任务
+523	Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Huyền Thiết Kiếm cho Thợ rèn (Dương Châu) 
+524	Ngẫu nhiên_Mật Đồ_Thu thập Đại Phong Đao	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Đại Phong Đao cho Thợ rèn (Dương Châu) 
+525	Ngẫu nhiên_Mật Đồ_Thu thập Kim Cô Bổng	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Kim Cô Bổng cho Thợ rèn (Dương Châu) 
+526	Ngẫu nhiên_Mật Đồ_Thu thập Phá Thiên Kích	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộPhá Thiên Kích cho Thợ rèn (Dương Châu) 
+527	Ngẫu nhiên_Mật Đồ_Thu thập Phá Thiên Chùy	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Phá Thiên Chùy cho thợ rèn Dương Châu
+528	Ngẫu nhiên_Mật Đồ_Thu thập Bá Vương Tiêu	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Bá Vương Tiêu cho Quản gia Đường Môn
+529	Ngẫu nhiên_Mật Đồ_Thu thập Túy Nguyệt Đao	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Túy Nguyệt Đao cho Quản gia Đường Môn
+530	Ngẫu nhiên_Mật Đồ_Thu thập Khổng Tước Linh	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Khổng Tước Linh cho Quản gia Đường Môn
+531	Ngẫu nhiên_Mật Đồ_Thu thập Nhẫn	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Nhẫn cho Trần Tam Bảo (Biện Kinh) 
+532	Ngẫu nhiên_Mật Đồ_Thu thập Dây chuyền	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Dây chuyền cho Đoan Mộc Thanh ( Long Môn trấn) 
+533	Ngẫu nhiên_Mật Đồ_Thu thậpHộ Thân phù 	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Hộ Thân phù cho Lễ Quan ( Biện Kinh) 
+534	Ngẫu nhiên_Mật Đồ_Thu thập Hương Nang	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Hương Nang cho Quản gia Đường Môn
+535	Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Bội	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Ngọc Bội cho Quản gia Đường Môn
+536	Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ  Ngọc Trạc cho Quản gia Đường Môn 
+537	Ngẫu nhiên_Mật Đồ_Thu thập Hộ uyển	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Hộ uyển cho Quản gia Đường Môn
+538	Ngẫu nhiên_Mật Đồ_Thu thập Thông Thiên Phát Quán	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Thông Thiên Phát Quán cho Quản gia Đường Môn
+539	Ngẫu nhiên_Mật Đồ_Thu thập Yểm Nhật Khôi	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Yểm Nhật khôi  cho Quản gia Đường Môn
+540	Ngẫu nhiên_Mật Đồ_Thu thập Bạch Kim yêu đái	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Bạch Kim yêu đái cho Quản gia Đường Môn
+541	Ngẫu nhiên_Mật Đồ_Thu thậpThiên Tàm Ngoa	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Thiên Tàm Ngoa cho  Quản gia Đường Môn
+542	Ngẫu nhiên_Mật Đồ_Thu thập Phi Phụng Ngoa	4	Ngẫu nhiên_Mật Đồ	0	Thu thập một bộ Phi Phụng Ngoa cho Quản gia Đường Môn
+
+543	随机_卷轴_收集全套水晶	4	随机_卷轴	0	收集全套水晶给凤翔铁匠的任务
+544	随机_卷轴_收集全套玄晶	4	随机_卷轴	0	收集 1至6 级玄晶给凤翔铁匠的任务

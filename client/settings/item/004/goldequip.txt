@@ -1,0 +1,208 @@
+﻿名称	ItemGenre	DetailType	ParticularType	动画文件名	对应物件索引	宽度	高度	说明文字	五行属性	价格	等级	是否叠放	基础属性1类型	基础属性1最小值	基础属性1最大值	基础属性2类型	基础属性2最小值	基础属性2最大值	基础属性3类型	基础属性3最小值	基础属性3最大值	基础属性4类型	基础属性4最小值	基础属性4最大值	基础属性5类型	基础属性5最小值	基础属性5最大值	基础属性6类型	基础属性6最小值	基础属性6最大值	基础属性7类型	基础属性7最小值	基础属性7最大值	需求属性1类型	需求属性1数值	需求属性2类型	需求属性2数值	需求属性3类型	需求属性3数值	需求属性4类型	需求属性4数值	需求属性5类型	需求属性5数值	需求属性6类型	需求属性6数值	魔法属性索引1	魔法属性索引2	魔法属性索引3	魔法属性索引4	魔法属性索引5	魔法属性索引6	所在套装
+Mộng Long Chính Hồng Tăng Mão	0	7	0	\spr\item\equip\cap\obj-ma-cap03-3.spr	28	2	2	Trang bị Hoàng Kim	1	99999	10	0	30	360	360	31	85	85																36	90	32	160	39	0							2	171	323	173	6	155	1
+Mộng Long Kim Ti Chính Hồng Cà Sa	0	2	0	\spr\item\equip\armor\obj-ma-cloth03-3.spr	22	2	3	Trang bị Hoàng Kim	2	99999	10	0	30	720	720	31	90	90																36	99	32	260	39	0							2	40	170	307	6	324	1
+Mộng Long Huyền Ti Phát đái	0	6	0	\spr\item\equip\sash\obj-sash06.spr	33	2	1	Trang bị Hoàng Kim	0	99999	10	0	30	160	160	31	80	80																36	95	32	135	39	0							2	309	172	311	6	31	1
+Mộng Long Phật Pháp Huyền Bội	0	9	1	\spr\item\equip\waist\obj-waist18.spr	36	1	2	Trang bị Hoàng Kim	4	99999	10	0																						36	80	39	0									129	130					1
+Mộng Long Đạt Ma Tăng hài	0	5	0	\spr\item\equip\boots\obj-shoes04.spr	26	2	2	Trang bị Hoàng Kim	3	99999	10	0	30	160	160	31	80	80																36	85	32	135	39	0							2	104	6	311			1
+Phục Ma Tử Kim Côn	0	0	2	\spr\item\equip\closeweapon\obj-staff13.spr	11	1	4	Trang bị Hoàng Kim	0	99999	10	0	28	69	69	29	128	128	167	-10	-10	31	99	99										36	99	32	180	39	0							48	43	52	71	113	155	2
+Phục Ma Huyền Hoàng Cà Sa	0	2	0	\spr\item\equip\armor\obj-ma-cloth03-2.spr	22	2	3	Trang bị Hoàng Kim	4	99999	10	0	30	720	720	31	90	90																36	90	32	260	39	0							2	306	175	307			2
+Phục Ma Ô Kim Nhuyễn Điều	0	6	0	\spr\item\equip\sash\obj-sash07.spr	33	2	1	Trang bị Hoàng Kim	3	99999	10	0	30	160	160	31	80	80																36	85	32	135	39	0							2	309	177	79	6	31	2
+Phục Ma Phật Tâm Nhuyễn Khấu	0	9	1	\spr\item\equip\waist\obj-waist19.spr	36	1	2	Trang bị Hoàng Kim	1	99999	10	0																						36	80	39	0									129	130					2
+Phục Ma Phổ Độ Tăng hài	0	5	0	\spr\item\equip\boots\obj-shoes05.spr	26	2	2	Trang bị Hoàng Kim	2	99999	10	0	30	160	160	31	80	80																36	95	32	135	39	0							2	104	323	311	6	325	2
+Tứ Không Giáng Ma Giới đao	0	0	1	\spr\item\equip\closeweapon\obj-blade24.spr	10	1	4	Trang bị Hoàng Kim	0	99999	10	0	28	40	40	29	114	114	167	-20	-20	31	99	99										36	99	32	135	39	0							2	43	48	71	113	155	3
+Tứ Không Tử Kim Cà Sa	0	2	0	\spr\item\equip\armor\obj-ma-cloth03-1.spr	22	2	3	Trang bị Hoàng Kim	4	99999	10	0	30	720	720	31	90	90																36	90	32	260	39	0							2	306	178	317			3
+Tứ Không Hộ pháp Yêu đái	0	6	0	\spr\item\equip\sash\obj-sash08.spr	33	2	1	Trang bị Hoàng Kim	3	99999	10	0	30	160	160	31	80	80																36	85	32	135	39	0							2	309	177	79	6	31	3
+Tứ Không Nhuyễn Bì Hộ Uyển	0	8	1	\spr\item\equip\bangle\obj-bangle18.spr	34	1	2	Trang bị Hoàng Kim	1	99999	10	0	30	135	135	31	80	80																36	95	32	110	39	0							2	326	323	311	6	179	3
+Tứ Không Giới Luật Pháp giới	0	3	0	\spr\item\equip\ring\obj-ring06.spr	37	1	1	Trang bị Hoàng Kim	2	99999	10	0																						36	80	39	0									129	130					3
+Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy	0	0	4	\spr\item\equip\closeweapon\obj-adha04.spr	13	2	2	Trang bị Hoàng Kim	2	99999	10	0	28	55	55	29	165	165	167	-30	-30	31	99	99										36	99	32	235	39	1							135	50	46	69	110	73	4
+Hám Thiên Vũ Thần Tương Kim Giáp	0	2	4	\spr\item\equip\armor\obj-ma-cloth15-3.spr	25	2	3	Trang bị Hoàng Kim	0	99999	10	0	30	720	720	31	90	90																36	90	32	260	39	1							2	306	180	311			4
+Hám Thiên Uy Vũ Thúc yêu đái	0	6	1	\spr\item\equip\sash\obj-sash16.spr	33	2	1	Trang bị Hoàng Kim	4	99999	10	0	30	160	160	31	80	80																36	95	32	135	39	1							2	309	191	80	318	31	4
+Hám Thiên Hổ đầu Khẩn Thúc Uyển	0	8	1	\spr\item\equip\bangle\obj-bangle18.spr	34	1	2	Trang bị Hoàng Kim	3	99999	10	0	30	135	135	31	80	80																36	80	32	110	39	1							129	130					4
+Hám Thiên Thừa Long Chiến Ngoa	0	5	1	\spr\item\equip\boots\obj-shoes09.spr	26	2	2	Trang bị Hoàng Kim	1	99999	10	0	30	160	160	31	80	80																36	85	32	135	39	1							2	104	192	311	319	190	4
+Kế Nghiệp Bôn Lôi Toàn Long thương	0	0	3	\spr\item\equip\closeweapon\obj-spear04.spr	12	1	4	Trang bị Hoàng Kim	2	99999	10	0	28	18	18	29	158	158	167	30	30	31	99	99										36	99	32	165	33	165	39	1					57	51	46	69	110	73	5
+Kế Nghiệp Huyền Vũ Hoàng Kim Khải	0	2	4	\spr\item\equip\armor\obj-ma-cloth15-3.spr	25	2	3	Trang bị Hoàng Kim	0	99999	10	0	30	720	720	31	90	90																36	95	32	260	39	1							2	40	185	79			5
+Kế Nghiệp Bạch Hổ Vô Song khấu	0	6	1	\spr\item\equip\sash\obj-sash17.spr	33	2	1	Trang bị Hoàng Kim	4	99999	10	0	30	160	160	31	80	80																36	90	32	135	39	1							2	309	188	79	318	31	5
+Kế Nghiệp HỏaVân Kỳ Lân Thủ 	0	8	1	\spr\item\equip\bangle\obj-bangle19.spr	34	1	2	Trang bị Hoàng Kim	3	99999	10	0	30	135	135	31	80	80																36	80	32	110	39	1							129	130					5
+Kế Nghiệp Chu Tước Lăng Vân Ngoa	0	5	1	\spr\item\equip\boots\obj-shoes10.spr	26	2	2	Trang bị Hoàng Kim	1	99999	10	0	30	160	160	31	80	80																36	85	32	135	39	1							2	104	189	311	319	186	5
+Ngự Long Lượng Ngân Bảo đao	0	0	1	\spr\item\equip\closeweapon\obj-blade24.spr	10	1	4	Trang bị Hoàng Kim	2	99999	10	0	28	40	40	29	114	114	167	-20	-20	31	99	99										36	99	32	135	39	1							57	52	46	69	110	73	6
+Ngự Long Chiến Thần Phi Quải giáp	0	4	1	\spr\item\equip\nick\obj-neck17.spr	36	2	1	Trang bị Hoàng Kim	0	99999	10	0																						36	90	39	1									2	317	79	107			6
+Ngự Long Thiên Môn Thúc Yêu hoàn	0	6	1	\spr\item\equip\sash\obj-sash18.spr	33	2	1	Trang bị Hoàng Kim	4	99999	10	0	30	160	160	31	80	80																36	85	32	135	39	1							2	309	182	79	318	31	6
+Ngự Long Tấn Phong Hộ yển	0	8	1	\spr\item\equip\bangle\obj-bangle20.spr	34	1	2	Trang bị Hoàng Kim	3	99999	10	0	30	135	135	31	80	80																36	95	32	110	39	1							2	327	183	311	319	181	6
+Ngự Long Tuyệt Mệnh Chỉ hoàn	0	3	0	\spr\item\equip\ring\obj-ring07.spr	37	1	1	Trang bị Hoàng Kim	1	99999	10	0																						36	80	39	1									129	130					6
+Vô Gian ỷ Thiên Kiếm	0	0	0	\spr\item\equip\closeweapon\obj-sword24.spr	9	1	3	Trang bị Hoàng Kim	0	99999	10	0	28	46	46	29	86	86	167	0	0	31	99	99										36	99	32	110	39	4							2	43	48	71	113	157	7
+Vô Gian Thanh Phong Truy Y	0	2	7	\spr\item\equip\armor\obj-fm-cloth03-2.spr	24	2	3	Trang bị Hoàng Kim	4	99999	10	0	30	720	720	31	90	90																36	90	32	260	39	4							2	306	193	317			7
+Vô Gian Phất Vân Ti đái	0	6	0	\spr\item\equip\sash\obj-sash10.spr	33	2	1	Trang bị Hoàng Kim	3	99999	10	0	30	160	160	31	80	80																36	85	32	135	39	4							2	309	196	88	6	31	7
+Vô Gian Cầm Vận Hộ Uyển	0	8	0	\spr\item\equip\bangle\obj-bangle10.spr	35	1	2	Trang bị Hoàng Kim	1	99999	10	0	30	135	135	31	80	80																36	95	32	110	39	4							2	329	328	88	6	194	7
+Vô Gian Bạch Ngọc Bàn Chỉ 	0	3	0	\spr\item\equip\ring\obj-ring01.spr	37	1	1	Trang bị Hoàng Kim	2	99999	10	0																						36	80	39	4									129	130					7
+Vô Ma Ma Ni quán	0	7	7	\spr\item\equip\cap\obj-fm-cap03-2.spr	28	2	2	Trang bị Hoàng Kim	2	99999	10	0	30	315	315	31	85	85																36	85	32	110	39	4							2	309	195	88	6	31	8
+Vô Ma Tử Khâm Cà Sa	0	2	7	\spr\item\equip\armor\obj-fm-cloth03-2.spr	22	2	3	Trang bị Hoàng Kim	0	99999	10	0	30	630	630	31	90	90																36	90	32	135	39	4							2	306	6	317			8
+Vô Ma Băng Tinh Chỉ Hoàn	0	3	0	\spr\item\equip\ring\obj-ring06.spr	37	1	1	Trang bị Hoàng Kim	4	99999	10	0	31	80	80																			36	80	39	4									129	130					8
+Vô Ma Tẩy Tượng Ngọc Khấu 	0	9	0	\spr\item\equip\waist\obj-waist10.spr	36	1	2	Trang bị Hoàng Kim	1	99999	10	0	31	60	60																			36	95	39	4									1	304	57	146	198	200	8
+Vô Ma Hồng Truy Nhuyễn Tháp hài	0	5	3	\spr\item\equip\boots\obj-shoes19.spr	27	2	2	Trang bị Hoàng Kim	1	99999	10	0	30	140	140	31	80	80																36	99	32	110	39	4							2	320	199	88	8	330	8
+Vô Trần Ngọc Nữ Tố Tâm quán	0	7	7	\spr\item\equip\cap\obj-fm-cap03-2.spr	28	2	2	Trang bị Hoàng Kim	3	99999	10	0	30	315	315	31	85	85																36	90	32	110	39	4							4	309	197	88	8	31	9
+Vô Trần Thanh Tâm Hướng Thiện Châu	0	4	0	\spr\item\equip\nick\obj-neck10.spr	36	2	1	Trang bị Hoàng Kim	1	99999	10	0																						36	99	39	4									2	88	331	95	8	107	9
+Vô Trần Từ Bi Ngọc Ban Chỉ 	0	3	0	\spr\item\equip\ring\obj-ring01.spr	37	1	1	Trang bị Hoàng Kim	2	99999	10	0																						36	80	39	4									129	130					9
+Vô Trần Phật Tâm Từ Hữu Yêu Phối	0	9	0	\spr\item\equip\waist\obj-waist09.spr	36	1	2	Trang bị Hoàng Kim	0	99999	10	0																						36	95	39	4									4	158	6	332			9
+Vô Trần Đạp Sa Khinh Lý 	0	5	2	\spr\item\equip\boots\obj-shoes15.spr	27	2	2	Trang bị Hoàng Kim	4	99999	10	0	30	140	140	31	80	80																36	85	32	110	39	4							2	104	6	203	201		9
+Tê Hoàng Phụng Nghi đao	0	0	1	\spr\item\equip\closeweapon\obj-blade24.spr	10	1	4	Trang bị Hoàng Kim	0	99999	10	0	28	40	40	29	114	114	167	-20	-20	31	99	99										36	99	32	135	39	5							2	43	48	71	113	159	10
+Tê Hoàng Tuệ Tâm Khinh Sa Y	0	2	18	\spr\item\equip\armor\obj-fm-cloth14-1.spr	24	2	3	Trang bị Hoàng Kim	4	99999	10	0	30	720	720	31	90	90																36	90	32	260	39	5							2	306	207	317			10
+Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái	0	6	0	\spr\item\equip\sash\obj-sash07.spr	32	2	1	Trang bị Hoàng Kim	3	99999	10	0	30	160	160	31	80	80																36	85	32	135	39	5							2	309	206	88	6	31	10
+Tê Hoàng Băng Tung Cẩm uyển	0	8	0	\spr\item\equip\bangle\obj-bangle09.spr	35	1	2	Trang bị Hoàng Kim	1	99999	10	0	30	135	135	31	80	80																36	95	32	110	39	5							2	333	204	88	6	205	10
+Tê Hoàng Thúy Ngọc Chỉ Hoàn	0	3	0	\spr\item\equip\ring\obj-ring08.spr	37	1	1	Trang bị Hoàng Kim	2	99999	10	0																						36	80	39	5									129	130					10
+Bích Hải Uyên Ương Liên Hoàn đao	0	0	5	\spr\item\equip\closeweapon\obj-adsd14.spr	14	2	3	Trang bị Hoàng Kim	2	99999	10	0	28	62	62	29	92	92	167	20	20	31	99	99										36	99	32	160	39	5							4	304	209	148	8	159	11
+Bích Hải Hoàn Châu Vũ Liên	0	4	0	\spr\item\equip\nick\obj-neck09.spr	36	2	1	Trang bị Hoàng Kim	0	99999	10	0																						36	95	39	5									2	95	6	107	88	211	11
+Bích Hải Hồng Linh Kim Ti đái	0	6	0	\spr\item\equip\sash\obj-sash06.spr	33	2	1	Trang bị Hoàng Kim	4	99999	10	0	30	140	140	31	80	80																36	90	32	110	39	5							2	309	210	88	6	31	11
+Bích Hải Hồng Lăng Ba	0	9	0	\spr\item\equip\waist\obj-waist08.spr	36	1	2	Trang bị Hoàng Kim	0	99999	10	0	31	60	60																			36	85	39	5									1	296	8	39	78	282	11
+Bích Hải Khiên Tế Chỉ hoàn	0	3	0	\spr\item\equip\ring\obj-ring09.spr	37	1	1	Trang bị Hoàng Kim	1	99999	10	0																						36	80	39	5									129	130					11
+U Lung Kim Xà Phát đái	0	7	2	\spr\item\equip\cap\obj-ma-cap08-3.spr	28	2	2	Trang bị Hoàng Kim	1	99999	10	0	30	315	315	31	85	85																36	99	32	110	39	3							2	302	283	143	6	160	12
+U Lung Xích Yết Mật trang	0	2	16	\spr\item\equip\armor\obj-ma-cloth08-3.spr	22	2	3	Trang bị Hoàng Kim	2	99999	10	0	30	630	630	31	90	90																36	90	32	135	39	3							2	40	225	317	6	334	12
+U Lung Thanh Ngô Triền yêu	0	6	1	\spr\item\equip\sash\obj-sash20.spr	32	2	1	Trang bị Hoàng Kim	0	99999	10	0	30	140	140	31	80	80																36	80	32	110	39	3							2	309	227	317	6	31	12
+U Lung Ngân Thềm Hộ Uyển	0	8	1	\spr\item\equip\bangle\obj-bangle16.spr	34	1	2	Trang bị Hoàng Kim	4	99999	10	0	30	111	111	31	80	80																36	95	32	90	39	3							129	130					12
+U Lung Mặc Thù Nhuyễn Lý 	0	5	1	\spr\item\equip\boots\obj-shoes10.spr	26	2	2	Trang bị Hoàng Kim	1	99999	10	0	30	140	140	31	60	60																36	85	32	50	39	3							1	127	60	103	86	229	12
+Minh ảo Tà Sát Độc Nhận	0	0	1	\spr\item\equip\closeweapon\obj-blade24.spr	10	1	4	Trang bị Hoàng Kim	2	99999	10	0	28	40	40	29	114	114	167	-20	-20	31	99	99										36	99	32	135	39	3							46	69	113	73	41	75	13
+Minh ảo U Độc ám Y	0	2	16	\spr\item\equip\armor\obj-ma-cloth08-3.spr	22	2	3	Trang bị Hoàng Kim	0	99999	10	0	30	720	720	31	90	90																36	90	32	260	39	3							2	306	230	317	6	160	13
+Minh ảo Độc Yết Chỉ Hoàn	0	3	0	\spr\item\equip\ring\obj-ring08.spr	37	1	1	Trang bị Hoàng Kim	4	99999	10	0																						36	80	39	3									129	130					13
+Minh ảo Hủ Cốt Hộ uyển	0	8	1	\spr\item\equip\bangle\obj-bangle17.spr	34	1	2	Trang bị Hoàng Kim	3	99999	10	0	30	135	135	31	80	80																36	95	32	110	39	3							2	309	232	317	6	31	13
+Minh ảo Song Hoàn Xà Hài	0	5	1	\spr\item\equip\boots\obj-shoes09.spr	26	2	2	Trang bị Hoàng Kim	1	99999	10	0	30	160	160	31	80	80																36	85	32	135	39	3							2	104	335	336	6	231	13
+Chú Phược Phá giáp đầu hoàn	0	7	2	\spr\item\equip\cap\obj-ma-cap08-3.spr	28	2	2	Trang bị Hoàng Kim	4	99999	10	0	30	315	315	31	85	85																36	85	32	110	39	3							4	337	6	233			14
+Chú Phược Diệt Lôi Cảnh Phù 	0	4	1	\spr\item\equip\nick\obj-neck17.spr	36	2	1	Trang bị Hoàng Kim	3	99999	10	0																						36	99	39	3									2	93	234	95	8	107	14
+Chú Phược U ảo Chỉ Hoàn	0	3	0	\spr\item\equip\ring\obj-ring06.spr	37	1	1	Trang bị Hoàng Kim	1	99999	10	0																						36	80	39	3									129	130					14
+Chú Phược Xuyên Tâm Độc Uyển	0	8	1	\spr\item\equip\bangle\obj-bangle18.spr	34	1	2	Trang bị Hoàng Kim	2	99999	10	0	30	111	111	31	80	80																36	90	32	90	39	3							2	309	161	317	6	31	14
+Chú Phược Băng Hỏa Thực Cốt Ngoa	0	5	0	\spr\item\equip\boots\obj-shoes05.spr	26	2	2	Trang bị Hoàng Kim	0	99999	10	0	30	140	140	31	80	80																36	95	32	110	39	3							2	104	236	27	6	235	14
+Băng Hàn Đơn Chỉ Phi Đao	0	1	1	\spr\item\equip\rangeweapon\obj-adart12.spr	15	1	1	Trang bị Hoàng Kim	0	99999	10	0	28	44	44	29	100	100	167	-20	-20	31	99	99										36	99	32	90	33	110	39	2					2	44	46	69	113	162	15
+Băng Hàn Huyền Y Thúc Giáp	0	2	3	\spr\item\equip\armor\obj-ma-cloth11-3.spr	23	2	3	Trang bị Hoàng Kim	4	99999	10	0	30	720	720	31	90	90																36	95	32	110	33	165	39	2					4	306	212	317			15
+Băng Hàn Tâm Tiễn Yêu Khấu	0	6	0	\spr\item\equip\sash\obj-sash10.spr	32	2	1	Trang bị Hoàng Kim	3	99999	10	0	30	160	160	31	80	80																36	85	32	90	33	110	39	2					2	309	215	317	6	31	15
+Băng Hàn Huyền Thiên Băng Hỏa Bội	0	9	1	\spr\item\equip\waist\obj-waist12.spr	36	1	2	Trang bị Hoàng Kim	1	99999	10	0																						36	80	39	2									129	130					15
+Băng Hàn Nguyệt ảnh Ngoa	0	5	0	\spr\item\equip\boots\obj-shoes04.spr	26	2	2	Trang bị Hoàng Kim	2	99999	10	0	30	160	160	31	80	80																36	90	32	90	33	110	39	2					2	104	214	338	6	213	15
+Thiên Quang Hoa Vũ Mạn Thiên	0	1	2	\spr\item\equip\rangeweapon\obj-adart26.spr	17	2	2	Trang bị Hoàng Kim	0	99999	10	0	28	46	46	29	102	102	167	0	0	31	99	99										36	99	32	65	33	230	39	2					8	43	48	71	113	162	16
+Thiên Quang Định Tâm Ngưng Thần Phù 	0	4	1	\spr\item\equip\nick\obj-neck18.spr	36	2	1	Trang bị Hoàng Kim	4	99999	10	0																						36	95			39	2							2	317	212	107	8		16
+Thiên Quang Sâm La Thúc Đái	0	6	0	\spr\item\equip\sash\obj-sash09.spr	32	2	1	Trang bị Hoàng Kim	3	99999	10	0	30	111	111	31	80	80																36	90	32	90	33	110	39	2					2	309	217	317	6	31	16
+Thiên Quang Song Bạo Hàn Thiết Trạc	0	8	1	\spr\item\equip\bangle\obj-bangle17.spr	34	1	2	Trang bị Hoàng Kim	1	99999	10	0	30	135	135	31	80	80																36	85	32	75	33	90	39	2					4	339	214	317	6	216	16
+Thiên Quang Thúc Thiên Phược Địa Hoàn	0	3	0	\spr\item\equip\ring\obj-ring10.spr	37	1	1	Trang bị Hoàng Kim	2	99999	10	0																						36	80			39	2							129	130					16
+Sâm Hoang Phi Tinh Đoạt Hồn	0	1	0	\spr\item\equip\rangeweapon\obj-adart04.spr	15	1	1	Trang bị Hoàng Kim	0	99999	10	0	28	42	42	29	98	98	167	0	0	31	99	99										36	99	32	90	33	110	39	2					4	43	48	71	113	162	17
+Sâm Hoang KimTiền Liên Hoàn Giáp	0	2	3	\spr\item\equip\armor\obj-ma-cloth11-3.spr	22	2	3	Trang bị Hoàng Kim	4	99999	10	0	30	720	720	31	90	90																36	95	32	110	33	165	39	2					4	306	212	317			17
+Sâm Hoang Hồn Giảo Yêu Thúc	0	6	0	\spr\item\equip\sash\obj-sash08.spr	32	2	1	Trang bị Hoàng Kim	3	99999	10	0	30	160	160	31	80	80																36	85	32	90	33	110	39	2					2	309	219	317	6	31	17
+Sâm Hoang Huyền Thiết Tương Ngọc Bội	0	9	1	\spr\item\equip\waist\obj-waist11.spr	34	1	2	Trang bị Hoàng Kim	1	99999	10	0																						36	80	39	2									129	130					17
+Sâm Hoang Tinh Vẫn Phi Lý 	0	5	1	\spr\item\equip\boots\obj-shoes10.spr	26	2	2	Trang bị Hoàng Kim	2	99999	10	0	30	160	160	31	80	80																36	90	32	90	33	110	39	2					4	104	6	340			17
+Địa Phách Ngũ hành Liên Hoàn Quán	0	7	3	\spr\item\equip\cap\obj-ma-cap12-3.spr	28	2	2	Trang bị Hoàng Kim	4	99999	10	0	30	315	315	31	85	85																36	85	32	110	39	2							4	341	8	307			18
+Địa Phách Hắc Diệm Xung Thiên Liên	0	4	1	\spr\item\equip\nick\obj-neck19.spr	36	2	1	Trang bị Hoàng Kim	3	99999	10	0																						36	95	39	2									1	222	221	95	8	107	18
+Địa Phách Tích Lịch Lôi Hỏa Giới	0	3	0	\spr\item\equip\ring\obj-ring09.spr	37	1	1	Trang bị Hoàng Kim	1	99999	10	0																						36	80	39	2									129	130					18
+Địa Phách Khấu Tâm trạc	0	8	1	\spr\item\equip\bangle\obj-bangle19.spr	34	1	2	Trang bị Hoàng Kim	2	99999	10	0	30	111	111	31	80	80																36	99	32	90	39	2							2	309	223	317	6	31	18
+Địa Phách Địa Hành Thiên Lý Ngoa	0	5	1	\spr\item\equip\boots\obj-shoes09.spr	26	2	2	Trang bị Hoàng Kim	0	99999	10	0	30	140	140	31	80	80																36	90	32	110	39	2							2	104	163	224	6		18
+Đồng Cừu Phi Long Đầu hoàn	0	7	5	\spr\item\equip\cap\obj-ma-cap18-3.spr	28	2	2	Trang bị Hoàng Kim	3	99999	10	0	30	315	315	31	85	85																36	90	32	110	39	6							2	342	237	312	6		19
+Đồng Cừu Giáng Long Cái Y	0	2	5	\spr\item\equip\armor\obj-ma-cloth18-3.spr	22	2	3	Trang bị Hoàng Kim	4	99999	10	0	30	500	500	31	80	80																36	90	32	110	39	6							1	96	5	39	60	238	19
+Đồng Cừu Tiềm Long Yêu Đái	0	6	0	\spr\item\equip\sash\obj-sash06.spr	32	2	1	Trang bị Hoàng Kim	2	99999	10	0	30	140	140	31	80	80																36	85	32	110	39	6							2	309	239	321	6	31	19
+Đồng Cừu Kháng Long Hộ Uyển	0	8	1	\spr\item\equip\bangle\obj-bangle16.spr	34	1	2	Trang bị Hoàng Kim	0	99999	10	0	30	111	111	31	80	80																36	99	32	90	39	6							2	304	240	151	8	164	19
+Đồng Cừu Kiến Long Ban Chỉ 	0	3	0	\spr\item\equip\ring\obj-ring07.spr	37	1	1	Trang bị Hoàng Kim	4	99999	10	0																						36	80	39	6									129	130					19
+Địch Khái Lục Ngọc Trượng	0	0	2	\spr\item\equip\closeweapon\obj-staff13.spr	11	1	4	Trang bị Hoàng Kim	2	99999	10	0	28	69	69	29	128	128	167	-10	-10	31	99	99										36	99	32	180	39	6							46	69	113	73	42	164	20
+Địch Khái Cửu Đại Cái Y	0	2	5	\spr\item\equip\armor\obj-ma-cloth18-3.spr	22	2	3	Trang bị Hoàng Kim	0	99999	10	0	30	720	720	31	90	90																36	90	32	260	39	6							2	306	242	321	6	289	20
+Địch Khái Triền Mãng yêu đái	0	6	0	\spr\item\equip\sash\obj-sash05.spr	33	2	1	Trang bị Hoàng Kim	4	99999	10	0	30	160	160	31	80	80																36	95	32	135	39	6							2	309	243	85	6	31	20
+Địch Khái Cẩu Tích Bì Hộ uyển	0	8	1	\spr\item\equip\bangle\obj-bangle17.spr	34	1	2	Trang bị Hoàng Kim	3	99999	10	0	30	140	140	31	80	80																36	85	32	110	39	6							4	343	244	312			20
+Địch Khái Thảo Gian Thạch giới	0	3	0	\spr\item\equip\ring\obj-ring08.spr	37	1	1	Trang bị Hoàng Kim	1	99999	10	0																						36	80	39	6									129	130					20
+Ma Sát Quỷ Cốc U Minh Thương	0	0	3	\spr\item\equip\closeweapon\obj-spear04.spr	12	1	4	Trang bị Hoàng Kim	2	99999	10	0	28	18	18	29	158	158	167	30	30	31	99	99										36	99	32	165	33	165	39	7					46	69	51	73	43	165	21
+Ma Sát Tàn Dương ảnh Huyết Giáp	0	2	16	\spr\item\equip\armor\obj-ma-cloth09-3.spr	23	2	3	Trang bị Hoàng Kim	0	99999	10	0	30	720	720	31	90	90																36	90	32	210	39	7							4	306	245	317			21
+Ma Sát Xích Ký Tỏa Yêu Khấu	0	6	1	\spr\item\equip\sash\obj-sash16.spr	33	2	1	Trang bị Hoàng Kim	4	99999	10	0	30	160	160	31	80	80																36	85	32	135	39	7							2	309	247	312	6	31	21
+Ma Sát Cử Hỏa Liêu Thiên uyển	0	8	1	\spr\item\equip\bangle\obj-bangle20.spr	34	1	2	Trang bị Hoàng Kim	3	99999	10	0	30	135	135	31	80	80																36	95	32	110	39	7							4	344	248	85	6	246	21
+Ma Sát Vân Long Thổ Châu giới	0	3	0	\spr\item\equip\ring\obj-ring09.spr	37	1	1	Trang bị Hoàng Kim	1	99999	10	0																						36	80	39	7									129	130					21
+Ma Hoàng Kim Giáp Khôi	0	7	2	\spr\item\equip\cap\obj-ma-cap09-3.spr	28	2	2	Trang bị Hoàng Kim	0	99999	10	0	30	315	315	31	85	85																36	90	32	110	39	7							2	346	257	312	6	166	22
+Ma Hoàng án Xuất Hổ Hạng Khuyên	0	4	1	\spr\item\equip\nick\obj-neck16.spr	36	2	1	Trang bị Hoàng Kim	4	99999	10	0	31	60	60																			36	95	39	7									1	60	62	95	87	107	22
+Ma Hoàng Khê Cốc Thúc yêu đái	0	6	1	\spr\item\equip\sash\obj-sash18.spr	32	2	1	Trang bị Hoàng Kim	3	99999	10	0	30	140	140	31	80	80																36	85	32	110	39	7							2	309	254	321	6	31	22
+Ma Hoàng Huyết Y Thú Trạc	0	8	1	\spr\item\equip\bangle\obj-bangle18.spr	34	1	2	Trang bị Hoàng Kim	1	99999	10	0	30	111	111	31	80	80																36	80	32	90	39	7							129	130					22
+Ma Hoàng Đăng Đạp Ngoa	0	5	0	\spr\item\equip\boots\obj-shoes04.spr	26	2	2	Trang bị Hoàng Kim	2	99999	10	0	30	140	140	31	80	80																36	99	32	110	39	7							4	320	255	312	6	256	22
+Ma Thị Liệt Diệm Quán Miện	0	7	2	\spr\item\equip\cap\obj-ma-cap09-3.spr	28	2	2	Trang bị Hoàng Kim	3	99999	10	0	30	315	315	31	85	85																36	85	32	110	39	7							2	345	250	150	6	165	23
+Ma Thị Lệ Ma Phệ Tâm Liên	0	4	1	\spr\item\equip\nick\obj-neck16.spr	36	2	1	Trang bị Hoàng Kim	1	99999	10	0																						36	95	39	7									2	317	8	107			23
+Ma Thị Nghiệp Hỏa U Minh Giới	0	3	0	\spr\item\equip\ring\obj-ring03.spr	37	1	1	Trang bị Hoàng Kim	2	99999	10	0																						36	80	39	7									129	130					23
+Ma Thị Huyết Ngọc Thất Sát Bội	0	9	1	\spr\item\equip\waist\obj-waist13.spr	34	1	2	Trang bị Hoàng Kim	0	99999	10	0																						36	90	39	7									2	309	252	321	6	31	23
+Ma Thị sơn  Hải Phi Hồng Lý 	0	5	0	\spr\item\equip\boots\obj-shoes05.spr	26	2	2	Trang bị Hoàng Kim	4	99999	10	0	30	140	140	31	80	80																36	99	32	110	39	7							2	320	253	312	6	251	23
+Lăng Nhạc Thái Cực Quán	0	7	2	\spr\item\equip\cap\obj-ma-cap06-3.spr	28	2	2	Trang bị Hoàng Kim	4	99999	10	0	30	315	315	31	85	85																36	90	32	110	39	8							2	167	6	153			24
+Lăng Nhạc Vô Ngã đạo bào	0	2	15	\spr\item\equip\armor\obj-ma-cloth06-3.spr	24	2	3	Trang bị Hoàng Kim	3	99999	10	0	30	630	630	31	90	90																36	95	32	130	39	8							2	306	263	313	6	285	24
+Lăng Nhạc Nộ Lôi Thúc yêu	0	6	0	\spr\item\equip\sash\obj-sash09.spr	32	2	1	Trang bị Hoàng Kim	1	99999	10	0	30	140	140	31	80	80																36	85	32	110	39	8							2	309	265	317	6	31	24
+Lăng Nhạc Vô Cực Huyền Ngọc Bội	0	9	1	\spr\item\equip\waist\obj-waist20.spr	36	1	2	Trang bị Hoàng Kim	2	99999	10	0																						36	99	39	8									2	347	266	313	8	264	24
+Lăng Nhạc Thiên Địa Huyền Hoàng giới	0	3	0	\spr\item\equip\ring\obj-ring10.spr	37	1	1	Trang bị Hoàng Kim	0	99999	10	0																						36	80	39	8									129	130					24
+Cập Phong Chân Vũ Kiếm	0	0	0	\spr\item\equip\closeweapon\obj-sword24.spr	9	1	3	Trang bị Hoàng Kim	2	99999	10	0	28	46	46	29	86	86	167	0	0	31	99	99										36	99	32	135	39	8							46	69	51	73	43	167	25
+Cập Phong Tam Thanh Phù 	0	4	1	\spr\item\equip\nick\obj-neck17.spr	36	2	1	Trang bị Hoàng Kim	0	99999	10	0	31	60	60																			36	95	39	8									2	84	62	95	89	107	25
+Cập Phong Huyền Ti Tam Đoạn cẩm	0	6	0	\spr\item\equip\sash\obj-sash10.spr	32	2	1	Trang bị Hoàng Kim	4	99999	10	0	30	140	140	31	80	80																36	85	32	110	39	8							2	309	260	313	6	31	25
+Cập Phong Thúy Ngọc Huyền Hoàng Bội	0	9	1	\spr\item\equip\waist\obj-waist20.spr	36	1	2	Trang bị Hoàng Kim	3	99999	10	0																						36	90	39	8									2	348	258	313	6	259	25
+Cập Phong Thanh Tùng Pháp giới	0	3	0	\spr\item\equip\ring\obj-ring06.spr	37	1	1	Trang bị Hoàng Kim	1	99999	10	0																						36	80	39	8									129	130					25
+Sương Tinh Thiên Niên Hàn Thiết	0	0	1	\spr\item\equip\closeweapon\obj-blade24.spr	10	1	4	Trang bị Hoàng Kim	2	99999	10	0	28	40	40	29	114	114	167	-20	-20	31	99	99										36	99	32	135	39	9							113	69	46	73	43	168	26
+Sương Tinh Ngạo Sương đạo bào	0	2	15	\spr\item\equip\armor\obj-ma-cloth05-3.spr	24	2	3	Trang bị Hoàng Kim	0	99999	10	0	30	720	720	31	90	90																36	95	32	260	39	9							4	306	267	317	6	278	26
+Sương Tinh Thanh Phong Lũ đái	0	6	0	\spr\item\equip\sash\obj-sash10.spr	33	2	1	Trang bị Hoàng Kim	4	99999	10	0	30	160	160	31	80	80																36	85	32	135	39	9							2	309	269	313	6	31	26
+Sương Tinh Thiên Tinh Băng Tinh thủ 	0	8	1	\spr\item\equip\bangle\obj-bangle20.spr	34	1	2	Trang bị Hoàng Kim	3	99999	10	0	30	140	140	31	80	80																36	90	32	110	39	9							4	349	270	313	6	268	26
+Sương Tinh Phong Bạo chỉ hoàn	0	3	0	\spr\item\equip\ring\obj-ring07.spr	37	1	1	Trang bị Hoàng Kim	1	99999	10	0																						36	80	39	9									129	130					26
+Lôi Khung Hàn Tung Băng Bạch quan	0	7	1	\spr\item\equip\cap\obj-ma-cap05-2.spr	28	2	2	Trang bị Hoàng Kim	4	99999	10	0	30	315	315	31	85	85																36	95	32	110	39	9							2	304	272	154	6	168	27
+Lôi Khung Thiên Địa Hộ phù 	0	4	1	\spr\item\equip\nick\obj-neck18.spr	36	2	1	Trang bị Hoàng Kim	3	99999	10	0																						36	99	39	9									4	95	26	107	322	278	27
+Lôi Khung Phong Lôi Thanh Cẩm đái	0	6	0	\spr\item\equip\sash\obj-sash09.spr	32	2	1	Trang bị Hoàng Kim	1	99999	10	0	30	140	140	31	80	80																36	90	32	110	39	9							4	309	274	313	6	31	27
+Lôi Khung Linh Ngọc Uẩn Lôi	0	9	1	\spr\item\equip\waist\obj-waist19.spr	36	1	2	Trang bị Hoàng Kim	2	99999	10	0																						36	85	39	9									2	350	275	273			27
+Lôi Khung Cửu Thiên Dẫn Lôi giới	0	3	0	\spr\item\equip\ring\obj-ring08.spr	37	1	1	Trang bị Hoàng Kim	0	99999	10	0																						36	80	39	9									129	130					27
+Vụ ảo Bắc Minh Đạo quán	0	7	1	\spr\item\equip\cap\obj-ma-cap05-2.spr	28	2	2	Trang bị Hoàng Kim	0	99999	10	0	30	315	315	31	85	85																36	95	32	110	39	9							4	271	351	313	6	352	28
+Vụ ảo Ki Bán phù chú 	0	4	1	\spr\item\equip\nick\obj-neck20.spr	36	2	1	Trang bị Hoàng Kim	4	99999	10	0																						36	99	39	9									2	313	169	95	8	107	28
+Vụ ảo Thúc Tâm chỉ hoàn	0	3	0	\spr\item\equip\ring\obj-ring05.spr	37	1	1	Trang bị Hoàng Kim	3	99999	10	0																						36	80	39	9									129	130					28
+Vụ ảo Thanh ảnh Huyền Ngọc Bội	0	9	1	\spr\item\equip\waist\obj-waist18.spr	36	1	2	Trang bị Hoàng Kim	1	99999	10	0																						36	90	39	9									2	309	353	313	6	31	28
+Vụ ảo Tung Phong Tuyết ảnh ngoa	0	5	0	\spr\item\equip\boots\obj-shoes05.spr	26	2	2	Trang bị Hoàng Kim	2	99999	10	0	30	140	140	31	80	80																36	85	32	110	39	9							4	104	276	354			28
+Nhã Điển Chi Hồn	0	3	0	\spr\item\equip\ring\obj-ring09.spr	37	1	1	<color=yellow>Giải thưởng cao nhất trong kỳ hoạt động chào mừng Olympic<color>	2	99999	10	0																						36	60											129	130					29
+Bắc Kinh Chi Mộng	0	3	0	\spr\item\equip\ring\obj-ring10.spr	37	1	1	<color=yellow>Vật phẩm hoạt động Olympic 2008<color>	3	99999	10	0																						36	60											129	130					29
+Động Sát Bạch Kim Điêu Long Giới	0	3	0	\spr\item\equip\ring\obj-ring06.spr	37	1	1	Trang bị Hoàng Kim	3	99999	10	0	31	60	60																			36	85											53	6	301	2	11	100	30
+Động Sát Bạch Ngọc Càn Khôn Bội	0	9	1	\spr\item\equip\waist\obj-waist20.spr	36	1	2	Trang bị Hoàng Kim	4	99999	10	0	31	60	60																			36	80											65	6	298	2	11	100	30
+Động Sát Bạch Kim Tú Phụng Giới	0	3	0	\spr\item\equip\ring\obj-ring06.spr	37	1	1	Trang bị Hoàng Kim	0	99999	10	0	31	60	60																			36	85											53	6	301	2	11	100	30
+Động Sát Phỉ Thúy Ngọc Hạng Khuyên	0	4	1	\spr\item\equip\nick\obj-neck20.spr	36	2	1	Trang bị Hoàng Kim	2	99999	10	0	31	60	60																			36	85											65	6	298	2	11	100	30
+Định Nghiệp Đầu quán	0	7	6	\spr\item\equip\cap\obj-ma-cap20-3.spr	28	2	2	Trang bị Hoàng Kim	0	99999	10	0	30	310	310	31	60	60																36	90																	31
+Định Nghiệp Chiến bào	0	2	20	\spr\item\equip\armor\obj-ma-cloth20-3.spr	22	2	3	Trang bị Hoàng Kim	4	99999	10	0	30	630	630	31	60	60																36	90																	31
+Định Nghiệp Yêu đái	0	6	1	\spr\item\equip\sash\obj-sash20.spr	33	2	1	Trang bị Hoàng Kim	3	99999	10	0	30	140	140	31	60	60																36	90																	31
+Định Nghiệp Hộ uyển	0	8	1	\spr\item\equip\bangle\obj-bangle20.spr	34	1	2	Trang bị Hoàng Kim	1	99999	10	0	30	115	115	31	60	60																36	90																	31
+Định Nghiệp Chiến ngoa	0	5	1	\spr\item\equip\boots\obj-shoes10.spr	26	2	2	Trang bị Hoàng Kim	2	99999	10	0	30	140	140	31	60	60																36	90																	31
+Định Nghiệp Ban chỉ 	0	3	0	\spr\item\equip\ring\obj-ring08.spr	37	1	1	Trang bị Hoàng Kim	2	99999	10	0	31	60	60																			36	90																	31
+Định Quốc Đầu quán	0	7	4	\spr\item\equip\cap\obj-ma-cap15-3.spr	31	2	2	Trang bị Hoàng Kim	0	99999	10	0	30	350	350	31	60	60																36	99																	32
+Định Quốc Chiến bào	0	2	18	\spr\item\equip\armor\obj-ma-cloth14-1.spr	23	2	3	Trang bị Hoàng Kim	4	99999	10	0	30	720	720	31	60	60																36	99																	32
+Định Quốc Yêu cô 	0	6	0	\spr\item\equip\sash\obj-sash10.spr	33	2	1	Trang bị Hoàng Kim	3	99999	10	0	30	160	160	31	60	60																36	99																	32
+Định Quốc Hộ uyển	0	8	1	\spr\item\equip\bangle\obj-bangle19.spr	34	1	2	Trang bị Hoàng Kim	1	99999	10	0	30	135	135	31	60	60																36	99																	32
+Định Quốc Chiến ngoa	0	5	1	\spr\item\equip\boots\obj-shoes09.spr	26	2	2	Trang bị Hoàng Kim	2	99999	10	0	30	160	160	31	60	60																36	99																	32
+Định Quốc Ban chỉ 	0	3	0	\spr\item\equip\ring\obj-ring09.spr	37	1	1	Trang bị Hoàng Kim	2	99999	10	0	31	60	60																			36	99																	32
+Định Quốc Thanh Sa Trường Sam	0	2	3	\Spr\item\equip\armor\obj-ma-cloth11-3.spr	22	2	3	Trang bị Hoàng Kim	0	99999	8	0	30	630	630	31	80	80																36	85											306	2					33
+Định Quốc Ô Sa Phát Quán	0	7	3	\Spr\item\equip\cap\obj-ma-cap12-1.spr	28	2	2	Trang bị Hoàng Kim	2	99999	9	0	30	260	260	31	70	70																36	75											1	307					33
+Định Quốc Xích Quyên Nhuyễn Ngoa	0	5	1	\Spr\item\equip\boots\obj-shoes06.spr	26	2	2	Trang bị Hoàng Kim	1	99999	8	0	30	140	140	31	70	70																36	80											308	2					33
+Định Quốc Tử Đằng Hộ uyển	0	8	1	\Spr\item\equip\bangle\obj-bangle13.spr	34	1	2	Trang bị Hoàng Kim	3	99999	8	0	30	111	111	31	60	60																36	75											1	309					33
+Định Quốc Ngân Tàm Yêu đái	0	6	1	\Spr\item\equip\sash\obj-sash17.spr	33	2	1	Trang bị Hoàng Kim	4	99999	8	0	30	140	140	31	60	60																36	75											1	28					33
+An Bang Băng Tinh Thạch Hạng Liên	0	4	0	\Spr\item\equip\nick\obj-neck07.spr	36	2	1	Trang bị Hoàng Kim	4	99999	10	0																						36	85											310						34
+An Bang Cúc Hoa Thạch Chỉ hoàn	0	3	0	\Spr\item\equip\ring\obj-ring07.spr	37	1	1	Trang bị Hoàng Kim	2	99999	8	0																						36	80											6	312					34
+An Bang Điền Hoàng Thạch Ngọc Bội	0	9	1	\Spr\item\equip\waist\obj-waist18.spr	36	1	2	Trang bị Hoàng Kim	1	99999	8	0																						36	75											6	313					34
+An Bang Kê Huyết Thạch Giới Chỉ 	0	3	0	\Spr\item\equip\ring\obj-ring06.spr	37	1	1	Trang bị Hoàng Kim	3	99999	8	0																						36	80											6	311					34
+Thiên Hoàng Long Long Đài	0	7	4	\spr\item\equip\cap\obj-ma-cap08-3.spr	28	2	2	Trang bị Hoàng Kim	2	99999	6	0	30	315	315	31	75	75																36	60											2	316					35
+Thiên Hoàng Long Bạch Long Tức	0	2	18	\spr\item\equip\armor\obj-ma-cloth13-3.spr	22	2	3	Trang bị Hoàng Kim	0	99999	6	0	30	630	630	31	80	80																36	60											2	316					35
+Thiên Hoàng Long Trấn Minh Liên	0	4	1	\spr\item\equip\nick\obj-neck13.spr	36	2	1	Trang bị Hoàng Kim	1	99999	6	0																						36	60											6	316					35
+Thiên Hoàng Long Cửu Hiện chỉ 	0	3	0	\Spr\item\equip\ring\obj-ring08.spr	37	1	1	Trang bị Hoàng Kim	2	99999	6	0																						36	60											6	316					35
+Thiên Hoàng Long Ngọc Tiêu Diêu	0	6	1	\Spr\item\equip\sash\obj-sash20.spr	33	2	1	Trang bị Hoàng Kim	4	99999	6	0	30	140	140	31	70	70																36	60											2	316					35
+Thiên Hoàng Long Hoàng Kim Lân	0	8	1	\Spr\item\equip\bangle\obj-bangle20.spr	34	1	2	Trang bị Hoàng Kim	3	99999	6	0	30	111	111	31	70	70																36	60											2	316					35
+Thiên Hoàng Long Bàn Long côi	0	9	1	\Spr\item\equip\waist\obj-waist16.spr	36	1	2	Trang bị Hoàng Kim	0	99999	6	0																						36	60											6	316					35
+Thiên Hoàng Long Long Khốc Thiên Lý 	0	5	1	\Spr\item\equip\boots\obj-shoes07.spr	26	2	2	Trang bị Hoàng Kim	4	99999	6	0	30	140	140	31	75	75																36	60											2	316					35
+Thiên Hoàng Long Nộ Long Đồng	0	3	0	\Spr\item\equip\ring\obj-ring09.spr	37	1	1	Trang bị Hoàng Kim	1	99999	6	0																						36	60											6	316					35
+Kim Phong Thanh Dương Khôi	0	7	4	\spr\item\equip\cap\obj-ma-cap13-2.spr	28	2	2	Trang bị Hoàng Kim	2	99999	5	0	30	315	315	31	75	75																36	40											2	358	6				36
+Kim Phong Kỳ Lân Huyết	0	2	18	\spr\item\equip\armor\obj-ma-cloth14-1.spr	22	2	3	Trang bị Hoàng Kim	0	99999	5	0	30	630	630	31	80	80																36	40											2	37	6				36
+Kim Phong Trạc Liên Quang	0	4	1	\spr\item\equip\nick\obj-neck19.spr	36	2	1	Trang bị Hoàng Kim	1	99999	5	0																						36	30											366	355	368				36
+Kim Phong Công Cẩn Tam Thán	0	3	0	\spr\item\equip\ring\obj-ring07.spr	37	1	1	Trang bị Hoàng Kim	2	99999	5	0																						36	40											367	318	368				36
+Kim Phong Đoạt Hồn Ngọc đái	0	6	1	\spr\item\equip\sash\obj-sash09.spr	33	2	1	Trang bị Hoàng Kim	4	99999	5	0	30	140	140	31	70	70																36	50											314	365	363				36
+Kim Phong Hậu Nghệ dẫn cung	0	8	1	\spr\item\equip\bangle\obj-bangle20.spr	34	1	2	Trang bị Hoàng Kim	3	99999	5	0	30	111	111	31	70	70																36	50											314	359	363				36
+Kim Phong Lan Đình Ngọc	0	9	1	\spr\item\equip\waist\obj-waist17.spr	36	1	2	Trang bị Hoàng Kim	0	99999	5	0																						36	40											367	361	368				36
+Kim Phong Thiên Lý Thảo Thượng Phi	0	5	1	\spr\item\equip\boots\obj-shoes05.spr	26	2	2	Trang bị Hoàng Kim	4	99999	5	0	30	140	140	31	75	75																36	30											2	360	364				36
+Kim Phong Đồng Tước Xuân Thâm	0	3	0	\Spr\item\equip\ring\obj-ring06.spr	37	1	1	Trang bị Hoàng Kim	1	99999	5	0																						36	60											367	356	368				36
+Hiệp Cốt Thiết Huyết Sam	0	2	3	\spr\item\equip\armor\obj-ma-cloth11-3.spr	22	2	3	Trang bị Hoàng Kim	2	99999	5	0	30	360	360	31	60	60																36	40	32	50	33	50			38	0			2	306					37
+Hiệp Cốt Đa Tình Hoàn	0	4	1	\spr\item\equip\nick\obj-neck14.spr	36	2	1	Trang bị Hoàng Kim	2	99999	5	0																						36	35	38	0									6	26	2				37
+Hiệp Cốt Đan Tâm Giới	0	3	0	\spr\item\equip\ring\obj-ring06.spr	37	1	1	Trang bị Hoàng Kim	0	99999	5	0																						36	45	38	0									55						37
+Hiệp Cốt Tình ý Kết	0	9	1	\spr\item\equip\waist\obj-waist13.spr	36	1	2	Trang bị Hoàng Kim	4	99999	5	0																						36	50	38	0									3	84	366				37
+Nhu Tình Cân Quốc Nghê Thường	0	2	11	\spr\item\equip\armor\obj-fm-cloth14-3.spr	25	2	3	Trang bị Hoàng Kim	0	99999	5	0	30	360	360	31	60	60																36	40	32	50	33	50			38	1			2	91	130				38
+Nhu Tình Thục Nữ Hạng Liên	0	4	0	\spr\item\equip\nick\obj-neck07.spr	36	2	1	Trang bị Hoàng Kim	0	99999	5	0																						36	35	38	1									6	34					38
+Nhu Tình  Phụng Nghi Giới Chỉ 	0	3	0	\spr\item\equip\ring\obj-ring08.spr	37	1	1	Trang bị Hoàng Kim	4	99999	5	0																						36	45	38	1									63						38
+Nhu Tình  Tuệ Tâm Ngọc Bội	0	9	0	\spr\item\equip\waist\obj-waist16.spr	36	1	2	Trang bị Hoàng Kim	3	99999	5	0																						36	50	38	1									1	95					38
+Đại Mã Hổ Trích Tinh hoàn	0	7	5	\spr\item\equip\cap\obj-ma-cap18-3.spr	28	2	2	Trang bị Hoàng Kim	3	99999	10	0	30	250	250	31	30	30																36	60	32	165	33	65							398	378	399	400	401	402	39
+Đại Mã Hổ Đường Nghê giáp	0	2	4	\spr\item\equip\armor\obj-ma-cloth15-3.spr	22	2	3	Trang bị Hoàng Kim	2	99999	10	0	30	630	630	31	93	93																36	60	32	260									403	388	404	405	406		39
+Đại Mã Hổ Lục Phỉ Thúy Hộ Thân phù 	0	4	1	\spr\item\equip\nick\obj-neck20.spr	26	2	1	Trang bị Hoàng Kim	2	99999	10	0																						36	60											373	374	375	376			39
+Đại Mã Hổ Bắc Kinh Chi Mộng	0	3	0	\spr\item\equip\ring\obj-ring10.spr	37	1	1	Trang bị Hoàng Kim	3	99999	10	0																						36	60											129	130					39
+Đại Mã Hổ Bạch Kim yêu đái	0	6	1	\spr\item\equip\sash\obj-sash20.spr	33	2	1	Trang bị Hoàng Kim	2	99999	10	0	30	140	140	31	15	15																36	60	32	164									407	388	399	405	408	413	39
+Đại Mã Hổ Thiên Tàm Hộ Uyển	0	8	1	\spr\item\equip\bangle\obj-bangle20.spr	34	1	2	Trang bị Hoàng Kim	3	99999	10	0	30	111	111	31	20	20																36	60	32	100									409	378	399	400	410		39
+Đại Mã Hổ Ngũ Sắc Ngọc Bội	0	9	1	\spr\item\equip\waist\obj-waist15.spr	36	1	2	Trang bị Hoàng Kim	3	99999	5	0																						36	27											384	385	386				39
+Đại Mã Hổ Thiên Tàm Ngoa	0	5	1	\spr\item\equip\boots\obj-shoes10.spr	26	2	2	Trang bị Hoàng Kim	2	99999	10	0	30	140	140	31	20	20																36	62	32	164									411	388	404	405	412		39
+Đại Mã Hổ Nha Điển Chi Hồn	0	3	0	\spr\item\equip\ring\obj-ring09.spr	37	1	1	Trang bị Hoàng Kim	2	99999	10	0																						36	60											129	130					39
+Đại Mã Hổ Bôn Lôi Toàn Long thương	0	0	3	\spr\item\equip\closeweapon\obj-spear04.spr	12	1	4	Trang bị Hoàng Kim	2	99999	10	0	28	18	18	29	158	158	167	30	30	31	99	99										36	99	32	165	33	165	39	1					392	393	394	395	396	397	39
+Hồng ảnh Thẩm Viên Uyển	0	4	1	\spr\item\equip\nick\obj-neck09.spr	26	2	1	Bảo vật nổi tiếng thời Tống	1	99999	10	0																						36	0											415	414					40
+Hồng ảnh Kiếm Bài	0	3	0	\spr\item\equip\ring\obj-ring01.spr	37	1	1	1 trong 13 miếng lệnh bài mật sát Nhạc Phi ngày trước	2	99999	10	0																						36	0											314	414	6				40
+Hồng ảnh Mục Túc	0	3	0	\spr\item\equip\ring\obj-ring02.spr	37	1	1	Vật phẩm nhiệm vụ, bên trong ẩn chứa nhiều bí mật	4	99999	10	0																						36	0											314	414	6				40
+Hồng ảnh Tụ Chiêu	0	9	1	\spr\item\equip\waist\obj-waist09.spr	36	1	2	Một vật phẩm được chế tạo theo vào những truyền thuyết thần bí	3	99999	10	0																						36	0											314	414	6				40

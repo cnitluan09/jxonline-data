@@ -1,0 +1,2 @@
+﻿TASK_ID_FIRST	TASK_ID_LAST	TASK_NAME	SYNC_FLAG	TASK_DESCRIBE
+ID bắt đầu?ID chiếm dụng không liên tục, hãy xóa trắng dòng) 	ID kết thúc	Tên nhiệm vụ 	0: không đồng bộ, 1: đồng bộ với client	Miêu tả nhiệm vụ 

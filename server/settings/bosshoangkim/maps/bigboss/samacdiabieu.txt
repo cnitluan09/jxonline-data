@@ -1,0 +1,5 @@
+﻿MAPID	POSX	POSY	MAPNAME
+224	1739	2857	Sa Mạc Địa Biểu
+224	1622	2974	Sa Mạc Địa Biểu
+224	1784	3096	Sa Mạc Địa Biểu
+224	1447	3040	Sa Mạc Địa Biểu

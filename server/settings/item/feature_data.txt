@@ -1,0 +1,194 @@
+﻿FEATURE	DESC	TEAM_MASK_PRICE	TONG_MASK_PRICE
+140	Mặt nạ - Tây Bắc Sơn tặc đầu lĩnh 	466	2187
+141	Mặt nạ - Tây Nam Sơn tặc đầu lĩnh 	466	2187
+142	Mặt nạ - Giang Nam Sơn tặc đầu lĩnh 	466	2187
+143	Mặt nạ - Đông Bắc Sơn tặc đầu lĩnh 	466	2187
+144	Mặt nạ - Hoa Bắc Sơn tặc đầu lĩnh 	466	2187
+145	Mặt nạ - Nam Bộ Sơn tặc đầu lĩnh 	466	2187
+148	Mặt nạ - Sơn tặc đầu lĩnh	466	2187
+0	Mặt nạ - Đông Bắc Hổ 	780	3660
+1	Mặt nạ - Hoa Nam Hổ 	780	3660
+2	Mặt nạ - Bạch Hổ 	780	3660
+149	Mặt nạ - Tây Bắc Sơn tặc Giáp 	466	2187
+150	Mặt nạ - Tây Bắc Sơn tặc ất 	466	2187
+151	Mặt nạ - Tây Nam Sơn tặc Giáp 	466	2187
+152	Mặt nạ - Tây Nam Sơn tặc ất 	466	2187
+153	Mặt nạ - Giang Nam Sơn tặc Giáp 	466	2187
+154	Mặt nạ - Giang Nam Sơn tặc ất 	466	2187
+155	Mặt nạ - Hoa Nam Sơn tặc Giáp 	466	2187
+3	Mặt nạ - Kim Tiền Báo	780	3660
+5	Mặt nạ - Sói xám 	780	3660
+6	Mặt nạ - Sói đỏ 	780	3660
+156	Mặt nạ - Hoa Nam Sơn tặc ất 	466	2187
+157	Mặt nạ - Đông Bắc Sơn tặc Giáp 	466	2187
+158	Mặt nạ - Đông Bắc Sơn tặc ất 	466	2187
+159	Mặt nạ - Hoa Bắc Sơn tặc Giáp 	466	2187
+160	Mặt nạ - Hoa Bắc Sơn tặc ất 	466	2187
+161	Mặt nạ - Trung Nguyên Sơn tặc Giáp 	466	2187
+162	Mặt nạ - Trung Nguyên Sơn tặc ất 	466	2187
+8	Mặt nạ - Sói tuyết 	780	3660
+9	Mặt nạ - Hồ Ly 	780	3660
+10	Mặt nạ - Hồng Hồ 	780	3660
+163	Mặt nạ - Sơn tặc Giáp 	466	2187
+164	Mặt nạ - Sơn tặc ất 	466	2187
+165	Mặt nạ - Sơn tặc Bính 	466	2187
+166	Mặt nạ - Sơn tặc Đinh 	466	2187
+167	Mặt nạ - Sơn tặc Mậu 	466	2187
+168	Mặt nạ - Sơn tặc Kỷ 	466	2187
+169	Mặt nạ - Sơn tặc Canh 	466	2187
+11	Mặt nạ - Heo rừng 	780	3660
+15	Mặt nạ - Gấu nâu	780	3660
+16	Mặt nạ - Gấu đen	780	3660
+176	Mặt nạ - Quái thú 	933	4375
+190	Mặt nạ - Mộc nhân	933	4375
+191	Mặt nạ - Đồng nhân	933	4375
+192	Mặt nạ - Nữ thích khách	933	4375
+193	Mặt nạ - Diệu Như 	933	4375
+470	Mặt nạ - Diệu ẩn 	933	4375
+471	Mặt nạ - Diệp Băng Hân	933	4375
+18	Mặt nạ - Dương Tử Ngạc 	780	3660
+19	Mặt nạ - Thằn lằn đỏ 	780	3660
+21	Mặt nạ - Rắn xanh 	780	3660
+473	Mặt nạ - Tần ỷ Phong	933	4375
+474	Mặt nạ - Tạ Vân La	933	4375
+476	Mặt nạ - Thanh Liên Tử 	933	4375
+478	Mặt nạ - Đồng Tịch Nhan	933	4375
+480	Mặt nạ - Ngụy Liễu Ông	933	4375
+411	Mặt nạ - Hòa Thượng chiến đấu	933	4375
+483	Mặt nạ - La Khuông Sinh	933	4375
+22	Mặt nạ - Kim Hoàn Mãng Xà 	780	3660
+23	Mặt nạ - Xích Luyện Mãng Xà 	780	3660
+32	Mặt nạ - Xá Lị 	780	3660
+485	Mặt nạ - Đường Cừu	933	4375
+486	Mặt nạ - Đường Nhàn 	933	4375
+487	Mặt nạ - Đường Vân	933	4375
+488	Mặt nạ - Đường Dã 	933	4375
+491	Mặt nạ - Hạ Thành	933	4375
+492	Mặt nạ - Hắc Diện Lang Quân	933	4375
+493	Mặt nạ - Đồ Dị 	933	4375
+33	Mặt nạ - Hoán Hùng 	780	3660
+34	Mặt nạ - Linh Miêu 	780	3660
+35	Mặt nạ - Tàng Vực Hầu 	780	3660
+412	Mặt nạ - Ni cô chiến đấu	933	4375
+49	Mặt nạ - Kim Quốc Quan viên	933	4375
+1042	Mặt nạ - Long Bát	933	4375
+501	Mặt nạ - Liệu Kỳ 	933	4375
+502	Mặt nạ - Phụng Hấp Như 	933	4375
+680	Mặt nạ - Từ Tự Lực 	933	4375
+505	Mặt nạ - Kiếm Thập Tam	933	4375
+36	Mặt nạ - Khỉ xám 	780	3660
+37	Mặt nạ - Hắc Diệp Hầu 	780	3660
+39	Mặt nạ - Sài 	780	3660
+506	Mặt nạ - Yến Cửu	933	4375
+507	Mặt nạ - Bành Liên Đức	933	4375
+508	Mặt nạ - Lưu Phi Long 	933	4375
+509	Mặt nạ - Mạc Tiểu Oanh	933	4375
+510	Mặt nạ - Đàm Tam Thoái	933	4375
+652	Mặt nạ - Nam trung niên Thần bí 	933	4375
+664	Mặt nạ - Long Ngũ 	933	4375
+40	Mặt nạ - Tuyết Quái 	780	3660
+41	Mặt nạ - Cóc	780	3660
+44	Mặt nạ - Bò cạp 	780	3660
+669	Mặt nạ - Lộ Trường Thiên 	933	4375
+670	Mặt nạ - Lục lâm	933	4375
+671	Mặt nạ - Phan Như Long 	933	4375
+673	Mặt nạ - Mông Cổ Võ sĩ 	933	4375
+674	Mặt nạ - Thủy Tặc 	933	4375
+675	Mặt nạ - Hà Hoa Đạo	933	4375
+676	Mặt nạ - Long Truy Vũ 	933	4375
+694	Mặt nạ - Liêu Định	1257	5892
+45	Mặt nạ - Nhện	780	3660
+46	Mặt nạ - Rết	780	3660
+54	Mặt nạ - Lạc Quang	571	2187
+56	Mặt nạ - Ngân Nha	571	2187
+57	Mặt nạ - Sương Đao	571	2187
+59	Mặt nạ - Lãnh Đao	571	2187
+63	Mặt nạ - Hàn Thương	571	2187
+94	Mặt nạ - Bôn Lôi	571	2187
+109	Mặt nạ - Độc Bộ 	571	2187
+113	Mặt nạ - Giáng Chùy	571	2187
+134	Mặt nạ - Xích Chưởng	571	2187
+157	Mặt nạ - Lang Bổng	571	2187
+851	Mặt nạ - Bộ Hi Trần	571	2187
+852	Mặt nạ - Kiều Đỉnh Thiên 	571	2187
+853	Mặt nạ - Điêu Dịch Đao	571	2187
+854	Mặt nạ - Tây Môn Giới	571	2187
+855	Mặt nạ - Hầu Khất Kiếm	571	2187
+856	Mặt nạ - ứng Khiếu Phong	571	2187
+857	Mặt nạ - Viên Niệm Tịch	571	2187
+858	Mặt nạ - Chữ Thiên Mẫn 	571	2187
+511	Mặt nạ - Trương Tông Chính	857	5357
+523	Mặt nạ - Liễu Thanh Thanh	857	5357
+602	Mặt nạ - Phiến Khách	857	5357
+582	Mặt nạ - Lam Y Y	1428	5892
+566	Mặt nạ - Cổ Bách	1428	5892
+562	Mặt nạ - Đạo Thanh Chân Nhân	1428	5892
+563	Mặt nạ - Gia Luật Tị Ly	1428	5892
+564	Mặt nạ - Hoàn Nhan Tuyết Y	1428	5892
+565	Mặt nạ - Đoan Mộc Duệ 	1428	5892
+567	Mặt nạ - Chung Linh Tú 	1428	5892
+568	Mặt nạ - Hà Linh Phiêu	1428	5892
+583	Mặt nạ - Mạnh Thương Lương	1428	5892
+739	Mặt nạ - Vương Tá 	1428	5892
+740	Mặt nạ - Huyền Giác Đại Sư 	1428	5892
+741	Mặt nạ - Đường Bất Nhiễm	1428	5892
+742	Mặt nạ - Bạch Doanh Doanh	1428	5892
+743	Mặt nạ - Thanh Tuyệt Sư Thái	1428	5892
+744	Mặt nạ - Yên Hiểu Trái	1428	5892
+745	Mặt nạ - Hà Nhân Ngã 	1428	5892
+746	Mặt nạ - Đơn Tư Nam	1428	5892
+747	Mặt nạ - Tuyền Cơ Tử 	1428	5892
+748	Mặt nạ - Hàn Mông	1428	5892
+1138	Mặt nạ - Hạ Thành	1428	5892
+1139	Mặt nạ - Tô Từ Hinh	1428	5892
+1140	Mặt nạ - Đường Thiên Tâm	1428	5892
+1061	Mặt nạ - Thành Niên Lôi Kiếm	1428	5892
+1062	Mặt nạ - Thành Niên Tiếu Sương	1428	5892
+1063	Mặt nạ - Thành Niên Hỏa Nhận	1428	5892
+1064	Mặt nạ - Thành Niên Hải Đường	1428	5892
+1065	Mặt nạ - Thành Niên Kim Phong	1428	5892
+1043	Mặt nạ - Thanh Niên Lôi Kiếm	1428	5892
+1044	Mặt nạ - Thanh Niên Tiếu Sương	1428	5892
+1045	Mặt nạ - Thanh Niên Hỏa Nhận	1428	5892
+1046	Mặt nạ - Thanh Niên Hải Đường	1428	5892
+1047	Mặt nạ - Thanh Niên Kim Phong	1428	5892
+1056	Mặt nạ - Thiếu Niên Lôi Kiếm	1714	7142
+1057	Mặt nạ - Thiếu Niên Tiếu Sương	1714	7142
+1058	Mặt nạ - Thiếu Niên Hỏa Nhận	1714	7142
+1059	Mặt nạ - Thiếu Niên Hải Đường	1714	7142
+1060	Mặt nạ - Thiếu Niên Kim Phong	1714	7142
+4	Mặt nạ - Tuyết Báo	1142	3660
+7	Mặt nạ - Thanh lang	1142	3660
+12	Mặt nạ - Nhím	1142	3660
+17	Mặt nạ -Trâu rừng	1142	3660
+20	Mặt nạ - Nhãn Kính Mãng xà 	1142	3660
+31	Mặt nạ - Kim Miêu	1142	3660
+38	Mặt nạ - Kim Tơ Hầu	1142	3660
+42	Mặt nạ - Hươu đốm	1142	3660
+43	Mặt nạ - Heo trắng	1142	3660
+623	Mặt nạ - Ông Già Nôel (đỏ) 	2000	7142
+624	Mặt nạ - Thiên Sứ Giáng Sinh (đỏ) 	2000	7142
+726	Mặt nạ - Đầu ông địa	1714	7142
+727	Mặt nạ - Nam Sư 	1714	7142
+728	Mặt nạ - Bắc Sư 	1714	7142
+729	Mặt nạ - Long Châu	1714	7142
+730	Mặt nạ - Đầu Rồng	1714	7142
+731	Mặt nạ - Thân Rồng	1714	7142
+732	Mặt nạ - Đuôi Rồng	1714	7142
+1122	Mặt nạ - Tân Niên Hiệp Khách	2000	7142
+1123	Mặt nạ - Tân Niên Hiệp Nữ 	2000	7142
+1124	Mặt nạ - Thỏ trắng	2000	7142
+1125	Mặt nạ - Tuần Lộc	2000	7142
+1126	Mặt nạ - Tinh Linh (xanh) 	2000	7142
+1127	Mặt nạ - Tinh Linh (tím) 	2000	7142
+1128	Mặt nạ - Tinh Linh (đỏ) 	2000	7142
+1129	Mặt nạ - Tinh Linh (vàng) 	2000	7142
+1130	Mặt nạ - Ông Già Nôel (xanh) 	2000	7142
+1131	Mặt nạ - Ông Già Nôel (Hồng phấn) 	2000	7142
+1132	Mặt nạ - Ông Già Nôel (trắng) 	2000	7142
+1133	Mặt nạ - Ông Già Nôel (vàng) 	2000	7142
+1134	Mặt nạ - Thiên Sứ Giáng Sinh (xanh) 	2000	7142
+1135	Mặt nạ - Thiên Sứ Giáng Sinh (Hồng phấn) 	2000	7142
+1136	Mặt nạ - Thiên Sứ Giáng Sinh (trắng) 	2000	7142
+1137	Mặt nạ - Thiên Sứ Giáng Sinh (vàng) 	2000	7142
+1141	Mặt nạ - Niên Thú 	2000	7142

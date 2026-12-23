@@ -1,0 +1,492 @@
+﻿NAME	GENRE	INDEX	VALUE
+Mộng Long Chính Hồng Tăng Mão	0	1	100000
+Mộng Long Kim Ti Chính Hồng Cà Sa	0	2	700000000
+Mộng Long Huyền Ti Phát đái	0	3	300000
+Mộng Long Phật Pháp Huyền Bội	0	4	400000
+Mộng Long Tử Kim Bát NhãGiới	0	5	2400000000
+Phục Ma Tử Kim Côn	0	6	800000000
+Phục Ma Vô Lượng Kim Cương Uyển	0	7	2400000000
+Phục Ma Ô Kim Nhuyễn Điều	0	8	1000000000
+Phục Ma Phật Tâm Nhuyễn Khấu	0	9	900000
+Phục Ma Phổ Độ Tăng hài	0	10	1000000
+Tứ Không Giáng Ma Giới đao	0	11	2400000000
+Tứ Không Đạt Ma Tăng Hài	0	12	2400000000
+Tứ Không Hộ pháp Yêu đái	0	13	1800000000
+Tứ Không Nhuyễn Bì Hộ Uyển	0	14	1800000000
+Tứ Không Giới Luật Pháp giới	0	15	150000
+Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy	0	16	6000000000
+Hám Thiên Vũ Thần Tương Kim Giáp	0	17	2400000000
+Hám Thiên Uy Vũ Thúc yêu đái	0	18	2400000000
+Hám Thiên Hổ đầu Khẩn Thúc Uyển	0	19	190000
+Hám Thiên Thừa Long Chiến Ngoa	0	20	200000
+Kế Nghiệp Bôn Lôi Toàn Long thương	0	21	6000000000
+Kế Nghiệp Huyền Vũ Hoàng Kim Khải	0	22	1500000000
+Kế Nghiệp Bạch Hổ Vô Song khấu	0	23	230000
+Kế Nghiệp HỏaVân Kỳ Lân Thủ 	0	24	240000
+Kế Nghiệp Chu Tước Lăng Vân Ngoa	0	25	2400000000
+Ngự Long Lượng Ngân Bảo đao	0	26	1500000000
+Ngự Long Chiến Thần Phi Quải giáp	0	27	1800000000
+Ngự Long Thiên Môn Thúc Yêu hoàn	0	28	1500000000
+Ngự Long Tấn Phong Phát Cơ	0	29	2400000000
+Ngự Long Tuyệt Mệnh Chỉ hoàn	0	30	300000
+Vô Gian ỷ Thiên Kiếm	0	31	2000000000
+Vô Gian Thanh Phong Nhuyễn Kịch	0	32	2400000000
+Vô Gian Phất Vân Ti đái	0	33	1500000000
+Vô Gian Cầm Vận Hộ Uyển	0	34	1500000000
+Vô Gian Bạch Ngọc Bàn Chỉ 	0	35	350000
+Vô Ma Ma Ni quán	0	36	1500000000
+Vô Yểm Thu Thủy Lưu Quang Đái	0	37	2400000000
+Vô Ma Băng Tinh Chỉ Hoàn	0	38	380000
+Vô Ma Tẩy Tượng Ngọc Khấu 	0	39	700000000
+Vô Ma Hồng Truy Nhuyễn Tháp hài	0	40	1000000000
+Vô Trần Ngọc Nữ Tố Tâm quán	0	41	410000
+Vô Trần Thanh Tâm Hướng Thiện Châu	0	42	800000000
+Vô Trần Từ Bi Ngọc Ban Chỉ 	0	43	430000
+Vô Trần Tịnh ảnh Lưu Tô	0	44	2400000000
+Vô Trần Phật Quang Chỉ Hoàn	0	45	1200000000
+Tê Hoàng Phụng Nghi đao	0	46	2400000000
+Thê Hoàng Huệ Tâm Trường Sinh Khấu	0	47	2400000000
+Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái	0	48	1500000000
+Tê Hoàng Băng Tung Cẩm uyển	0	49	1500000000
+Tê Hoàng Thúy Ngọc Chỉ Hoàn	0	50	500000
+Bích Hải Uyên Ương Liên Hoàn đao	0	51	800000000
+Bích Hải Hoàn Châu Tuyên Thanh Cân	0	52	2400000000
+Bích Hải Hồng Linh Kim Ti đái	0	53	800000000
+Bích Hải Hồng Lăng Ba	0	54	500000000
+Bích Hải Khiên Tế Chỉ hoàn	0	55	550000
+U Lung Kim Xà Phát đái	0	56	600000000
+U Lung Xích Hạt Chỉ Hoàn	0	57	2400000000
+U Lung Thanh Ngô Triền yêu	0	58	1200000000
+U Lung Ngân Thềm Hộ Uyển	0	59	590000
+U Lung Mặc Thù Nhuyễn Lý 	0	60	400000000
+Minh ảo Tà Sát Độc Nhận	0	61	1500000000
+Minh ảo U Độc ám Y	0	62	620000
+Minh ảo Độc Yết Chỉ Hoàn	0	63	630000
+Minh ảo Hủ Cốt Hộ uyển	0	64	1500000000
+Minh Hoan Song Hoàn Xà Khấu	0	65	2400000000
+Chú Phược Phá giáp đầu hoàn	0	66	650000000
+Chú Phược Diệt Lôi Cảnh Phù 	0	67	800000000
+Chú Phược U ảo Chỉ Hoàn	0	68	680000
+Chú Phược Xuyên Tâm Độc Uyển	0	69	800000000
+Chú Phọc Thực Cốt Ngọc Bội	0	70	2400000000
+Băng Hàn Đơn Chỉ Phi Đao	0	71	1500000000
+Băng Hàn Huyền Y Thúc Giáp	0	72	800000000
+Băng Hàn Tâm Tiễn Yêu Khấu	0	73	1200000000
+Băng Hàn Huyền Thiên Băng Hỏa Bội	0	74	740000
+Băng Hàn Nguyệt ảnh Ngoa	0	75	2400000000
+Thiên Quang Hoa Vũ Mạn Thiên	0	76	1800000000
+Thiên Quang Định Tâm Ngưng Thần Phù 	0	77	1200000000
+Thiên Quang Sâm La Thúc Đái	0	78	1500000000
+Thiên Quang Địa Hành Thiên Lý Ngoa	0	79	2400000000
+Thiên Quang Thúc Thiên Phược Địa Hoàn	0	80	800000
+Sâm Hoang Phi Tinh Đoạt Hồn	0	81	1200000000
+Sâm Hoang KimTiền Liên Hoàn Giáp	0	82	2400000000
+Sâm Hoang Hồn Giảo Yêu Thúc	0	83	1200000000
+Sâm Hoang Huyền Thiết Tương Ngọc Bội	0	84	840000
+Sâm Hoang Tinh Vẫn Phi Lý 	0	85	850000
+Địa Phách Ngũ hành Liên Hoàn Quán	0	86	860000
+Địa Phách Hắc Diệm Xung Thiên Liên	0	87	800000000
+Địa Phách Tích Lịch Lôi Hỏa Giới	0	88	880000
+Địa Phách Khấu Tâm trạc	0	89	1200000000
+Địa Phách Phong Hàn Thúc Yêu.	0	90	2400000000
+Đồng Cừu Ngự Long Ngọc Bội	0	91	2400000000
+Đồng Cừu Giáng Long Cái Y	0	92	600000000
+Đồng Cừu Tiềm Long Yêu Đái	0	93	930000
+Đồng Cừu Kháng Long Hộ Uyển	0	94	1200000000
+Đồng Cừu Kiến Long Ban Chỉ 	0	95	950000
+Địch Khái Lục Ngọc Trượng	0	96	3500000000
+Địch Khái Cửu Đại Cái Y	0	97	2400000000
+Địch Khái Triền Mãng yêu đái	0	98	1800000000
+Địch Khái Cẩu Tích Bì Hộ uyển	0	99	900000000
+Địch Khái Thảo Gian Thạch giới	0	100	1000000
+Ma Sát Quỷ Cốc U Minh Thương	0	101	2000000000
+Ma Sát Tàn Dương ảnh Huyết Giáp	0	102	800000000
+Ma Sát Xích Ký Tỏa Yêu Khấu	0	103	1200000000
+Ma Sát Cử Hỏa Liêu Thiên Hoàn	0	104	2400000000
+Ma Sát Vân Long Thổ Châu giới	0	105	1050000
+Ma Hoàng Kim Giáp Khôi	0	106	500000000
+Ma Hoàng án Xuất Hổ Hạng Khuyên	0	107	800000000
+Ma Hoàng Khê Cốc Thúc yêu đái	0	108	1080000
+Ma Hoàng Huyết Y Thú Trạc	0	109	1090000
+Ma Hoàng Dung Kim Đoạn Nhật Giới	0	110	2400000000
+Ma Thị Liệt Diệm Quán Miện	0	111	1500000000
+Ma Thị Lệ Ma Phệ Tâm Đái	0	112	2400000000
+Ma Thị Nghiệp Hỏa U Minh Giới	0	113	1130000
+Ma Thị Huyết Ngọc Thất Sát Bội	0	114	1140000
+Ma Thị sơn  Hải Phi Hồng Lý 	0	115	500000000
+Lăng Nhạc Thái Cực Kiếm	0	116	1500000000
+Lăng Nhạc Vô Ngã Thúc Đái	0	117	2400000000
+Lăng Nhạc Nộ Lôi Giới	0	118	1500000000
+Lăng Nhạc Vô Cực Huyền Ngọc Bội	0	119	1500000000
+Lăng Nhạc Thiên Địa Huyền Hoàng giới	0	120	1200000
+Cập Phong Chân Vũ Kiếm	0	121	6000000000
+Cập Phong Tam Thanh Phù 	0	122	1200000000
+Cập Phong Huyền Ti Tam Đoạn cẩm	0	123	2400000000
+Cập Phong Thúy Ngọc Huyền Hoàng Uyển	0	124	2400000000
+Cập Phong Thanh Tùng Pháp giới	0	125	1250000
+Sương Tinh Thiên Niên Hàn Thiết	0	126	1500000000
+Sương Tinh Lưu Tinh Cản Nguyệt Khấu	0	127	2400000000
+Sương Tinh Thanh Phong Lũ đái	0	128	1200000000
+Sương Tinh Thiên Tinh Băng Tinh thủ 	0	129	1500000000
+Sương Tinh Phong Bạo chỉ hoàn	0	130	1300000
+Lôi Khung Hàn Tung Băng Bạch quan	0	131	1310000
+Lôi Khung Thiên Địa Hộ phù 	0	132	700000000
+Lôi Khung Phong Lôi Thanh Cẩm đái	0	133	800000000
+Lôi Khung Linh Ngọc Uẩn Lôi Uyển	0	134	2400000000
+Lôi Khung Cửu Thiên Dẫn Lôi giới	0	135	1350000
+Vụ ảo Bắc Minh Đạo quán	0	136	400000000
+Vụ Hoan Thái Uyên Chân Vũ Liên	0	137	2400000000
+Vụ ảo Thúc Tâm chỉ hoàn	0	138	1380000
+Vụ ảo Thanh ảnh Huyền Ngọc Bội	0	139	1390000
+Vụ ảo Tung Phong Tuyết ảnh ngoa	0	140	1400000
+Vô Danh Chỉ Hoàn	0	141	1410000
+Vô Danh Giới Chỉ 	0	142	1420000
+Động Sát Bạch Kim Điêu Long Giới	0	143	1430000
+Động Sát Bạch Ngọc Càn Khôn Bội	0	144	800000000
+Động Sát Bạch Kim Tú Phụng Giới	0	145	1500000000
+Động Sát Phỉ Thúy Ngọc Hạng Khuyên	0	146	1500000000
+Định Nghiệp Đầu quán	0	147	1470000
+Định Nghiệp Chiến bào	0	148	1480000
+Định Nghiệp Yêu đái	0	149	1490000
+Định Nghiệp Hộ uyển	0	150	1500000
+Định Nghiệp Chiến ngoa	0	151	1510000
+Định Nghiệp Ban chỉ 	0	152	1520000
+Định Quốc Đầu quán	0	153	1530000
+Định Quốc Chiến bào	0	154	1540000
+Định Quốc Yêu cô 	0	155	1550000
+Định Quốc Hộ uyển	0	156	1560000
+Định Quốc Chiến ngoa	0	157	1570000
+Định Quốc Ban chỉ 	0	158	1580000
+ Đồ phổ Hoàng Kim - Định Quốc Thanh Sa Trường Sam	0	159	200000000
+ Đồ phổ Hoàng Kim - Định Quốc Ô Sa Phát Quán	0	160	300000000
+ Đồ phổ Hoàng Kim - Định Quốc Xích Quyên Nhuyễn Ngoa	0	161	80000000
+ Đồ phổ Hoàng Kim - Định Quốc Tử Đằng Hộ uyển	0	162	100000000
+ Đồ phổ Hoàng Kim - Định Quốc Ngân Tàm Yêu đái	0	163	80000000
+ Đồ phổ Hoàng Kim - An Bang Băng Tinh Thạch Hạng Liên	0	164	350000000
+ Đồ phổ Hoàng Kim - An Bang Cúc Hoa Thạch Chỉ hoàn	0	165	250000000
+ Đồ phổ Hoàng Kim - An Bang Điền Hoàng Thạch Ngọc Bội	0	166	250000000
+ Đồ phổ Hoàng Kim - An Bang Kê Huyết Thạch Giới Chỉ 	0	167	250000000
+Thiên Hoàng Long Long Đài	0	168	1680000
+Thiên Hoàng Long Bạch Long Tức	0	169	1690000
+Thiên Hoàng Long Trấn Minh Liên	0	170	1700000
+Thiên Hoàng Long Cửu Hiện chỉ 	0	171	1710000
+Thiên Hoàng Long Ngọc Tiêu Diêu	0	172	1720000
+Thiên Hoàng Long Hoàng Kim Lân	0	173	1730000
+Thiên Hoàng Long Bàn Long côi	0	174	1740000
+Thiên Hoàng Long Long Khốc Thiên Lý 	0	175	1750000
+Thiên Hoàng Long Nộ Long Đồng	0	176	1760000
+Kim Phong Thanh Dương Khôi	0	177	1770000
+Kim Phong Kỳ Lân Huyết	0	178	1780000
+Kim Phong Trạc Liên Quang	0	179	1790000
+Kim Phong Công Cẩn Tam Thán	0	180	1800000
+Kim Phong Đoạt Hồn Ngọc đái	0	181	1810000
+Kim Phong Hậu Nghệ dẫn cung	0	182	1820000
+Kim Phong Lan Đình Ngọc	0	183	1830000
+Kim Phong Thiên Lý Thảo Thượng Phi	0	184	1840000
+Kim Phong Đồng Tước Xuân Thâm	0	185	1850000
+Hiệp Cốt Thiết Huyết Sam	0	186	1860000
+Hiệp Cốt Đa Tình Hoàn	0	187	1870000
+Hiệp Cốt Đan Tâm Giới	0	188	1880000
+Hiệp Cốt Tình ý Kết	0	189	1890000
+Nhu Tình Cân Quốc Nghê Thường	0	190	1900000
+Nhu Tình Thục Nữ Hạng Liên	0	191	1910000
+Nhu Tình  Phụng Nghi Giới Chỉ 	0	192	1920000
+Nhu Tình  Tuệ Tâm Ngọc Bội	0	193	1930000
+Đại Mã Hổ Trích Tinh hoàn	0	194	
+Đại Mã Hổ Đường Nghê giáp	0	195	
+Đại Mã Hổ Lục Phỉ Thúy Hộ Thân phù 	0	196	
+Đại Mã Hổ Bắc Kinh Chi Mộng	0	197	
+Đại Mã Hổ Bạch Kim yêu đái	0	198	
+Đại Mã Hổ Thiên Tàm Hộ Uyển	0	199	
+Đại Mã Hổ Ngũ Sắc Ngọc Bội	0	200	
+Đại Mã Hổ Thiên Tàm Ngoa	0	201	
+Đại Mã Hổ Nha Điển Chi Hồn	0	202	
+Đại Mã Hổ Bôn Lôi Toàn Long thương	0	203	
+Hồng ảnh Thẩm Viên Uyển	0	204	
+Hồng ảnh Kiếm Bài	0	205	
+Hồng ảnh Mục Túc	0	206	
+Hồng ảnh Tụ Chiêu	0	207	
+Tuệ Thanh	0	208	
+Duyên Quân	0	209	
+[Hoàn Mỹ] An Bang Băng Tinh Thạch Hạng Liên	0	210	
+[Hoàn Mỹ] An Bang Cúc Hoa Thạch Chỉ Hoàn	0	211	
+[Hoàn Mỹ] An Bang Điền Hoàng Thạch Ngọc Bội	0	212	
+[Hoàn Mỹ] An Bang Kê Huyết Thạch Giới Chỉ	0	213	
+Vinh Diệu Chi Y	0	214	
+Tinh Chuẩn Chi Ngoa	0	215	
+An Bang Băng Tinh Thạch Hạng Liên	0	216	
+An Bang Cúc hoa Thạch chỉ hoàn	0	217	
+An Bang Điền Hoàng thạch ngọc bội	0	218	
+An Bang Kê Huyết Thạch Giới Chỉ	0	219	
+[Định thời] Mộng Long Chính Hoàng Tăng Mão	0	220	
+[Định thời] Mộng Long Kim Ty Chính Hồng Cà Sa	0	221	
+[Định thời] Huyền Thiết Phát Đái	0	222	
+[Định thời] Phật Pháp Huyền Bội	0	223	
+[Định thời] Mộng Long Đạt Ma Tăng Hài	0	224	
+[Định thời] Phục Ma Tử Kim Côn	0	225	
+[Định thời] Phục Ma Huyền Hoàng Cà Sa	0	226	
+[Định thời] Phục Ma Ô Kim Nhuyễn Thao	0	227	
+[Định thời] Phục Ma Phật Tâm Nhuyễn Khấu	0	228	
+[Định thời] Phục Ma Phổ Độ Tăng Hài	0	229	
+[Định thời] Tứ Không Giáng Ma Giới Đao	0	230	
+[Định thời] Tứ Không Tử Kim Cà Sa	0	231	
+[Định thời] Tứ Không Hộ Pháp Yêu Đái	0	232	
+[Định thời] Tứ Không Nhuyễn Bì Hộ Uyển	0	233	
+[Định thời] Tứ Không Giới Luật Pháp Giới	0	234	
+[Định thời] Hãm Thiên Kim Hoàn Đại Nhãn Thần Chùy	0	235	
+[Định thời] Hãm Thiên Võ Thần Tương Kim Giáp	0	236	
+[Định thời] Hãm Thiên Uy Vũ Thúc Yêu Hoàn	0	237	
+[Định thời] Hãm Thiên Hổ Đầu Khẩn Thúc Uyển	0	238	
+[Định thời] Hãm Thiên Thừa Long Chiến Ngoa	0	239	
+[Định thời] Tục Nghiệp Bôn Lôi Toàn Long Thương	0	240	
+[Định thời] Tục Nghiệp Huyền Võ Hoàng Kim Khải	0	241	
+[Định thời] Tục Nghiệp Bạch Hổ Vô Song Khấu	0	242	
+[Định thời] Tục Nghiệp Hỏa Vân Kỳ Lân Thủ	0	243	
+[Định thời] Tục Nghiệp Chu Tước Lăng Vân Ngoa	0	244	
+[Định thời] Ngự Long Lượng Ngân Bảo Đao	0	245	
+[Định thời] Ngự Long Chiến Thần Qua Trụy	0	246	
+[Định thời] Ngự Long Long Thiên Môn Thúc Yêu Hoàn	0	247	
+[Định thời] Ngự Long Tấn Phong Hộ Uyển	0	248	
+[Định thời] Ngự Long Tuyệt Mệnh Chỉ Hoàn	0	249	
+[Định thời] Vô Gian ỷ Thiên Kiếm	0	250	
+[Định thời] Vô Gian Thanh Phong Tri Y	0	251	
+[Định thời] Vô Gian Phất Vân Ty Đái	0	252	
+[Định thời] Vô Gian Cầm Vận Hộ Uyển	0	253	
+[Định thời] Vô Gian Bạch Ngọc Ban Chỉ	0	254	
+[Định thời] Vô Ma Ma Ni Quán	0	255	
+[Định thời] Vô Ma Tử Khâm Cà Sa	0	256	
+[Định thời] Vô Ma Băng Tinh Chỉ Hoàn	0	257	
+[Định thời] Vô Ma Tẩy Tượng Ngọc Khấu	0	258	
+[Định thời] Vô Ma Hồng Tri Nhuyễn Tháp Hài	0	259	
+[Định thời] Vô Trần Ngọc Nữ Tố Tâm Quán	0	260	
+[Định thời] Vô Trần Thanh Tâm Hướng Thiện Châu	0	261	
+[Định thời] Vô Trần Từ Bi Ngọc Ban Chỉ	0	262	
+[Định thời] Vô Trần Phật Tâm Từ Hựu Yêu Phối	0	263	
+[Định thời] Vô Trần Phật Quang Chỉ Hoàn	0	264	
+[Định thời] Thê Hoàng Phụng Nghi Đao	0	265	
+[Định thời] Thê Hoàng Tuệ Tâm Kinh Sa Y	0	266	
+[Định thời] Thê Hoàng Phong Tuyết Bạch Vân Yêu Đái	0	267	
+[Định thời] Thê Hoàng Băng Tuy Cẩm Uyển	0	268	
+[Định thời] Thê Hoàng Thúy Ngọc Chỉ Hoàn	0	269	
+[Định thời] Bích Hải Uyên Ương Liên Hoàn Đao	0	270	
+[Định thời] Bích Hải Hoàn Châu Vũ Liên	0	271	
+[Định thời] Bích Hải Hồng Linh Kim Ty Đái	0	272	
+[Định thời] Bích Hải Hồng Linh Ba	0	273	
+[Định thời] Bích Hải Tiêm Tế Chỉ Hoàn	0	274	
+[Định thời] U Lung Kim Xà Phát Đái	0	275	
+[Định thời] U Lung Xích Hạt Bí Trang	0	276	
+[Định thời] U Lung Thanh Ngô Triền Yêu	0	277	
+[Định thời] U Lung Ngân Thiềm Hộ Thủ	0	278	
+[Định thời] U Long Mặc Thù Nhuyễn Lữ	0	279	
+[Định thời] Minh Hoan Tà Sát Độc Đao	0	280	
+[Định thời] Vụ Hoán U Cổ ám Y	0	281	
+[Định thời] Vụ Hoán Độc Hạt Chỉ Hoàn	0	282	
+[Định thời] Vụ Hoán Hủ Cốt Hộ Uyển	0	283	
+[Định thời] Vụ Hoán Song Hoàn Xà Hài	0	284	
+[Định thời] Chú Phọc Phá Giáp Đầu Hoàn	0	285	
+[Định thời] Chú Phọc Diệt Lôi Cảnh Phù	0	286	
+[Định thời] Chú Phọc U Hoan Chỉ Hoàn	0	287	
+[Định thời] Chú Phọc Xuyên Tâm Độc Uyển	0	288	
+[Định thời] Chú Phọc Băng Hỏa Thực Cốt Ngoa	0	289	
+[Định thời] Băng Hàn Đàn Chỉ Phi Đao	0	290	
+[Định thời] Băng Hàn Huyền y Thúc Giáp	0	291	
+[Định thời] Băng Hàn Tâm Tiễn Yêu Khấu	0	292	
+[Định thời] Băng Hàn Huyền Thiên Băng Hỏa Bội	0	293	
+[Định thời] Băng Hàn Nguyệt ảnh Ngoa	0	294	
+[Định thời] Thiên Quang Hoa Vũ Mạn Thiên	0	295	
+[Định thời] Thiên Ngoa Định Tâm Ngưng Thần Phù	0	296	
+[Định thời] Thiên Ngoa Sâm La Thúc Yêu	0	297	
+[Định thời] Thiên Ngoa Phong Bão Hàn Thiết Trọc	0	298	
+[Định thời] Thiên Ngoa Thúc Thiên Phọc Địa Hoàn	0	299	
+[Định thời] Sâm Hoang Phi Tinh Đoạt Hồn	0	300	
+[Định thời] Sâm Hoang Kim Tiền Liên Hoàn Giáp	0	301	
+[Định thời] Sâm Hoang Hồn Giảo Yêu Thúc	0	302	
+[Định thời] Sâm Hoang Huyền Thiết Tương Ngọc Bội	0	303	
+[Định thời] Sâm Hoang Tinh Vân Phi Lữ	0	304	
+[Định thời] Địa Phách Ngũ Hành Liên Hoàn Quán	0	305	
+[Định thời] Địa Phách Hắc Diệm Xung Thiên Liên	0	306	
+[Định thời] Địa Phách Tịch Lịch Lôi Hỏa Giới	0	307	
+[Định thời] Địa Phách Khấu Tâm Trọc	0	308	
+[Hạn chế thời gian] Địa Phách Phong Hàn Thúc Yêu	0	309	
+[Hạn chế thời gian] Đồng Cừu Ngự Long Ngọc Bội	0	310	
+[Định thời] Đồng Cứu Giáng Long Cái Y	0	311	
+[Định thời] Đồng Cừu Tiềm Long Yêu Đái	0	312	
+[Định thời] Đồng Cừu Kháng Long Hộ Thủ	0	313	
+[Định thời] Đồng Cừu Kiến Long Ban Chỉ	0	314	
+[Định thời] Địch Khái Lục Ngọc Trượng	0	315	
+[Định thời] Địch Khái Cửu Đái Cái Y	0	316	
+[Định thời] Địch Khái Phục Mãng Yêu Đái	0	317	
+[Định thời] Địch Khái Cẩu Tích Bì Hộ Uyển	0	318	
+[Định thời] Địch Khái Thảo Gian Thạch Giới	0	319	
+[Định thời] Ma Sát Quỷ Cốc U Minh Thương	0	320	
+[Định thời] Ma Sát Tàn Dương ánh Huyết Giáp	0	321	
+[Định thời] Ma Sát Xích Ký Tỏa Yêu Khấu	0	322	
+[Định thời] Ma Sát Cử Hỏa Liêu Thiên Uyển	0	323	
+[Định thời] Ma Sát Vân Long Thổ Châu Giới	0	324	
+[Định thời] Ma Hoàng Kim Giáp Khôi	0	325	
+[Định thời] Ma Hoàng án Xuất Hổ Hạng Khuyên	0	326	
+[Định thời] Ma Hoàng Khê Cốc Thúc Yêu Đái	0	327	
+[Định thời] Ma Hoàng Huyết Y Thú Trọc	0	328	
+[Định thời] Ma Hoàng Đăng Đạp Ngoa	0	329	
+[Định thời] Ma Thị Liệt Hỏa Quán Miện	0	330	
+[Định thời] Ma Thị Lịch Ma Phệ Tâm Liên	0	331	
+[Định thời] Ma Thị Nghiệp Hỏa U Minh Giới	0	332	
+[Định thời] Ma Thị Huyết Ngọc Thất Sát Bội	0	333	
+[Định thời] Ma Hoàng Sơn Hải Phi Hồng Lữ	0	334	
+[Định thời] Lăng Nhạc Thái Cực Kiếm	0	335	
+[Định thời] Lăng Nhạc Vô Ngã Đạo Bào	0	336	
+Lăng Nhạc Nộ Lôi Giới (kỳ hạn)	0	337	
+[Định thời] Lăng Nhạc Vô Cực Huyền Ngọc Bội	0	338	
+[Định thời] Lăng Nhạc Thiên Địa Huyền Hoàng Giới	0	339	
+[Định thời] Cập Phong Chân Võ Kiếm	0	340	
+[Định thời] Cập Phong Tam Thanh Phù	0	341	
+[Định thời] Cập Phong Huyền Ty Tam Đoạn Cẩm	0	342	
+[Định thời] Cập Phong Thúy Ngọc Huyền Hoàng Bội	0	343	
+[Định thời] Cập Phong Thanh Tùng Pháp Giới	0	344	
+[Định thời] Sơn Tinh Thiên Niên Hàn Thiết	0	345	
+[Định thời] Sương Tinh Ngạo Sương Đạo Bào	0	346	
+[Định thời] Sương Tinh Thanh Phong Lữ Đái	0	347	
+[Định thời] Sương Tinh Thiên Thanh Băng Tinh Thủ	0	348	
+[Định thời] Sương Tinh Phong Bạo Chỉ Hoàn	0	349	
+[Định thời] Lôi Khung Hàn Tùng Băng Bách Quán	0	350	
+[Định thời] Lôi Khung Thiên Địa Hộ Phù	0	351	
+[Định thời] Lôi Khung Phong Tuyết Thanh Cẩm Đái	0	352	
+[Định thời] Lôi Khung Linh Ngọc Uẩn Lôi	0	353	
+[Định thời] Lôi Khung Cửu Thiên Dẫn Lôi Giới	0	354	
+[Định thời] Vụ Hoán Bắc Minh Đạo Quán	0	355	
+[Định thời] Vụ Hoan Ki Ban Phù Chú	0	356	
+[Định thời] Vụ Hoan Thúc Tâm Chỉ Hoàn	0	357	
+[Định thời] Vụ Hoan Thanh ảnh Huyền Ngọc Bội	0	358	
+[Định thời] Vụ Hoan Tùng Phong Tuyết ảnh Ngoa	0	359	
+[Định thời] Động Sát Bạch Kim Điêu Long Giới	0	360	
+[Định thời] Động Sát Bạch Ngọc Càn Khôn Bội	0	361	
+[Định thời] Động Sát Bạch Kim Tú Phụng Giới	0	362	
+[Định thời] Động Sát Phỉ Thúy Ngọc Hạng Khuyên	0	363	
+[Định thời] Đại Mã Hổ Trích Tinh Hoàn	0	364	
+[Định thời] Đại Mã Hổ Đường Nghê Giáp	0	365	
+[Định thời] Đại Mã Hổ Lục Phỉ Thúy Hộ Thân Phù	0	366	
+[Định thời] Đại Mã Hổ Bắc Kinh Chi Mộng	0	367	
+[Định thời] Đại Mã Hổ Bạch Kim Yêu Đái	0	368	
+[Định thời] Đại Mã Hổ Thiên Tàm Hộ Uyển	0	369	
+[Định thời] Đại Mã Hổ Ngũ Sắc Ngọc Bội	0	370	
+[Định thời] Đại Mã Hổ Thiên Tàm Ngoa	0	371	
+[Định thời] Đại Mã Hổ Nhã Điển Chi Hồn	0	372	
+[Định thời] Đại Mã Hổ Bôn Lôi Toàn Long Thương	0	373	
+[Định thời] Hồng ảnh Trầm Viên Vãn Túy	0	374	
+[Định thời] Hồng ảnh Kiếm Qua Tây Phương	0	375	
+[Định thời] Hồng ảnh Mục Túc Tương Vong	0	376	
+[Định thời] Hồng ảnh Hồng Tụ Chiêu	0	377	
+[Định thời] Thế Túc Kim Giới	0	378	
+[Định thời] Thế Túc Ngân Giới	0	379	
+[Định thời] Định Quốc Thanh Sa Trường Sam	0	380	
+[Định thời] Định Quốc Thanh Sa Phát Quán	0	381	
+[Định thời] Định Quốc Xích Quyên Nhuyễn Ngoa	0	382	
+[Định thời] Định Quốc Tử Đằng Hộ Uyển	0	383	
+[Định thời] Định Quốc Ngân Tàm Yêu Đái	0	384	
+[Định thời] An Bang Băng Tinh Thạch Hạng Liên	0	385	
+[Định thời] An Bang Cúc Hoa Thạch Chỉ Hoàn	0	386	
+[Định thời] An Bang Điền Hoàng Thạch Ngọc Bội	0	387	
+[Định thời] An Bang Kê Huyết Thạch Giới Chỉ	0	388	
+[Liên đấu] Định Quốc Thanh sa Trường sam	0	389	
+[Liên đấu] Định Quốc Ô Sa Phát Quán	0	390	
+[Liên đấu] Định Quốc Xích Quyên Nhuyễn Ngoa	0	391	
+[Liên đấu] Định Quốc Tử Đằng Hộ Uyển	0	392	
+[Liên đấu] Định Quốc Ngân Tàm Yêu Đái	0	393	
+[Liên đấu] An Bang Băng Tinh Thạch Hạng Liên	0	394	
+[Liên đấu] An Bang Cúc hoa Thạch chỉ hoàn	0	395	
+[Liên đấu] An Bang Điền Hoàng thạch ngọc bội	0	396	
+[Liên đấu] An Bang Kê Huyết Thạch Giới Chỉ	0	397	
+Định Quốc Thanh sa Trường sam	0	398	
+Định Quốc Ô Sa Phát Quán	0	399	
+Định Quốc Xích Quyên Nhuyễn Ngoa	0	400	
+Định Quốc Tử Đằng Hộ Uyển	0	401	
+Định Quốc Ngân Tàm Yêu Đái	0	402	
+[Cực phẩm] Định Quốc Thanh Sa Trường Sam	0	403	
+[Cực phẩm] Định Quốc Thanh Sa Phát Quán	0	404	
+[Cực phẩm] Định Quốc Xích Quyên Nhuyễn Ngoa	0	405	
+[Cực phẩm] Định Quốc Tử Đằng Hộ Uyển	0	406	
+[Cực phẩm] Định Quốc Ngân Tàm Yêu Đái	0	407	
+[Cực phẩm] An Bang Băng Tinh Thạch Hạng Liên	0	408	
+[Cực phẩm] An Bang Cúc Hoa Thạch Chỉ Hoàn	0	409	
+[Cực phẩm] An Bang Điền Hoàng Thạch Ngọc Bội	0	410	
+[Cực phẩm] An Bang Kê Huyết Thạch Giới Chỉ	0	411	
+[Cực phẩm] Hiện Cốt Thiết Huyết Sam	0	412	
+[Cực phẩm] Hiện Cốt Đa Tình Hoàn	0	413	
+[Cực phẩm] Hiện Cốt Đan Tâm Giới	0	414	
+[Cực phẩm] Hiện Cốt Tình ý Kết	0	415	
+[Cực phẩm] Nhu Tình Cân Quốc Nghê Thường	0	416	
+[Cực phẩm] Nhu Tình Thục Nữ Hạng Liên	0	417	
+[Cực phẩm] Nhu Tình Phụng Nghi Giới Chỉ	0	418	
+[Cực phẩm] Nhu Tình Tuệ Tâm Ngọc Bội	0	419	
+[Tinh Chế] Động Sát Bạch Kim Điêu Long Giới	0	420	
+[Tinh Chế] Động Sát Bạch Ngọc Càn Khôn Bội	0	421	
+[Tinh Chế] Động Sát Bạch Kim Tú Phụng Giới	0	422	
+[Tinh Chế] Động Sát Phỉ Thúy Ngọc Hạng Khuyên	0	423	
+[Hoàn Mỹ] Cực Phẩm An Bang Băng Tinh Thạch Hạng Liên	0	424	
+[Hoàn Mỹ] Cực Phẩm An Bang Cúc Hoa Thạch Chỉ Hoàn	0	425	
+[Hoàn Mỹ] Cực Phẩm An Bang Điền Hoàng Thạch Ngọc Bội	0	426	
+[Hoàn Mỹ] Cực Phẩm An Bang Kê Huyết Thạch Giới Chỉ	0	427	
+Càn Khôn Giới Chỉ	0	428	
+[Định thời] Thế Túc Toàn Giới	0	429	
+[Phỏng chế] Hồng ảnh Trầm Viên Vãn Túy	0	430	
+[Phỏng chế] Hồng ảnh Kiếm Qua Tây Phương	0	431	
+[Phỏng chế] Hồng ảnh Mục Túc Tương Vong	0	432	
+[Phỏng chế] Hồng ảnh Hồng Tụ Chiêu	0	433	
+[Hoàn Mỹ] Hồng ảnh Trầm Viên Vãn Túy	0	434	
+[Hoàn Mỹ] Hồng ảnh Kiếm Qua Tây Phương	0	435	
+[Hoàn Mỹ] Hồng ảnh Mục Túc Tương Vong	0	436	
+[Hoàn Mỹ] Hồng ảnh Hồng Tụ Chiêu	0	437	
+Chấp Tử Chi Thủ	0	438	
+Dữ Tử Giai Lão	0	439	
+Minh Nguyệt Kết	0	440	
+Thiền Quyên Liên	0	441	
+Toại Nhân Xích Huyết Nguyên Vũ Giáp	0	442	2000000000
+Toại Nhân Bách Luyện Khôi	0	443	1800000000
+Toại Nhân Thất Lưu Quang Yêu Khấu	0	444	
+Toại Nhân Trục Thiên Ngoa	0	445	1500000000
+Toái Nhân Kim Lũ Nhuyễn Vi Hộ Uyển	0	446	1500000000
+Toái Nhân Đoạn Thương	0	447	
+Toái Nhân Vũ Lâm Linh	0	448	2200000000
+Toại Nhân Bát Nhã Ngọc Ban Chỉ	0	449	
+Toại Nhân Thiên Phật Ngọc Ban Chỉ	0	450	
+Toại Nhân Huyền Kim Lưu Ly Bội	0	451	
+Phục Hi Hỗn Độn Ngự Linh Y	0	452	
+Phục Hi Thê Hà Mạo	0	453	
+Phục Hi Phương Phi Ngọc Lung Yêu Hoàn	0	454	
+Phục Hi Hoan ảnh Kịch	0	455	1500000000
+Phục Hi Vô Lượng Tịch Tà Thủ	0	456	1500000000
+Phục Hi Toái Tâm	0	457	1200000000
+Phục Hi Khúc Du Xuân	0	458	1800000000
+Phục Hi Bái Tinh Giới Chỉ	0	459	
+Phục Hi Loại Nguyệt Giới Chỉ	0	460	
+Phục Hi Hổ Phách Hộ Phù	0	461	
+Nữ Oa Bích Tịch Nhuyễn Hồ Cầu	0	462	
+Nữ Oa Hồng Nhan Phát Đái	0	463	1500000000
+Nữ Oa Lục Nghệ Nghê Thường Thúc Đái	0	464	1500000000
+Nữ Oa Đạp Lãng Lữ	0	465	
+Nữ Oa Bồ Đề Tịnh Tẩm Cẩm Uyển	0	466	
+Nữ Oa Hàn Tương	0	467	2000000000
+Nữ Oa Niệm Nô Kiều	0	468	1800000000
+Nữ Oa Dật Thái Chỉ Hoàn	0	469	
+Nữ Oa Tiêu Tương Chỉ Hoàn	0	470	
+Nữ Oa ám Hương Thu Thủy Kết	0	471	
+Chúc Dung Liệt Diệm Nộ Phong Trang	0	472	1800000000
+Chúc Dung Phần Dương Quán	0	473	
+Chúc Dung Thiên Viêm Lưu Yên Cẩm Đái	0	474	
+Chúc Dung Tuyệt Trần Ngoa	0	475	
+Chúc Dung Kinh Chích Bất Diệt Trảo	0	476	1500000000
+Chúc Dung Phá Nhật	0	477	1500000000
+Chúc Dung Túy Thái Bình	0	478	1800000000
+Chúc Dung Bách Liệt Ban Chỉ	0	479	
+Chúc Dung Thiên Đoàn Ban Chỉ	0	480	
+Chúc Dung Tam Tiên Trấn Tây Phù	0	481	
+Thần Nông Tiêu Dương Địa Hoàng Y	0	482	2000000000
+Thần Nông Nộ Lôi Đầu Hoàn	0	483	1500000000
+Thần Nông Mặc Lân Triền Yêu	0	484	
+Thần Nông Ngự Phong Lữ	0	485	1800000000
+Thần Nông Thương Mãng Cổn Long Uyển	0	486	
+Thần Nông Trảm Nhạc	0	487	1200000000
+Thần Nông Thiên Tịnh Sa	0	488	2200000000
+Thần Nông Nhiếp Hồn Cát Tường Giới	0	489	
+Thần Nông Câu Phách Như ý Giới	0	490	
+Thần Nông Âm Dương Sát Tâm Kết	0	491	

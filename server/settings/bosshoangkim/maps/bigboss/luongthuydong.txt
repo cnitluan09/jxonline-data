@@ -1,0 +1,5 @@
+﻿MAPID	POSX	POSY	MAPNAME
+181	1587	3277	Lưỡng Thuỷ Động
+181	1683	3244	Lưỡng Thuỷ Động
+181	1773	3195	Lưỡng Thuỷ Động
+181	1860	3184	Lưỡng Thuỷ Động

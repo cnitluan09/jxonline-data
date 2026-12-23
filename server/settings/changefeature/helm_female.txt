@@ -1,0 +1,30 @@
+﻿Name	Feature	Price
+Nga My 	30	50
+Thúy Yên 	31	50
+Ngũ Độc 	32	50
+Đường Môn 	33	50
+Cái Bang 	34	50
+Thiên Nhẫn 	35	50
+Võ Đang 	36	50
+Côn Lôn 	37	50
+Long Tương 	40	50
+Vũ Liệt 	42	50
+Hắc Thần 	38	50
+Thích Ni Mão	0	50
+Thiên Thanh Mão	1	50
+Xích ảnh phát Quán	2	50
+BìTrụ 	6	50
+Thú Cốt Trâm	7	50
+Huyền Tê Diện Tráo	8	50
+Thô Thiết Đầu Hoàn	9	50
+Kê Vĩ Thoa	10	50
+Long Huyết Đầu hoàn	11	50
+Viên Mão	12	50
+Song Phụng Triều Thiên Quán	13	50
+Long Lân Khôi	14	50
+Bố Mão	15	50
+Lưu Ly Thoa	16	50
+Thanh Tinh Thoa	17	50
+Hoàng Bố Phát Đái	18	50
+Thanh Lưu Ly Phát Xoa	19	50
+Kim Phụng Triển Sí 	20	50

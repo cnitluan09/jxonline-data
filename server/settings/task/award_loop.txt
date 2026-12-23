@@ -1,0 +1,11 @@
+﻿Name	Quality	Genre	Detail	Particular	GoodsFive	Level	Magiclevel	TaskValue
+Lệnh bài Phong Lăng Độ	0	4	489	1	0	0	0	2000000
+Đồ phổ Hoàng Kim - Định Quốc Thanh Sa Trường Sam	0	6	1	383	0	0	0	5000000
+Đồ phổ Hoàng Kim - Định Quốc Ô Sa Phát Quán	0	6	1	384	0	0	0	8000000
+Đồ phổ Hoàng Kim - Định Quốc Xích Quyên Nhuyễn Ngoa	0	6	1	385	0	0	0	5000000
+Đồ phổ Hoàng Kim - Định Quốc Tử Đằng Hộ uyển	0	6	1	386	0	0	0	5000000
+Đồ phổ Hoàng Kim - Định Quốc Ngân Tàm Yêu đái	0	6	1	387	0	0	0	5000000
+Đồ phổ Hoàng Kim - An Bang Băng Tinh Thạch Hạng Liên	0	6	1	388	0	0	0	10000000
+Đồ phổ Hoàng Kim - An Bang Cúc Hoa Thạch Chỉ hoàn	0	6	1	389	0	0	0	5000000
+Đồ phổ Hoàng Kim - An Bang Điền Hoàng Thạch Ngọc Bội	0	6	1	390	0	0	0	5000000
+Đồ phổ Hoàng Kim - An Bang Kê Huyết Thạch Giới Chỉ 	0	6	1	391	0	0	0	5000000

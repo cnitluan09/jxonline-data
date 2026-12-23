@@ -1,0 +1,33 @@
+﻿Id	WeaponType	SkillId
+1	Tay không	53
+2	đơn thủ kiếm 1	53
+3	đơn thủ kiếm 2	53
+4	đơn thủ kiếm 3	53
+5	đơn thủ đao 1	53
+6	đơn thủ đao 2	53
+7	đơn thủ đao 3	53
+8	Loại trường thương 1	1
+9	Loại trường thương 2	1
+10	Loại trường thương 3	1
+11	Loại trường côn 1	1
+12	Loại trường côn 2	1
+13	Loại trường côn 3	1
+14	Loại Song kiếm 1	53
+15	Loại Song kiếm 2	53
+16	Loại Song kiếm 3	53
+17	Loại Song chùy 1	53
+18	Loại Song chùy 2	53
+19	Loại Song chùy 3	53
+20	ám khí 	2
+21	đơn thủ kiếm 4	53
+22	đơn thủ kiếm 5	53
+23	đơn thủ đao 4	53
+24	đơn thủ đao 5	53
+25	Loại trường thương 4	1
+26	Loại trường thương 5	1
+27	Loại trường côn 4	1
+28	Loại trường côn 5	1
+29	Loại Song kiếm 4	53
+30	Loại Song kiếm 5	53
+31	Loại Song chùy 4	53
+32	Loại Song chùy 5	53

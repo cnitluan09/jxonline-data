@@ -1,0 +1,18 @@
+﻿TaskId	TaskName	MapId	MapName	MonsterName	KillCount
+1		141	Dược Vương động tầng 1	Phong Minh 	20
+2		193	Vũ Di sơn	Sói xám	20
+3		92	Thục Cương sơn	Khỉ xám	20
+4		167	Điểm Thương sơn	Xá Lị 	20
+5		122	Hoàng Hà Nguyên Đầu	Bạch Hổ 	20
+6		42	Thiên Tâm động	Lưu Lương	20
+7		182	Nghiệt Long động	Lang bổng	20
+8		38	Thiết tháp tầng 1 	Đao binh 	20
+9		166	Thiên Tầm tháp tầng 3	ảnh Côn	20
+10		196	Dương Giác động	Phi Liêm 	20
+11		123	Lão Hổ động	Khoái Thối	20
+12		9	Trường Giang Nguyên Đầu	ác Ni	20
+13		181	Lưỡng Thủy động	Sơn tặc	20
+14		202	Phù Dung động	Trường thương	20
+15		224	Sa mạc địa biểu	Xích Luyện Xà 	20
+16		322	Trường Bạch sơn Bắc	Lạc Quang	20
+17		321	Trường Bạch sơn Nam 	Sương Đao 	20

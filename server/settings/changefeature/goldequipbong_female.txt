@@ -1,0 +1,6 @@
+﻿Name	Feature	Price
+Bỗng	126	100
+Kim Cô Bổng	26	100
+Kim Cô Bổng	77	100
+Bổng Không Sáng	100	100
+Bổng Hệ Hỏa	41	100

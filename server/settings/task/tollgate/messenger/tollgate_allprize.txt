@@ -1,0 +1,89 @@
+﻿prize_Quality	prize_item	nItemGenre	nItemDetailType	nItemParticularType	nItemLevel	nItemSeries	ItemLuck	nItemMagicLevel	prize_name
+1	5	2	0	0	1	0	5	0	Mộng Long Kim Ti Chính Hồng Cà Sa
+1	5	6	0	0	1	0	5	0	Phục Ma Tử Kim Côn
+1	5	11	0	0	1	0	5	0	Tứ Không Giáng Ma Giới đao
+1	5	16	0	0	1	0	5	0	Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+1	5	21	0	0	1	0	5	0	Kế Nghiệp Bôn Lôi Toàn Long thương
+1	5	26	0	0	1	0	5	0	Ngự Long Lượng Ngân Bảo đao
+1	5	31	0	0	1	0	5	0	Vô Gian ỷ Thiên Kiếm
+1	5	39	0	0	1	0	5	0	Vô Ma Tẩy Tượng Ngọc Khấu 
+1	5	42	0	0	1	0	5	0	Vô Trần Thanh Tâm Hướng Thiện Châu
+1	5	46	0	0	1	0	5	0	Tê Hoàng Phụng Nghi đao
+1	5	51	0	0	1	0	5	0	Bích Hải Uyên Ương Liên Hoàn đao
+1	5	60	0	0	1	0	5	0	U Lung Mặc Thù Nhuyễn Lý 
+1	5	61	0	0	1	0	5	0	Minh ảo Tà Sát Độc Nhận
+1	5	67	0	0	1	0	5	0	Chú Phược Diệt Lôi Cảnh Phù 
+1	5	71	0	0	1	0	5	0	Băng Hàn Đơn Chỉ Phi Đao
+1	5	76	0	0	1	0	5	0	Thiên Quang Hoa Vũ Mạn Thiên
+1	5	81	0	0	1	0	5	0	Sâm Hoang Phi Tinh Đoạt Hồn
+1	5	87	0	0	1	0	5	0	Địa Phách Hắc Diệm Xung Thiên Liên
+1	5	92	0	0	1	0	5	0	Đồng Cừu Giáng Long Cái Y
+1	5	96	0	0	1	0	5	0	Địch Khái Lục Ngọc Trượng
+1	5	101	0	0	1	0	5	0	Ma Sát Quỷ Cốc U Minh Thương
+1	5	106	0	0	1	0	5	0	Ma Hoàng Kim Giáp Khôi
+1	5	115	0	0	1	0	5	0	Ma Thị sơn  Hải Phi Hồng Lý 
+1	5	119	0	0	1	0	5	0	Lăng Nhạc Vô Cực Huyền Ngọc Bội
+1	5	121	0	0	1	0	5	0	Cập Phong Chân Vũ Kiếm
+1	5	126	0	0	1	0	5	0	Sương Tinh Thiên Niên Hàn Thiết
+1	5	132	0	0	1	0	5	0	Lôi Khung Thiên Địa Hộ phù 
+1	5	136	0	0	1	0	5	0	Vụ ảo Bắc Minh Đạo quán
+1	5	159	0	0	1	0	5	0	Định Quốc Thanh Sa Trường Sam
+1	5	160	0	0	1	0	5	0	Định Quốc Ô Sa Phát Quán
+1	5	161	0	0	1	0	5	0	Định Quốc Xích Quyên Nhuyễn Ngoa
+1	5	162	0	0	1	0	5	0	Định Quốc Tử Đằng Hộ uyển
+1	5	163	0	0	1	0	5	0	Định Quốc Ngân Tàm Yêu đái
+1	5	164	0	0	1	0	5	0	An Bang Băng Tinh Thạch Hạng Liên
+1	5	165	0	0	1	0	5	0	An Bang Cúc Hoa Thạch Chỉ hoàn
+1	5	166	0	0	1	0	5	0	An Bang Điền Hoàng Thạch Ngọc Bội
+1	5	167	0	0	1	0	5	0	An Bang Kê Huyết Thạch Giới Chỉ 
+1	4	186	0	0	1	0	5	0	Hiệp Cốt Thiết Huyết Sam
+1	4	187	0	0	1	0	5	0	Hiệp Cốt Đa Tình Hoàn
+1	4	188	0	0	1	0	5	0	Hiệp Cốt Đan Tâm Giới
+1	4	189	0	0	1	0	5	0	Hiệp Cốt Tình ý Kết
+1	4	190	0	0	1	0	5	0	Nhu Tình Cân Quốc Nghê Thường
+1	4	191	0	0	1	0	5	0	Nhu Tình Thục Nữ Hạng Liên
+1	4	192	0	0	1	0	5	0	Nhu Tình  Phụng Nghi Giới Chỉ 
+1	4	193	0	0	1	0	5	0	Nhu Tình  Tuệ Tâm Ngọc Bội
+1	4	168	0	0	1	0	5	0	Thiên Hoàng Long Long Đài
+1	4	169	0	0	1	0	5	0	Thiên Hoàng Long Bạch Long Tức
+1	4	170	0	0	1	0	5	0	Thiên Hoàng Long Trấn Minh Liên
+1	4	171	0	0	1	0	5	0	Thiên Hoàng Long Cửu Hiện chỉ 
+1	4	172	0	0	1	0	5	0	Thiên Hoàng Long Ngọc Tiêu Diêu
+1	4	173	0	0	1	0	5	0	Thiên Hoàng Long Hoàng Kim Lân
+1	4	174	0	0	1	0	5	0	Thiên Hoàng Long Bàn Long côi
+1	4	175	0	0	1	0	5	0	Thiên Hoàng Long Long Khốc Thiên Lý 
+1	4	176	0	0	1	0	5	0	Thiên Hoàng Long Nộ Long Đồng
+1	4	177	0	0	1	0	5	0	Kim Phong Thanh Dương Khôi
+1	4	178	0	0	1	0	5	0	Kim Phong Kỳ Lân Huyết
+1	4	179	0	0	1	0	5	0	Kim Phong Trạc Liên Quang
+1	4	180	0	0	1	0	5	0	Kim Phong Công Cẩn Tam Thán
+1	4	181	0	0	1	0	5	0	Kim Phong Đoạt Hồn Ngọc đái
+1	4	182	0	0	1	0	5	0	Kim Phong Hậu Nghệ dẫn cung
+1	4	183	0	0	1	0	5	0	Kim Phong Lan Đình Ngọc
+1	4	184	0	0	1	0	5	0	Kim Phong Thiên Lý Thảo Thượng Phi
+1	4	185	0	0	1	0	5	0	Kim Phong Đồng Tước Xuân Thâm
+0	1	6	1	26	1	0	5	0	Võ Lâm Mật Tịch
+0	1	6	1	22	1	0	5	0	Tẩy Tủy Kinh
+2	2	0	8	1	10	0	5	-1	Thiên Tàm Hộ Uyển 6 thuộc tính ẩn
+2	2	0	8	1	10	1	5	-1	Thiên Tàm Hộ Uyển 6 thuộc tính ẩn
+2	2	0	8	1	10	2	5	-1	Thiên Tàm Hộ Uyển 6 thuộc tính ẩn
+2	2	0	8	1	10	3	5	-1	Thiên Tàm Hộ Uyển 6 thuộc tính ẩn
+2	2	0	8	1	10	4	5	-1	Thiên Tàm Hộ Uyển 6 thuộc tính ẩn
+2	2	0	8	0	10	0	5	-1	Long Phụng Huyết Ngọc Trạc 6 thuộc tính ẩn
+2	2	0	8	0	10	1	5	-1	Long Phụng Huyết Ngọc Trạc 6 thuộc tính ẩn
+2	2	0	8	0	10	2	5	-1	Long Phụng Huyết Ngọc Trạc 6 thuộc tính ẩn
+2	2	0	8	0	10	3	5	-1	Long Phụng Huyết Ngọc Trạc 6 thuộc tính ẩn
+2	2	0	8	0	10	4	5	-1	Long Phụng Huyết Ngọc Trạc 6 thuộc tính ẩn
+0	1	4	239	1	1	0	5	0	Tử Thủy Tinh
+0	1	4	238	1	1	0	5	0	Lam Thủy Tinh
+0	1	4	240	1	1	0	5	0	Lục Thủy Tinh
+0	1	4	353	1	1	0	5	0	Tinh Hồng Bảo Thạch
+0	3	6	1	147	6	0	5	0	Huyền Tinh Khoáng Thạch cấp 6 
+0	3	6	1	147	5	0	5	0	Huyền Tinh Khoáng Thạch cấp 5
+0	3	6	1	147	4	0	5	0	Huyền Tinh Khoáng Thạch cấp 4
+0	1	6	1	124	1	0	5	0	Phúc Duyên Lộ (Đại) 
+0	1	6	1	123	1	0	5	0	Phúc Duyên Lộ (Trung) 
+0	1	6	1	122	1	0	5	0	Phúc Duyên Lộ (Tiểu) 
+0	1	6	1	71	1	0	5	0	Tiên Thảo Lộ 
+0	1	6	1	72	1	0	5	0	Thiên sơn  Bảo Lộ 
+0	1	6	1	73	1	0	5	0	Bách Quả Lộ 

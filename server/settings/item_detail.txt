@@ -1,0 +1,215 @@
+﻿ITEM_TYPE	GENRE	DETAIL	PARTICULAR	NAME
+Chủng loại vật phẩm	Loại lớn	Phân loại	Loại nhỏ 	Tên
+PK	1	5	0	Trường Mệnh hoàn
+PK	1	5	0	Gia Bào hoàn
+PK	1	5	0	Đại Lực hoàn
+PK	1	5	0	Cao Thiểm hoàn
+PK	1	5	0	Cao Trung hoàn
+PK	1	6	0	Phi Tốc hoàn
+PK	1	6	0	Băng Phòng hoàn
+PK	1	6	0	Lôi Phòng hoàn
+PK	1	6	0	Hỏa Phòng hoàn
+PK	1	6	0	Độc Phòng hoàn
+PK	6	0	1	Trường Mệnh hoàn
+PK	6	0	2	Gia Bào hoàn
+PK	6	0	3	Đại Lực hoàn
+PK	6	0	4	Cao Thiểm hoàn
+PK	6	0	5	Cao Trung hoàn
+PK	6	0	6	Phi Tốc hoàn
+PK	6	0	7	Băng Phòng hoàn
+PK	6	0	8	Lôi Phòng hoàn
+PK	6	0	9	Hỏa Phòng hoàn
+PK	6	0	10	Độc Phòng hoàn
+PK	6	0	60	Bánh chưng Hạt dẻ 
+PK	6	0	61	Bánh chưng Thịt heo
+PK	6	0	62	Bánh chưng Thịt bò 
+PK	6	1	63	Bánh chưng Thập cẩm
+PK	6	1	73	Bách Quả Lộ 
+PK	6	1	115	Yên Hồng đan
+PK	6	1	116	Xá Lam đan
+PK	6	1	117	Nội Phổ hoàn
+PK	6	1	118	Nội Độc hoàn
+PK	6	1	119	Nội Băng hoàn
+PK	6	1	120	Nội Hỏa hoàn
+PK	6	1	121	Nội Lôi hoàn
+PK	6	1	218	Công Tốc hoàn
+PK	6	1	219	Bào Tốc hoàn
+PK	6	1	220	Phổ Phòng hoàn
+PK	6	1	221	Độc Phòng hoàn
+PK	6	1	222	Băng Phòng hoàn
+PK	6	1	223	Hỏa Phòng hoàn
+PK	6	1	224	Lôi Phòng hoàn
+PK	6	1	225	Giảm Thương hoàn
+PK	6	1	226	Giảm Hôn hoàn
+PK	6	1	227	Giảm Độc hoàn
+PK	6	1	228	Giảm Băng hoàn
+PK	6	1	229	Phổ Công hoàn
+PK	6	1	230	Độc Công hoàn
+PK	6	1	231	Băng Công hoàn
+PK	6	1	232	Hỏa Công hoàn
+PK	6	1	233	Lôi Công hoàn
+PK	6	1	234	Trường Mệnh hoàn
+PK	6	1	235	Trường Nội hoàn
+PK	6	1	885	Tín Sứ Mộc yêu bài
+PK	6	1	886	Tín Sứ Đồng yêu bài
+PK	6	1	887	Tín Sứ Ngân yêu bài
+PK	6	1	888	Tín Sứ Kim yêu bài
+PK	6	1	889	Ngự Tứ Tín Sứ yêu bài
+PK	6	1	1024	Bánh tét nhân đậu
+PK	6	1	1106	Vô Song Sát Trận
+PK	6	1	1110	Sâm tửu
+
+PKEX	6	1	2837	Hoàn Hồn Đơn
+PKEX	6	1	2831	Tiêu Diêu Tán
+PKEX	6	1	2830	Hoàn Hồn Đơn Lễ Bao
+				
+LEAGUE	6	1	2952	Kích Công Trợ Lực Hoàn
+LEAGUE	6	1	2953	Âm Dương Hoạt Huyết Đơn
+
+CITYWAR	6	1	29	Hỗn Thạch Liệt 
+CITYWAR	6	1	30	Nghiệt Long Xung Xa
+CITYWAR	6	1	31	Vân Kỳ Binh phù 
+CITYWAR	6	1	32	Ngoan Cổ Binh phù 
+
+SONGJIN	6	1	156	Chiến cổ 
+SONGJIN	6	1	157	Lệnh bài
+SONGJIN	6	1	160	Kim Chi Chiến Hồn 
+SONGJIN	6	1	161	Mộc Chi Chiến Hồn 
+SONGJIN	6	1	162	Thủy Chi Chiến Hồn 
+SONGJIN	6	1	163	Hỏa Chi Chiến Hồn 
+SONGJIN	6	1	164	Thổ Chi Chiến Hồn 
+SONGJIN	6	1	165	Kim Chi Hộ giáp  
+SONGJIN	6	1	166	Mộc Chi Hộ giáp  
+SONGJIN	6	1	167	Thủy Chi Hộ giáp  
+SONGJIN	6	1	168	Hỏa Chi Hộ giáp  
+SONGJIN	6	1	169	Thổ Chi Hộ giáp  
+SONGJIN	6	1	170	Kim Chi Lợi Nhận
+SONGJIN	6	1	171	Mộc Chi Lợi Nhận
+SONGJIN	6	1	172	Thủy Chi Lợi Nhận
+SONGJIN	6	1	173	Hỏa Chi Lợi Nhận
+SONGJIN	6	1	174	Thổ Chi Lợi Nhận
+SONGJIN	6	1	175	Hành quân đơn 
+SONGJIN	6	1	176	Tiểu hoàn đơn 
+SONGJIN	6	1	177	Ngũ Hoa Lộ 
+SONGJIN	6	1	178	Tống Kim Ngoại Phổ hoàn
+SONGJIN	6	1	179	Tống Kim Ngoại Độc hoàn
+SONGJIN	6	1	180	Tống Kim Ngoại Băng hoàn
+SONGJIN	6	1	181	Tống Kim Nội Phổ hoàn
+SONGJIN	6	1	182	Tống Kim Nội Độc hoàn
+SONGJIN	6	1	183	Tống Kim Nội Băng hoàn
+SONGJIN	6	1	184	Tống Kim Nội Hỏa hoàn
+SONGJIN	6	1	185	Tống Kim Nội Lôi hoàn
+SONGJIN	6	1	186	Tống Kim Trường Mệnh hoàn
+SONGJIN	6	1	187	Tống Kim Gia Bào hoàn
+SONGJIN	6	1	188	Tống Kim Cao Thiểm hoàn
+SONGJIN	6	1	189	Tống Kim Cao Trung hoàn
+SONGJIN	6	1	190	Tống Kim Phi Tốc hoàn
+SONGJIN	6	1	191	Tống Kim Phổ Phòng hoàn
+SONGJIN	6	1	192	Tống Kim Băng Phòng hoàn
+SONGJIN	6	1	193	Chuyên dùng cho Tống Kim Lôi phòng hoàn
+SONGJIN	6	1	194	Chuyên dùng cho Tống Kim Hỏa phòng hoàn
+SONGJIN	6	1	195	Chuyên dùng cho Tống Kim Độc phòng hoàn
+SONGJIN	6	1	207	Tật phong ngoa 
+SONGJIN	6	1	208	Tam Thanh Chi Khí 
+SONGJIN	6	1	209	Bạch Câu Hộ uyển
+SONGJIN	6	1	210	Hậu Nghệ Chi Nhãn 
+SONGJIN	6	1	211	Thần bí vật phẩm 
+SONGJIN	6	1	214	Kháng Đơn Chi Giác 
+SONGJIN	6	1	215	Càn Khôn Tạo Hóa Đan (đại) 
+SONGJIN	6	1	216	Càn Khôn Tạo Hóa Đan (trung) 
+SONGJIN	6	1	217	Càn Khôn Tạo Hóa Đan (tiểu) 
+SONGJIN	6	1	393	Xuyên Tâm Lệnh
+SONGJIN	6	1	394	Độc Thích lệnh
+SONGJIN	6	1	395	Hàn Băng lệnh
+SONGJIN	6	1	396	Địa Hỏa lệnh
+SONGJIN	6	1	397	Lôi Kích lệnh
+
+SONGJIN_SP	6	1	158	Binh Sĩ hiệu phù 
+SONGJIN_SP	6	1	212	Bồ câu 
+SONGJIN_SP	6	1	159	Cờ hiệu 
+SONGJIN_SP	6	1	1957	Hành Quân Đơn đặc biệt
+
+TRANSFER	5	0	0	Hồi Thành Phù
+TRANSFER	6	1	438	Thổ địa phù (sử dụng vô hạn) 
+TRANSFER	6	1	155	Tống Kim Chiêu thư 
+TRANSFER	6	1	1073	Hồi bang chiêu thư
+TRANSFER	6	1	1082	Hồi thành phù (nhỏ) 
+TRANSFER	6	1	1083	Hồi thành phù (lớn) 
+TRANSFER	6	1	2595	Truyền Tống Phù Thiên Trì Mật Cảnh tầng 4
+TRANSFER	6	1	1266	Thần Hành Phù
+
+MATE	6	1	18	Tâm Tâm Tương ánh phù 
+MATE	6	1	439	Tâm Tâm Tương ánh Phù (sử dụng vô hạn) 
+
+SPECIAL	6	1	402	Thần bí Đại Hồng Bao
+SPECIAL	6	1	830	Nguyệt Quang bảo
+SPECIAL	6	1	831	Võ Lâm đại hồng bao
+SPECIAL	6	1	902	Rương cũ 
+SPECIAL	6	1	910	Bao Dược hoàn 
+SPECIAL	6	1	19	Cát tường hồng bao
+SPECIAL	6	1	69	Hoàng Kim Bảo Hạp
+SPECIAL	6	1	1021	Bang Hội thần mật hồng bao
+SPECIAL	6	1	1074	Hộp lễ vật Hồng bao thần bí
+
+CHRISTMAS	6	1	978	Gia Tốc hoàn
+CHRISTMAS	6	1	979	Băng Sương Hiệu giác 
+CHRISTMAS	6	1	980	Bạo Lôi Hiệu giác
+CHRISTMAS	6	1	981	Huyễn Huân Hãm Tĩnh
+CHRISTMAS	6	1	982	Huyền Thiên Hãm Tĩnh
+CHRISTMAS	6	1	983	Sương Giáng Hãm Tĩnh
+CHRISTMAS	6	1	984	Băng Phong Hãm Tĩnh
+CHRISTMAS	6	1	985	Càn Khôn Na Di phù 
+CHRISTMAS	6	1	986	Di Hình Hoán ảnh phù 
+CHRISTMAS	6	1	987	Độn Địa phù 
+CHRISTMAS	6	1	988	Kinh nghiệm phù (cao cấp) 
+CHRISTMAS	6	1	989	Kinh nghiệm phù 
+CHRISTMAS	6	1	990	Lôi Tốc hoàn
+CHRISTMAS	6	1	991	Thiên Lôi Ngọc
+CHRISTMAS	6	1	992	Huyền Băng Ngọc
+CHRISTMAS	6	1	993	Lôi Thần Ngọc
+CHRISTMAS	6	1	994	Hàn Phong Ngọc
+CHRISTMAS	6	1	1009	Ma Túy Hiệu giác
+CHRISTMAS	6	1	1010	Cấp Đông Hiệu giác
+
+CALLNPC	6	1	1005	Hạt May mắn 
+CALLNPC	6	1	1006	Hạt Hoa Hồng  
+CALLNPC	6	1	1007	Hạt Thủy Tinh
+CALLNPC	6	1	1008	Hạt Hoàng Kim
+CALLNPC	6	1	1022	Boss Triệu Hoán Phù 
+CALLNPC	6	1	1081	Lệnh bài chiêu hoán
+CALLNPC	6	1	1085	Mộc nhân
+CALLNPC	6	1	1107	Hoàng Kim Lệnh
+CALLNPC	6	1	400	Sát thủ giản
+CALLNPC	6	1	1337	Nữ Nhi Hồng
+
+SPRING	6	1	1035	Bạo Lôi Cổ 
+SPRING	6	1	1036	Băng Sương Cổ 
+SPRING	6	1	1037	Địa Phách Cổ 
+SPRING	6	1	1038	Hỗn Thuần Cổ 
+SPRING	6	1	1039	Kim Thiền Cổ 
+SPRING	6	1	1040	Lôi Thần Cổ 
+SPRING	6	1	1041	Lôi Tốc Cổ 
+SPRING	6	1	1042	Ma Tỳ Cổ 
+SPRING	6	1	1043	Mê Hoặc Cổ 
+SPRING	6	1	1044	Thiên Lôi Cổ 
+SPRING	6	1	1045	Huyền Băng Cổ 
+SPRING	6	1	1046	Pháo
+SPRING	6	1	1047	Pháo Trung Thiên
+SPRING	6	1	1048	chuột
+SPRING	6	1	1050	Lễ vật để lại
+
+DUANWUJIE	6	1	1086	Bảo rương
+YAOXIANG	6	1	1781	Cẩm nang thay đổi trời đất
+YAOXIANG	6	1	2527	Hồi thiên tái tạo lễ bao
+YAOXIANG	6	1	1956	<<未翻译>>
+YAOXIANG	6	1	2387	Truường Hiệu Ngọc Lộ Hoàn ( tiểu )
+YAOXIANG	6	1	2388	Truường Hiệu Ngọc Lộ Hoàn ( trung )
+YAOXIANG	6	1	2389	Truường Hiệu Ngọc Lộ Hoàn ( đại )
+YAOXIANG	6	1	2564	Ngũ Hoa Ngọc Lộ cẩm nang
+YAOXIANG	6	1	1333	Cẩm Nang Ngũ Hoa Ngọc Lộ đặc biệt
+YAOXIANG	6	1	1379	Cẩm nang cửu chuyển hoàn hồn đan đặc hiệu
+YAOXIANG	6	1	1391	Tục Cân Tiếp Mạch Tán Cẩm Nang
+
+EXPBONUS	6	1	71	Tiên Thảo Lộ 
+EXPBONUS	6	1	126	Bánh Trung thu
+EXPBONUS	6	1	1181	Tiên Thảo Lộ đặc biệt

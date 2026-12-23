@@ -1,0 +1,15 @@
+﻿TableId	AwardName	LuaBuff	Count	Rate	AwardId	ActivityId	News
+72	Thương Lang Lệnh	{tbProp={6,1,2352,1,0,0},}	1	2	642	17	
+72	Vân Lộc Lệnh	{tbProp={6,1,2353,1,0,0},}	1	1	643	17	
+72	Tiên Thảo Lộ 	{tbProp={6,1,71,1,0,0},}	1	30	644	17	
+72	kinh nghiệm 	return {nExp=1}	1500000	35	645	17	
+72	kinh nghiệm 	return {nExp=1}	3000000	25	646	17	
+72	kinh nghiệm 	return {nExp=1}	5000000	3	647	17	
+72	Độc phòng hoàn lễ bao	{tbProp={6,1,2524,1,0,0},}	1	0.5	648	17	
+72	Gia tốc hoàn lễ bao	{tbProp={6,1,2516,1,0,0},}	1	0.5	649	17	
+72	Cao trung hoàn lễ bao	{tbProp={6,1,2519,1,0,0},}	1	0.5	650	17	
+72	Trường mệnh hoàn lễ bao	{tbProp={6,1,2515,1,0,0},}	1	0.5	651	17	
+72	Lôi phòng hoàn lễ bao	{tbProp={6,1,2522,1,0,0},}	1	0.5	652	17	
+72	Hỏa phòng hoàn lễ bao	{tbProp={6,1,2523,1,0,0},}	1	0.5	653	17	
+72	Băng phòng hoàn lễ bao	{tbProp={6,1,2521,1,0,0},}	1	0.5	654	17	
+72	Cao thiểm hoàn lễ bao	{tbProp={6,1,2518,1,0,0},}	1	0.5	655	17	

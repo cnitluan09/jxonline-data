@@ -1,0 +1,24 @@
+﻿TableId	AwardName	LuaBuff	Count	Rate	AwardId	ActivityId	News
+80	Phi Tốc hoàn	{tbProp={6,0,6,1,0,0},}	1	2	745	18	
+80	Đại Lực hoàn	{tbProp={6,0,3,1,0,0},}	1	3	746	18	
+80	Tiên Thảo Lộ đặc biệt	{tbProp={6,1,1181,1,0,0},}	1	4	747	18	
+80	Thiết La Hán	{tbProp={6,1,23,1,0,0},}	1	3	748	18	
+80	Khiêu chiến Lễ bao	{tbProp={6,1,2006,1,0,0},}	1	10.14	749	18	
+80	Đại Mã Hổ Bắc Kinh Chi Mộng	{tbProp={0,197},nQuality=1,}	1	0.03	750	18	
+80	Đại Mã Hổ Nha Điển Chi Hồn	{tbProp={0,202},nQuality=1,}	1	0.03	751	18	
+80	Thần bí khoáng thạch	{tbProp={6,1,398,1,0,0},}	1	0.3	752	18	
+80	Huyền tinh khoáng thạch cấp 6	{tbProp={6,1,147,6,0,0},}	1	3	753	18	
+80	Huyền tinh khoáng thạch cấp 7	{tbProp={6,1,147,7,0,0},}	1	2	754	18	
+80	Huyền tinh khoáng thạch cấp 8	{tbProp={6,1,147,8,0,0},}	1	1	755	18	
+80	Phú Quý Cẩm Hạp	{tbProp={6,1,2402,1,0,0},nExpiredTime=20100823,}	1	5	756	18	
+80	Thần Hành Toái Phiến	{tbProp={6,1,2410,1,0,0},nExpiredTime=20100823,}	1	15	757	18	
+80	Ngũ Hành Kỳ Thạch	{tbProp={6,1,2125,1,0,0},}	1	31.5	758	18	
+80	Thần Nông Chân Đơn	{tbProp={6,1,2113,1,0,0},}	1	1	759	18	
+80	Nến Bát trân phúc nguyệt	{tbProp={6,1,1817,1,0,0},}	1	5	760	18	
+80	Thành Đô Huyết Chiến Lệnh	{tbProp={6,1,2411,1,0,0},nExpiredTime=20100823,}	1	2	761	18	
+80	Đại Lý Huyết Chiến Lệnh	{tbProp={6,1,2412,1,0,0},nExpiredTime=20100823,}	1	2	762	18	
+80	Phượng Tường Huyết Chiến Lệnh	{tbProp={6,1,2413,1,0,0},nExpiredTime=20100823,}	1	2	763	18	
+80	Tương Dương Huyết Chiến Lệnh	{tbProp={6,1,2414,1,0,0},nExpiredTime=20100823,}	1	2	764	18	
+80	Biện Kinh Huyết Chiến Lệnh	{tbProp={6,1,2415,1,0,0},nExpiredTime=20100823,}	1	2	765	18	
+80	Lâm An Huyết Chiến Lệnh	{tbProp={6,1,2416,1,0,0},nExpiredTime=20100823,}	1	2	766	18	
+80	Dương Châu Huyết Chiến Lệnh	{tbProp={6,1,2417,1,0,0},nExpiredTime=20100823,}	1	2	767	18	

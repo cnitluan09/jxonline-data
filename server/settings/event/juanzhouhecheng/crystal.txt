@@ -1,0 +1,20 @@
+﻿mID	Worth	ItemID	ItemName
+	1000	468	Hồng Phiến Băng Tinh
+	1000	469	Hoàng Phiến Băng Tinh
+	1000	470	Lam Phiến Băng Tinh
+	1000	471	Tử  Phiến Băng Tinh
+	1000	472	Lục Phiến Băng Tinh
+	1000	473	Bạch Phiến Băng Tinh
+	50000	474	Hồng Phổ Băng Tinh
+	50000	475	Hoàng Phổ Băng Tinh
+	50000	476	Lam Phổ Băng Tinh
+	50000	477	Tử Phổ Băng Tinh
+	50000	478	Lục Phổ Băng Tinh
+	50000	479	Bạch Phổ Băng Tinh
+	500000	480	Hồng Hoa Băng Tinh
+	500000	481	Hoàng Hoa Băng Tinh
+	500000	482	Lam Hoa Băng Tinh
+	500000	483	Tử Hoa Băng Tinh
+	500000	484	Lục Hoa Băng Tinh
+	500000	485	Bạch Hoa Băng Tinh
+	2500000	486	Hoàn Mỹ Băng Tinh

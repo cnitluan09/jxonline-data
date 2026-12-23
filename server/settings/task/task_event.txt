@@ -1,0 +1,6 @@
+﻿EventID	EventName	EventText
+ID sự kiện	Tên sự kiện	Miêu tả sự kiện
+1	Phương thức test	áp dụng giống Phương thức test để kiểm tra
+3	Nhiệm vụ bạn đồng hành	Nhiệm vụ ngẫu nhiên do bạn đồng hành giao 
+4	Nhiệm vụ mật đồ	Nhiệm vụ do mật đồ giao
+5	Nhiệm vụ thăng cấp trang bị	Nhiệm vụ gia cố trang bị An Bang

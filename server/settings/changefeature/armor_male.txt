@@ -1,0 +1,28 @@
+﻿Name	Feature	Price
+Thiếu Lâm	54	50
+Thiên Vương	55	50
+Đường Môn	59	50
+Ngũ Độc	58	50
+Cái Bang	60	50
+Thiên Nhẫn	61	50
+Võ Đang	62	50
+Côn Lôn	63	50
+Long Tương	66	50
+Vũ Liệt	68	50
+Hắc Thần	64	50
+Sa Di phục	0	50
+Nguyện Bạch Cà Sa 	1	50
+Thất Bảo Cà Sa	2	50
+Cổn y	6	50
+Ngư Nhẫn y	7	50
+Thiên Nhẫn Mật Trang	8	50
+Thô Bố trường bào	9	50
+Ngân Tơ Bào	10	50
+Giáng Sa Bào	11	50
+Tỏa Tử giáp	12	50
+Sơn Văn Tự giáp	13	50
+Đường Nghê giáp	14	50
+Lan Bố y	15	50
+áo vải thô 	18	50
+Huyền Hoàng đoản giáp	19	50
+Tuyền Long bào	20	50

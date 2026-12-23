@@ -1,0 +1,85 @@
+﻿Name	Quality	Genre	Detail	Particular	Level	GoodsFive	LimitTime	ItemRate	IsPublic
+Name	Quality	Genre	Detail	Particular	Level	GoodsFive	LimitTime	ItemRate	IsPublic
+[Định thời] Mộng Long Kim Ty Chính Hồng Cà Sa	1	221					72	3000	1
+[Định thời] Phục Ma Tử Kim Côn	1	225					72	3000	1
+[Định thời] Tứ Không Giáng Ma Giới Đao	1	230					72	3000	1
+[Định thời] Hãm Thiên Kim Hoàn Đại Nhãn Thần Chùy	1	235					72	3000	1
+[Định thời] Tục Nghiệp Bôn Lôi Toàn Long Thương	1	240					72	3000	1
+[Định thời] Ngự Long Lượng Ngân Bảo Đao	1	245					72	3000	1
+[Định thời] Vô Gian ỷ Thiên Kiếm	1	250					72	3000	1
+[Định thời] Vô Ma Tẩy Tượng Ngọc Khấu	1	258					72	3000	1
+[Định thời] Vô Trần Thanh Tâm Hướng Thiện Châu	1	261					72	3000	1
+[Định thời] Thê Hoàng Phụng Nghi Đao	1	265					72	3000	1
+[Định thời] Bích Hải Uyên Ương Liên Hoàn Đao	1	270					72	3000	1
+[Định thời] U Long Mặc Thù Nhuyễn Lữ	1	279					72	3000	1
+[Định thời] Minh Hoan Tà Sát Độc Đao	1	280					72	3000	1
+[Định thời] Chú Phọc Diệt Lôi Cảnh Phù	1	286					72	3000	1
+[Định thời] Băng Hàn Đàn Chỉ Phi Đao	1	290					72	3000	1
+[Định thời] Thiên Quang Hoa Vũ Mạn Thiên	1	295					72	3000	1
+[Định thời] Sâm Hoang Phi Tinh Đoạt Hồn	1	300					72	3000	1
+[Định thời] Địa Phách Hắc Diệm Xung Thiên Liên	1	306					72	3000	1
+[Định thời] Đồng Cứu Giáng Long Cái Y	1	311					72	3000	1
+[Định thời] Địch Khái Lục Ngọc Trượng	1	315					72	3000	1
+[Định thời] Ma Sát Quỷ Cốc U Minh Thương	1	320					72	3000	1
+[Định thời] Ma Hoàng Kim Giáp Khôi	1	325					72	3000	1
+[Định thời] Ma Hoàng Sơn Hải Phi Hồng Lữ	1	334					72	3000	1
+[Định thời] Lăng Nhạc Vô Cực Huyền Ngọc Bội	1	338					72	3000	1
+[Định thời] Cập Phong Chân Võ Kiếm	1	340					72	3000	1
+[Định thời] Sơn Tinh Thiên Niên Hàn Thiết	1	345					72	3000	1
+[Định thời] Lôi Khung Thiên Địa Hộ Phù	1	351					72	3000	1
+[Định thời] Vụ Hoán Bắc Minh Đạo Quán	1	355					72	3000	1
+Định Quốc Thanh Sa Trường Sam	1	159						1000	1
+Định Quốc Ô Sa Phát Quán	1	160						1000	1
+Định Quốc Xích Quyên Nhuyễn Ngoa	1	161						2000	0
+Định Quốc Tử Đằng Hộ uyển	1	162						2000	0
+Định Quốc Ngân Tàm Yêu đái	1	163						2000	0
+An Bang Băng Tinh Thạch Hạng Liên	1	164						1000	1
+An Bang Cúc Hoa Thạch Chỉ hoàn	1	165						1000	1
+An Bang Điền Hoàng Thạch Ngọc Bội	1	166						1000	1
+An Bang Kê Huyết Thạch Giới Chỉ 	1	167						1000	1
+Hiệp Cốt Thiết Huyết Sam	1	186						1000	0
+Hiệp Cốt Tình ý Kết	1	189						1000	1
+Nhu Tình Cân Quốc Nghê Thường	1	190						100	1
+Nhu Tình  Tuệ Tâm Ngọc Bội	1	193						1000	0
+Thần bí khoáng thạch	0	6	1	398	1	0		1290	1
+Bí kíp võ lâm	0	6	1	26	1	0		2000	0
+Tẩy Tủy Kinh	0	6	1	22	1	0		2000	0
+Tử Thủy Tinh	0	4	239	1	1	0		40000	0
+Lam Thủy Tinh	0	4	238	1	1	0		40000	0
+Lục Thủy Tinh	0	4	240	1	1	0		40000	0
+Tinh Hồng Bảo Thạch	0	4	353	1	1	0		40000	0
+Huyền Tinh Khoáng Thạch cấp 10	0	6	1	147	10	0		10	1
+Huyền Tinh Khoáng Thạch cấp 9	0	6	1	147	9	0		100	1
+Huyền Tinh Khoáng Thạch cấp 8	0	6	1	147	8	0		1500	1
+Huyền Tinh Khoáng Thạch cấp 7	0	6	1	147	7	0		30000	0
+Hộp Đại Bạch Câu Hoàn	0	6	1	970	10	0		20000	0
+Hộp Đại Bạch Câu hoàn	0	6	1	971	10	0		20000	0
+Mặt nạ - Hạ Thành	0	0	11	260	1	0		24000	0
+Mặt nạ - Tô Từ Hinh	0	0	11	261	1	0		24000	0
+Mặt nạ - Đường Thiên Tâm	0	0	11	262	1	0		24000	0
+Mặt nạ - Tân Niên Hiệp Khách	0	0	11	244	1	0		24000	0
+Mặt nạ - Tân Niên Hiệp Nữ 	0	0	11	245	1	0		24000	0
+Mặt nạ - Tuần Lộc	0	0	11	247	1	0		24000	0
+Mặt nạ - Trương Tông Chính	0	0	11	139	1	0		24000	0
+Mặt nạ - Diệu Như 	0	0	11	140	1	0		24000	0
+Mặt nạ - Liễu Thanh Thanh	0	0	11	141	1	0		24000	0
+Mặt nạ - Phiến Khách	0	0	11	142	1	0		24000	0
+Mặt nạ - Lam Y Y	0	0	11	143	1	0		24000	0
+Mặt nạ - Cổ Bách	0	0	11	144	1	0		24000	0
+Mặt nạ - Đạo Thanh Chân Nhân	0	0	11	145	1	0		24000	0
+Mặt nạ - Gia Luật Tị Ly	0	0	11	146	1	0		24000	0
+Mặt nạ - Hoàn Nhan Tuyết Y	0	0	11	147	1	0		24000	0
+Mặt nạ - Đoan Mộc Duệ 	0	0	11	148	1	0		24000	0
+Mặt nạ - Chung Linh Tú 	0	0	11	149	1	0		24000	0
+Mặt nạ - Hà Linh Phiêu	0	0	11	150	1	0		24000	0
+Mặt nạ - Mạnh Thương Lương	0	0	11	151	1	0		24000	0
+Mặt nạ - Vương Tá 	0	0	11	208	1	0		24000	0
+Mặt nạ - Huyền Giác Đại Sư 	0	0	11	209	1	0		24000	0
+Mặt nạ - Đường Bất Nhiễm	0	0	11	210	1	0		20000	0
+Mặt nạ - Bạch Doanh Doanh	0	0	11	211	1	0		20000	0
+Mặt nạ - Thanh Tuyệt Sư Thái	0	0	11	212	1	0		20000	0
+Mặt nạ - Yên Hiểu Trái	0	0	11	213	1	0		20000	0
+Mặt nạ - Hà Nhân Ngã 	0	0	11	214	1	0		20000	0
+Mặt nạ - Đơn Tư Nam	0	0	11	215	1	0		20000	0
+Mặt nạ - Tuyền Cơ Tử 	0	0	11	216	1	0		20000	0
+Mặt nạ - Hàn Mông	0	0	11	217	1	0		20000	0

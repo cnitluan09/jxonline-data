@@ -1,0 +1,2 @@
+﻿TaskName	StartType	StartDes
+Tên nhiệm vụ 	Điều kiện ban đầu 1	Miêu tả điều kiện ban đầu 1

@@ -1,0 +1,41 @@
+﻿名称	道具种类	具体类别	详细类别	动画文件名	对应物件索引	宽度	高度	说明文字	五行属性	价格	等级	是否叠放	药品属性1	属性1数值	属性1时间(游戏循环数）	药品属性2	属性2数值	属性2时间	药品属性3	属性3数值	属性3时间	药品属性4	属性4数值	属性4时间	药品属性5	属性5数值	属性5时间
+Kim Sáng Dược(Tiểu )	1	0	0	\spr\item\medecine\obj-potion01.spr	18	1	1	Loại dược liệu trị thương thông thường, chỉ có hiệu quả cầm máu. 		50	1	0	153	10	100												
+Kim Sáng Dược(Trung)	1	0	0	\spr\item\medecine\obj-potion01.spr	18	1	1	Loại dược liệu trị thương thông thường, phục hồi vết thương, máu huyết lưu thông. 		100	2	0	153	25	100												
+Kim Sáng Dược(Đại )	1	0	0	\spr\item\medecine\obj-potion02.spr	307	1	1	Trị thương rất hiệu quả, phục hồi vết thương, máu huyết lưu thông. 		250	3	0	153	25	200												
+Hồi Thiên Đan	1	0	0	\spr\item\medecine\obj-potion02.spr	307	1	1	Thần dược trị thương, trị liệu nội ngoại xuất huyết, hàn nối xương cốt. 		500	4	0	153	50	200												
+Cửu Chuyển Hoàn Hồn Đan	1	0	0	\spr\item\medecine\obj-potion03.spr	310	1	1	Thần dược trị thương, cải tử hoàn sinh, phục hồi sinh mệnh 5000 điểm.		2000	5	0	153	500	100												
+Ngưng Thần Đan(Tiểu )	1	1	0	\spr\item\medecine\obj-potion06.spr	20	1	1	Loại bổ dược thông thường, có thể phục hồi chút ít nội lực. 		50	1	0	154	5	200												
+Ngưng Thần Đan(Trung)	1	1	0	\spr\item\medecine\obj-potion06.spr	20	1	1	Loại bổ dược thông thường, có thể hồi phục một chút nội lực. 		100	2	0	154	10	200												
+Ngưng Thần Đan(Đại )	1	1	0	\spr\item\medecine\obj-potion07.spr	309	1	1	Loại thần dược thông thường, có thể hồi phục không ít nội lực. 		250	3	0	154	20	250												
+Đại Bổ Tán 	1	1	0	\spr\item\medecine\obj-potion07.spr	309	1	1	Loại bổ dược công hiệu, có thể hồi phục rất nhiều nội lực. 		500	4	0	154	50	200												
+Thủ Ô Hoàn thần đơn	1	1	0	\spr\item\medecine\obj-potion08.spr	312	1	1	Đại bổ thần dược, có thể phục hồi nội lực 5000 điểm.		2000	5	0	154	500	100												
+Thừa Tiên Mật(Tiểu )	1	2	0	\spr\item\medecine\obj-potion11.spr	19	1	1	Phục hồi đồng thời một ít sinh mệnh và nội lực. 		80	1	0	153	10	100	154	6	100									
+Thừa Tiên Mật(Trung)	1	2	0	\spr\item\medecine\obj-potion11.spr	19	1	1	Phục hồi đồng thời sinh mệnh và nội lực. 		150	2	0	153	25	100	154	6	250									
+Thừa Tiên Mật(Đại )	1	2	0	\spr\item\medecine\obj-potion12.spr	308	1	1	Phục hồi đồng thời không ít sinh mệnh và nội lực. 		375	3	0	153	25	200	154	15	200									
+Thất Khiếu Bổ Tâm Đan	1	2	0	\spr\item\medecine\obj-potion12.spr	308	1	1	Phục hồi đồng thời cả sinh mệnh và nội lực. 		750	4	0	153	50	200	154	30	200									
+Trung Ngũ Hoa Ngọc Lộ hoàn	1	2	0	\spr\item\medecine\obj-potion13.spr	311	1	1	Một loại thần dược, phục hồi cả sinh mệnh và nội lực. 		3000	5	0	153	500	100	154	500	100									
+Tam Hoa Tán 	1	3	0	\spr\item\medecine\obj-potion16.spr	19	1	1	Bổ dược thông thường, có thể hồi phục 1000 một ít thể lực.		50	1	0	95	50	200												
+鸡腿	1	3	0	\spr\item\questkey\taskobj106.spr	41	1	1	一支鸡腿，能补充气血。		50	2	0	153	500	100												
+Bánh Trung thu biến chất	1	3	0	\spr\item\special\月饼.spr	329	1	1	Bánh Trung thu biến chất, ăn vào sẽ đau bụng.		50	3	0	153	-10	100	154	-10	100									
+Toàn Quả hoàn	1	3	0	\spr\item\medecine\obj-potion17.spr	19	1	1	Bổ dược đặc hiệu, có thể hồi phục 5000 Thể lực.		100	4	0	95	200	200												
+Toàn Quả hoàn	1	3	0	\spr\item\medecine\obj-potion17.spr	19	1	1	Bổ dược đặc hiệu, có thể hồi phục 5000 Thể lực.		100	5	0	95	200	200												
+Thanh Ngưu giải Độc Tán 	1	4	0	\spr\item\medecine\obj-potion23.spr	19	1	1	Loại thuốc giải độc thông thường, Tác dụng không cao. 		10	1	0	109	100	200												
+Hoắc Hương Chính khí hoàn	1	4	0	\spr\item\medecine\obj-potion24.spr	19	1	1	Chỉ có chút ít tác dụng giải độc		20	2	0	109	200	200												
+Tam Thuận tán	1	4	0	\spr\item\medecine\obj-potion25.spr	19	1	1	Giải độc rất tuyệt hiệu. 		50	3	0	109	400	200												
+Ngân Kiều Khứ Độc Đan	1	4	0	\spr\item\medecine\obj-potion26.spr	19	1	1	Khả năng giải độc rất hiệu quả. 		100	4	0	109	800	200												
+Long Diên Hóa Độc Đan	1	4	0	\spr\item\medecine\obj-potion27.spr	19	1	1	Giải độc rất hiệu quả		200	5	0	109	1200	200												
+Trường thọ hoàn	1	5	0	\spr\item\medecine\obj-potion15.spr	19	1	1	5分钟内，生命上限增加500点。		5	1	0	85	500	6000												
+Gia Bào hoàn	1	5	0	\spr\item\medecine\obj-potion15.spr	19	1	1	5分钟内，移动速度加快20%。		5	2	0	111	20	6000												
+Đại lực hoàn	1	5	0	\spr\item\medecine\obj-potion15.spr	19	1	1	5分钟内，物力攻击增加100点。		5	3	0	121	100	6000												
+Cao Thiểm hoàn	1	5	0	\spr\item\medecine\obj-potion15.spr	19	1	1	5分钟内，闪避率提高500点。		5	4	0	150	500	6000												
+Cao Trung hoàn	1	5	0	\spr\item\medecine\obj-potion15.spr	19	1	1	5分钟内，命中率提高500点。		5	5	0	166	500	6000												
+Phi Tốc hoàn	1	6	0	\spr\item\medecine\obj-potion15.spr	19	1	1	5分钟内，攻击速度增加50%。		5	1	0	115	50	6000												
+Phòng băng hoàn	1	6	0	\spr\item\medecine\obj-potion15.spr	19	1	1	5分钟内，冰防御提高50%。		5	2	0	105	50	6000												
+Phòng sấm hoàn	1	6	0	\spr\item\medecine\obj-potion15.spr	19	1	1	5分钟内，雷防御提高50%。		5	3	0	103	50	6000												
+Phòng Hỏa hoàn	1	6	0	\spr\item\medecine\obj-potion15.spr	19	1	1	5分钟内，火防御提高50%。		5	4	0	102	50	6000												
+Nâng cao khả năng phòng ngự độc nội trong vòng. . . phút	1	6	0	\spr\item\medecine\obj-potion15.spr	19	1	1	5分钟内，毒防御提高50%。		5	5	0	101	50	6000												
+Bánh chưng nhân táo	1	7	0	\spr\item\questkey\taskobj400.spr	366	1	1	Sau khi ăn xong, sẽ tăng theo từng giây số lượng... 1000 Huyết		100	1	0	153	500	100												
+Bánh chưng nhân táo	1	7	0	\spr\item\questkey\taskobj400.spr	366	1	1	Sau khi ăn xong, sẽ tăng theo từng giây số lượng... 1000 Huyết		100	2	0	153	500	100												
+Bánh chưng nhân táo	1	7	0	\spr\item\questkey\taskobj400.spr	366	1	1	Sau khi ăn xong, sẽ tăng theo từng giây số lượng... 1000 Huyết		100	3	0	153	500	100												
+Bánh chưng nhân táo	1	7	0	\spr\item\questkey\taskobj400.spr	366	1	1	Sau khi ăn xong, sẽ tăng theo từng giây số lượng... 1000 Huyết		100	4	0	153	500	100												
+Bánh chưng nhân táo	1	7	0	\spr\item\questkey\taskobj400.spr	366	1	1	Sau khi ăn xong, sẽ tăng theo từng giây số lượng... 1000 Huyết		100	5	0	153	500	100												

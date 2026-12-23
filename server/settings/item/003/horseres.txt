@@ -1,0 +1,192 @@
+﻿马匹编号	马匹部件编号	说明
+1	0	Dòng thứ nhất cho biết không có trang bị. Còn lại đều vô nghĩa
+2	10	Phổ thông Hoàng Mã 
+3	10	Phổ thông Hoàng Mã 
+4	10	Phổ thông Hoàng Mã 
+5	10	Phổ thông Hoàng Mã 
+6	10	Phổ thông Hoàng Mã 
+7	10	Phổ thông Hoàng Mã 
+8	10	Phổ thông Hoàng Mã 
+9	10	Phổ thông Hoàng Mã 
+10	10	Phổ thông Hoàng Mã 
+11	10	Phổ thông Hoàng Mã 
+12	6	Phổ Thông Thanh Mã 
+13	6	Phổ Thông Thanh Mã 
+14	6	Phổ Thông Thanh Mã 
+15	6	Phổ Thông Thanh Mã 
+16	6	Phổ Thông Thanh Mã 
+17	6	Phổ Thông Thanh Mã 
+18	6	Phổ Thông Thanh Mã 
+19	6	Phổ Thông Thanh Mã 
+20	6	Phổ Thông Thanh Mã 
+21	6	Phổ Thông Thanh Mã 
+22	9	Phổ Thông Bạch Mã 
+23	9	Phổ Thông Bạch Mã 
+24	9	Phổ Thông Bạch Mã 
+25	9	Phổ Thông Bạch Mã 
+26	9	Phổ Thông Bạch Mã 
+27	9	Phổ Thông Bạch Mã 
+28	9	Phổ Thông Bạch Mã 
+29	9	Phổ Thông Bạch Mã 
+30	9	Phổ Thông Bạch Mã 
+31	9	Phổ Thông Bạch Mã 
+32	5	Phổ Thông Hắc Mã 
+33	5	Phổ Thông Hắc Mã 
+34	5	Phổ Thông Hắc Mã 
+35	5	Phổ Thông Hắc Mã 
+36	5	Phổ Thông Hắc Mã 
+37	5	Phổ Thông Hắc Mã 
+38	5	Phổ Thông Hắc Mã 
+39	5	Phổ Thông Hắc Mã 
+40	5	Phổ Thông Hắc Mã 
+41	5	Phổ Thông Hắc Mã 
+42	8	Phổ Thông Hồng Mã 
+43	8	Phổ Thông Hồng Mã 
+44	8	Phổ Thông Hồng Mã 
+45	8	Phổ Thông Hồng Mã 
+46	8	Phổ Thông Hồng Mã 
+47	8	Phổ Thông Hồng Mã 
+48	8	Phổ Thông Hồng Mã 
+49	8	Phổ Thông Hồng Mã 
+50	8	Phổ Thông Hồng Mã 
+51	8	Phổ Thông Hồng Mã 
+52	7	Ô Vân Đạp Tuyết
+53	2	Xích Thố 
+54	11	Tuyệt ảnh
+55	4	Đích Lô 
+56	3	Chiếu Dạ Ngọc Sư Tử 
+57	7	Ô Vân Đạp Tuyết
+58	2	Xích Thố 
+59	11	Tuyệt ảnh
+60	4	Đích Lô 
+61	3	Chiếu Dạ Ngọc Sư Tử 
+62	12	Bôn Tiêu
+63	12	Bôn Tiêu
+64	12	Bôn Tiêu
+65	12	Bôn Tiêu
+66	12	Bôn Tiêu
+67	12	Bôn Tiêu
+68	12	Bôn Tiêu
+69	12	Bôn Tiêu
+70	12	Bôn Tiêu
+71	12	Bôn Tiêu
+72	13	Phiên Vũ 
+73	13	Phiên Vũ 
+74	13	Phiên Vũ 
+75	13	Phiên Vũ 
+76	13	Phiên Vũ 
+77	13	Phiên Vũ 
+78	13	Phiên Vũ 
+79	13	Phiên Vũ 
+80	13	Phiên Vũ 
+81	13	Phiên Vũ 
+82	14	Tuyệt thế phi mã, lông trắng như tuyết
+83	14	Tuyệt thế phi mã, lông trắng như tuyết
+84	14	Tuyệt thế phi mã, lông trắng như tuyết
+85	14	Tuyệt thế phi mã, lông trắng như tuyết
+86	14	Tuyệt thế phi mã, lông trắng như tuyết
+87	14	Tuyệt thế phi mã, lông trắng như tuyết
+88	14	Tuyệt thế phi mã, lông trắng như tuyết
+89	14	Tuyệt thế phi mã, lông trắng như tuyết
+90	14	Tuyệt thế phi mã, lông trắng như tuyết
+91	14	Tuyệt thế phi mã, lông trắng như tuyết
+92	15	Xích Long Câu, huyết hồng cao cấp
+93	15	Xích Long Câu, huyết hồng cao cấp
+94	15	Xích Long Câu, huyết hồng cao cấp
+95	15	Xích Long Câu, huyết hồng cao cấp
+96	15	Xích Long Câu, huyết hồng cao cấp
+97	15	Xích Long Câu, huyết hồng cao cấp
+98	15	Xích Long Câu, huyết hồng cao cấp
+99	15	Xích Long Câu, huyết hồng cao cấp
+100	15	Xích Long Câu, huyết hồng cao cấp
+101	15	Xích Long Câu, huyết hồng cao cấp
+102	16	Tuyệt Địa, ửu hắc cao cấp
+103	16	Tuyệt Địa, ửu hắc cao cấp
+104	16	Tuyệt Địa, ửu hắc cao cấp
+105	16	Tuyệt Địa, ửu hắc cao cấp
+106	16	Tuyệt Địa, ửu hắc cao cấp
+107	16	Tuyệt Địa, ửu hắc cao cấp
+108	16	Tuyệt Địa, ửu hắc cao cấp
+109	16	Tuyệt Địa, ửu hắc cao cấp
+110	16	Tuyệt Địa, ửu hắc cao cấp
+111	16	Tuyệt Địa, ửu hắc cao cấp
+112	17	Du Huy, huyết hồng cao cấp
+113	17	Du Huy, huyết hồng cao cấp
+114	17	Du Huy, huyết hồng cao cấp
+115	17	Du Huy, huyết hồng cao cấp
+116	17	Du Huy, huyết hồng cao cấp
+117	17	Du Huy, huyết hồng cao cấp
+118	17	Du Huy, huyết hồng cao cấp
+119	17	Du Huy, huyết hồng cao cấp
+120	17	Du Huy, huyết hồng cao cấp
+121	17	Du Huy, huyết hồng cao cấp
+122	18	Đằng Vụ, tông hoàng cao cấp
+123	18	Đằng Vụ, tông hoàng cao cấp
+124	18	Đằng Vụ, tông hoàng cao cấp
+125	18	Đằng Vụ, tông hoàng cao cấp
+126	18	Đằng Vụ, tông hoàng cao cấp
+127	18	Đằng Vụ, tông hoàng cao cấp
+128	18	Đằng Vụ, tông hoàng cao cấp
+129	18	Đằng Vụ, tông hoàng cao cấp
+130	18	Đằng Vụ, tông hoàng cao cấp
+131	18	Đằng Vụ, tông hoàng cao cấp
+132	19	Siêu Quang, tông hồng cao câp
+133	19	Siêu Quang, tông hồng cao câp
+134	19	Siêu Quang, tông hồng cao câp
+135	19	Siêu Quang, tông hồng cao câp
+136	19	Siêu Quang, tông hồng cao câp
+137	19	Siêu Quang, tông hồng cao câp
+138	19	Siêu Quang, tông hồng cao câp
+139	19	Siêu Quang, tông hồng cao câp
+140	19	Siêu Quang, tông hồng cao câp
+141	19	Siêu Quang, tông hồng cao câp
+142	20	Hổ Vương
+143	20	Hổ Vương
+144	20	Hổ Vương
+145	20	Hổ Vương
+146	20	Hổ Vương
+147	20	Hổ Vương
+148	20	Hổ Vương
+149	20	Hổ Vương
+150	20	Hổ Vương
+151	20	Hổ Vương
+152	21	Hỏa Tinh Kim Hổ Vương
+153	21	Hỏa Tinh Kim Hổ Vương
+154	21	Hỏa Tinh Kim Hổ Vương
+155	21	Hỏa Tinh Kim Hổ Vương
+156	21	Hỏa Tinh Kim Hổ Vương
+157	21	Hỏa Tinh Kim Hổ Vương
+158	21	Hỏa Tinh Kim Hổ Vương
+159	21	Hỏa Tinh Kim Hổ Vương
+160	21	Hỏa Tinh Kim Hổ Vương
+161	21	Hỏa Tinh Kim Hổ Vương
+162	22	Kim Tinh Bạch Hổ Vương
+163	22	Kim Tinh Bạch Hổ Vương
+164	22	Kim Tinh Bạch Hổ Vương
+165	22	Kim Tinh Bạch Hổ Vương
+166	22	Kim Tinh Bạch Hổ Vương
+167	22	Kim Tinh Bạch Hổ Vương
+168	22	Kim Tinh Bạch Hổ Vương
+169	22	Kim Tinh Bạch Hổ Vương
+170	22	Kim Tinh Bạch Hổ Vương
+171	22	Kim Tinh Bạch Hổ Vương
+172	23	Long Tinh Hắc Hổ Vương
+173	23	Long Tinh Hắc Hổ Vương
+174	23	Long Tinh Hắc Hổ Vương
+175	23	Long Tinh Hắc Hổ Vương
+176	23	Long Tinh Hắc Hổ Vương
+177	23	Long Tinh Hắc Hổ Vương
+178	23	Long Tinh Hắc Hổ Vương
+179	23	Long Tinh Hắc Hổ Vương
+180	23	Long Tinh Hắc Hổ Vương
+181	23	Long Tinh Hắc Hổ Vương
+182	24	Hãn Huyết Long Câu
+183	24	Hãn Huyết Long Câu
+184	24	Hãn Huyết Long Câu
+185	24	Hãn Huyết Long Câu
+186	24	Hãn Huyết Long Câu
+187	24	Hãn Huyết Long Câu
+188	24	Hãn Huyết Long Câu
+189	24	Hãn Huyết Long Câu
+190	24	Hãn Huyết Long Câu
+191	24	Hãn Huyết Long Câu

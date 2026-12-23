@@ -1,0 +1,158 @@
+﻿ParentTaskId	TaskId	MinLevel	MaxLevel	Value	Text	Title	Desc
+1001	1050	20	30	10	<color=red>Ngạo Vân Tông<color> ở Phượng Tường <color=red> (198,206)<color> cho bạn biết gần đây trên giang hồ xuất hiện một bộ Bảo giáp <color=red>Thiên Hoàng Long Khí<color>, người có bộ giáp này sẽ có sức mạnh vô thượng. Thiên Long Tự có <color=red>Si Tăng<color>, y biết được nhiều bí mật, có lẽ y biết tin tức liên quan đến Thiên Hoàng Long Khí.	Long Khí xuất hiện	Giang hồ xuất hiện một bộ Khải giáp tuyệt thế.... Thiên Hoàng Long Khí. Người đoạt được bộ giáp này sẽ có sức mạnh rất lớn. Ngạo Văn Tông bảo bạn dò thám tung tích. Ngạo Vân Tông bảo bạn điều tra tung tích Thiên Hoàng Long Khí. Thiên Hoàng Long Khí có liên quan mật thiết với cái chết của Nhạc Phi Tường quân 
+1001	1050	20	30	20	Đến Thiên Long Tự <color=red> Đại Lý<color> tìm Si Tăng<color=red> (167,176)<color> hỏi thăm tin tức của Long Khí.		
+1001	1050	20	30	30	Đối thoại với Si Tăng. Si Tăng muốn có <color=red>Thiên Tàn Địa Khuyết Đồ phổ<color> mới nói ra lai lịch của Long Khí.		
+1001	1050	20	30	40	Ra ngoài <color=red> Thiên Long Tự<color> đánh bại Tàng Bảo khách, lấy được 5 cuốn <color=red> Thiên Tàn Địa Khuyết Đồ phổ<color>.		
+1001	1050	20	30	50	Sau khi đưa 5 cuốn Thiên Tàn Địa Khuyết Đồ phổ cho Si Tăng, mới phát hiện Si Tăng là giả.		
+1001	1050	20	30	60	Hoàn thành nhiệm vụ! Bạn quay về <color=red> Phượng Tường<color> tìm Ngạo Vân Tông  <color=red> (198,206)<color>.		
+1001	1050	20	30	70	Ngạo Vân Tông nhớ ra <color=red>Tiễn Đầu<color> mấy năm trước đã từng nhắc đến Hoàng Long Khí.		
+1001	1050	20	30	80	Đến <color=red>Hoa Sơn phái<color> tìm Tiễn Đầu<color=red> (155,204)<color>, hỏi  tin tức của Long Khí.		
+1001	1050	20	30	90	Tiễn Đầu nói <color=red>Thiên Hoàng Long Khí có liên quan đến Nhạc Phi<color>. Năm xưa Nhạc Phi không phải chết tại Phong Ba Đình, Ông được các hiệp khách che giấu. Nhưng ẩn cư không lâu, lại bị <color=red>Thích khách thần bí<color> ám sát.		
+1001	1050	20	30	100	Đến <color=red>Phượng Tường<color> tìm Sầm Hùng<color=red> (192,201)<color>, may ra có thể biết chút tin tức		
+1001	1050	20	30	110	Sầm Hùng khẳng định Nhạc tướng quân có 1 bộ áo giáp thần kì, nhưng sau khi bị thích sát, áo giáp cũng không thấy tung tích. Sầm Hùng biết chính <color=red>Phan Như Long<color> là người đã ám sát Nhạc Phi.		
+1001	1050	20	30	120	Đến <color=red>Phượng Tường<color> tìm Phan Như Long <color=red> (220,190)<color>, báo thù cho Nhạc Phi tướng quân. Phan Như Long võ nghệ chỉ tầm thường, làm sao đủ sức ám sát Nhạc Nhi! Rõ ràng vẫn còn 1 âm mưu khác! Hoàn thành nhiệm vụ! 		
+1001	1050	20	30	130	Bạn đánh bại Phan Như Long, có thể quay về gặp Ngạo Vân Tông phục mệnh.		
+1001	1050	20	30	140	về <color=red> Phượng Tường<color> gặp Ngạo Vân Tông <color=red> (198,206)<color> báo tin đã đánh bại Phan Như Long.		
+1001	1050	20	30	1000	Hoàn thành nhiệm vụ! Có thể gặp Ngạo Vân Tông lãnh thưởng.		
+1001	1051	30	40	10	<color=red>Mộ Dung Bất Ky<color> đang chế tạo cho hoàng cung 1 bộ bảo giáp để chúc thọ, ông ta cần 1 viên khoáng thạch (Kim)<color=red><color>.	Tìm Khoáng thạch	Thợ rèn Mộ Dung Bất Ki thì không vui, Vân Tông thì như đang suy nghĩ xa xăm! Rốt cuộc là có chuyện gì nghiêm trọng vậy?
+1001	1051	30	40	20	Ngạo Vân Tông bảo bạn đi Thành Đô tìm Hạ Lan Chi <color=red> (385,324)<color>. Cô ta từng là đệ tử của Mộ Dung Bất Ky, trong tay có 2 loại Bảo thạch này.		
+1001	1051	30	40	30	Hạ Lan Chi bảo bạn đến Giang Tân Thôn tìm <color=red>Ngô Lão thái<color>		
+1001	1051	30	40	40	Hoàn thành nhiệm vụ! Đến Giang Tân thôn tìm <color=red><color>Ngô lão thái<color=red> (432,387)<color> hỏi thăm tung tích Bảo thạch.		
+1001	1051	30	40	50	Ngô Lão thái hình như thân mang bệnh lạ, không thể nói chuyện.		
+1001	1051	30	40	60	Bạn quyết định quay về <color=red>Phượng Tường<color> tìm Ngạo Vân Tông<color=red> (198,206)<color> thương lượng bước tiếp theo.		
+1001	1051	30	40	70	Ngạo Vân Tông cho biết năm xưa vũ khí sát hại Nhạc Phi là do Mộ Dung Bất Ky chế tạo. Bây giờ ông ta đang rất hối hận. Nhưng ông ta đang tìm bảo thạch để làm gì? Xem ra vẫn còn bí ẩn! 		
+1001	1051	30	40	80	Vân Tông nghi ngờ Ngô lão thái bị người khác cố ý hạ độc, sai bạn đến <color=red>Phục Ngưu Sơn<color>  đánh 50 con Sói xanh, lấy xương sói về làm thuốc.		
+1001	1051	30	40	90	Sau khi giết 50 con Sói xanh, về gặp Ngạo Vân Tông <color=red> (198,206)<color>.		
+1001	1051	30	40	100	Nhiệm vụ hoàn thành! Ngạo Vân Tông đưa xương sói cho <color=red>Cung A Ngưu<color> bào chế Dược tửu trị bệnh cho Ngô Lão thái		
+1001	1051	30	40	110	Đến <color=red>Tương Dương<color> tìm Cung A Ngưu<color=red> (193,199)<color>.Ông ta đang gặp rắc rối vì ác lang trên Phục Ngưu Sơn <color=red> (224,196)<color>, bạn quyết định ra tay.		
+1001	1051	30	40	120	Đến <color=red>Phục Ngưu Sơn<color=red> diệt ác lang<color=red> (223,196)<color>.		
+1001	1051	30	40	130	Quay lại <color=red>Tương Dương<color>, báo với Cung A Ngưu đã giết ác lang.		
+1001	1051	30	40	140	Cung A Ngưu đưa cho bạn Lang Cốt tửu đã bào chế xong <color=red><color>		
+1001	1051	30	40	150	Đến <color=red>Giang Tân Thôn<color> đưa thuốc cho Ngô Lão thái<color=red> (432,387)<color>.		
+1001	1051	30	40	160	Giao Lang Cốt tửu cho Ngô lão thái.		
+1001	1051	30	40	170	Ngô Lão thái cho biết: đã giúp Hạ Lan Chi giữ 2 viên <color=red>Bảo thạch thuộc tính<color>. Bạn có thể quay về tìm Ngạo Vân Tông phục mệnh.		
+1001	1051	30	40	180	Có được Bảo thạch, quay về <color=red>Phượng Tường<color> gặp Ngạo Vân Tông <color=red> (198,206)<color> phục mệnh.		
+1001	1051	30	40	1000	Nhiệm vụ hoàn thành!		
+1001	1052	40	50	10	Ngạo Vân Tông truyền dạy cho bạn một vài bí quyết võ công để hành tẩu giang hồ! Xem ra bạn thật là may mắn!	Giả nhập Lâm Uyên	Ngạo Vân Tông bảo bạn đi thi đấu võ trường 1 trận để thể hiện bản lĩnh! Đây là cơ hội để bạn lấy được niềm tin với ông ta.
+1001	1052	40	50	20	Đi <color=red>Tỷ võ trường<color> (Dương Châu/Thành Đô/Tương Dương) đấu 1 trận chứng minh bản lĩnh		
+1001	1052	40	50	30	Quay lại gặp Ngạo Vân Tông, biết được chuyện Nhạc Phi bị giết có liên quan đến tổ chức sát thủ của <color=red>Lâm Uyên Nhai<color>. Đây là một tổ chức sát thủ không màng thị phi chỉ biết tiền bạc mà thôi.		
+1001	1052	40	50	40	Nhiệm vụ hoàn thành! Ngạo Vân Tông bảo bạn đến <color=red>Dương Châu<color> tìm Hỗn Hỗn<color=red> (231,190)<color>,thông qua người này có thể thâm nhập nội bộ tổ chức Lâm Uyên Nhai.		
+1001	1052	40	50	50	Đến gặp Hỗn Hỗn <color=red> (231,190)<color>, hắn muốn biết thực lực của bạn.		
+1001	1052	40	50	60	Vào <color=red>Tỷ võ trường<color> đấu một trận chứng tỏ bản lĩnh!		
+1001	1052	40	50	70	Ra khỏi võ trường gặp Hỗn Hỗn <color=red> (231,190)<color>, hắn đánh cược với bạn bạn sẽ không tìm được<color=red>Du Sương Tân<color>, cho dù tìm được cũng không có cách nào đánh thắng hắn.		
+1001	1052	40	50	80	Nhiệm vụ hoàn thành! Trước khi đi, bạn quyết định quay lại <color=red>Phượng Tường<color> tìm Ngạo Vân Tông<color=red> (198,206)<color>.		
+1001	1052	40	50	90	Ngạo Vân Tông cho biết <color=red>Du Sương Tân<color> đang ở <color=red>Thành Đô<color>, hắn không phải là người xấu, có thể không giết hắn.		
+1001	1052	40	50	100	Đến <color=red>Thành Đô<color> tìm được Du Sương Tân<color=red> (421,304)<color>.		
+1001	1052	40	50	110	Sau một trận ác chiến, đánh bại Du Sương Tân. Bạn có thể quay về tìm Ngạo Vân Tông.		
+1001	1052	40	50	120	Về <color=red>Phượng Tường<color> gặp Ngạo Vân Tông<color=red> (198,206)<color> phục mệnh.		
+1001	1052	40	50	1000	Nhiệm vụ hoàn thành! Nhận được phần thưởng.		
+1001	1053	50	60	10	<color=red>Hỗn Hỗn<color> ở Dương Châu <color=red> (231,190)<color> cho bạn biết, trong tổ chức có người tự xưng đã hành thích Nhạc Phi, nhưng người này đã tham gia đại chiến Tống Kim. Bạn đến <color=red>Chiến trường Tống Kim<color> tìm tung tích của người này.	Sát thủ Tức Phong	Cuối cùng đã tìm được kẻ năm xưa đã hành thích Nhạc Nguyên Soái, nhưng chẳng lẽ mọi việc chỉ đơn giản như vậy ư?
+1001	1053	50	60	20	Vào Chiến trường Tống Kim đạt 200 điểm tích lũy <color=red> <color>. Xem ra hiểm nguy thật sự đang chờ bạn phía trước!		
+1001	1053	50	60	25	Về <color=red>Dương Châu<color>gặp Hỗn Hỗn<color=red> (231,190)<color> phục mệnh.		
+1001	1053	50	60	27	Nhiệm vụ hoàn thành! Hỗn Hỗn hỏi bạn một số vấn đề về Tống Kim.		
+1001	1053	50	60	30	Bạn chuẩn bị trả lời về vấn đề Tống Kim.		
+1001	1053	50	60	40	Sau khi trả lời chính xác toàn bộ vấn đề, tiếp tục đối thoại với Hỗn Hỗn.		
+1001	1053	50	60	50	Hỗn Hỗn rất thích bạn. Hắn bảo bạn thích sát<color=red>Nguyên Soái<color> của cả Tống và Kim. Thì ra hắn là kẻ đòn sóc 2 đầu.		
+1001	1053	50	60	60	Nhiệm vụ hoàn thành, Hỗn Hỗn cho bạn biết kẻ năm xưa đã chủ mưu giết Nhạc Nguyên Soái là<color=red>Tề Tức Phong?208,160)<color>.		
+1001	1053	50	60	70	Đến <color=red>Lâm An<color> tìm được sát thủ Tề Tức Phong<color=red> (208,160)<color> nhưng sao lại hạ thủ hắn quá dễ dàng. Chẳng lẽ		
+1001	1053	50	60	80	Quay lại<color=red>Phượng Tường<color> tìm Ngạo Vân Tông<color=red> (198,206)<color> xin chỉ thị.		
+1001	1053	50	60	1000	Nhiệm vụ hoàn thành! Ngạo Vân Tông nói muốn đích thân điều tra.Hoàn thành nhiệm vụ! 		
+1002	1054	20	30	10	<color=red>Lâm An<color>Liễu Nam Vân<color=red> (171,190)<color>nói: Nghe nói Ngư dân Dương Châu trong 1 đêm mưa gió bão bùng phát hiện dưới đáy biển xuất hiện cảnh tượng kỳ dị, cần phải điều tra.	Thần Binh Sạ Hiện	Dương Châu phồn hoa náo nhiệt, ban đêm bốn bề rực rỡ, thật là một nơi an bình. Nhưng... 
+1002	1054	20	30	20	Liễu Nam Vân bảo bạn đi <color=red>Dương Châu<color> tìm <color=red>Giang Nhất Tiêu<color>. Trước khi đi hãy bắt 50 con nhím ở <color=red>Tần Lăng<color>.		
+1002	1054	20	30	30	Sau khi giết Nhím, đến <color=red>Dương Châu<color> tìm Giang Nhất Tiêu<color=red> (204,192)<color> Giang Nhất Tiêu lại bảo bạn hãy đi tìm <color=red>Lạc Thanh Thu<color>, có thể biết được chút tin tức.		
+1002	1054	20	30	40	Đến <color=red>Dương Châu<color> tìm Lạc Thanh Thu<color=red> (211,195)<color>.		
+1002	1054	20	30	50	Lạc Thanh Thu không muốn giúp bạn		
+1002	1054	20	30	60	Quyết định giúp Lạc Thanh Thu giải quyết khoản nợ. Đến <color=red>Dương Châu<color> tìm bảo kê sòng bạc <color=red> (218,197)<color>.		
+1002	1054	20	30	70	Đến <color=red>Dương Châu<color> tìm bảo kê sòng bạc<color=red> (218,197)<color>. Hắn bảo nếu có thể hạ thủ Trường Thiên Bang chủ <color=red> <color>thì khỏi phải trả nợ.		
+1002	1054	20	30	80	Đến <color=red>Dương Châu<color> tìm Trường Thiên Bang chủ<color=red> (250,179)<color>.		
+1002	1054	20	30	90	Hạ thủ Lộ Trường Thiên, nhiệm vụ hoàn thành. Quay về tìm bảo kê sòng bạc.		
+1002	1054	20	30	100	Về <color=red>Dương Châu<color> tìm bảo kê sòng bạc<color=red> (218,197)<color>.		
+1002	1054	20	30	110	Nhiệm vụ hoàn thành! Lạc Thanh Thu được xóa nợ 		
+1002	1054	20	30	120	Bảo kiếm ở ngoài thành, nhưng đang bị tranh giành. Xem ra 1 trận long tranh hổ đấu là khó tránh khỏi		
+1002	1054	20	30	130	Bảo kiếm ở ngoài thành, nhưng đang bị tranh giành. Xem ra 1 trận long tranh hổ đấu là khó tránh khỏi		
+1002	1054	20	30	140	Ra <color=red>Dương Châu<color=red> thắng  3 nhân vật Võ Lâm, lấy được bảo kiếm, quay về tìm Lạc Thanh Thu<color=red> (211,195)<color>.		
+1002	1054	20	30	150	Về <color=red>Dương Châu<color> tìm Lạc Thanh Thu<color=red> (211,195)<color>. Lạc Thanh Thu thở dài, nói đấy không phải là bảo kiếm. Nhưng bạn cũng đã hoàn thành nhiệm vụ 		
+1002	1054	20	30	1000	Nhiệm vụ hoàn thành! Bạn đã chứng minh được rằng: dũng cảm mới chính là vũ khí tốt nhất.		
+1002	1055	30	40	10	<color=red>Lâm An<color>Liễu Nam Vân<color=red> (171,190)<color> nói gần đây Tiêu xa của Tiêu cục Tây Bắc liên tiếp bị cướp. Cả 36 tiêu cụ Tây Bắc bỏ ra một khoản tiền lớn nhờ bạn điều tra thủ phạm	Đạo Danh Hà Bắc	Tiêu xa của 36 Tiêu cục lớn ở Tây Bắc liên tiếp bị cướp, đây đúng là sự thật?
+1002	1055	30	40	20	Đến <color=red>Phượng Tường<color>Chủ Song Ưng Tiêu cục <color=red> (193,199)<color> hỏi thăm tình hình.		
+1002	1055	30	40	30	Chủ nhân Song Ưng Tiêu cục bảo bạn đi tìm <color=red>A Ngưu<color>, ông ta hi vọng bạn có thể giúp phá nghi án này.		
+1002	1055	30	40	40	Đến <color=red>Phượng Tường<color> tìm A Ngưu<color=red> (196,203)<color>		
+1002	1055	30	40	50	A Ngưu cho biết kẻ cường đạo võ công cao cường không để người khác thấy mặt		
+1002	1055	30	40	60	Nhiệm vụ hoàn thành! Trên áo giáp này có khắc 1 cây Trường thương, đây là ấn chương của <color=red>Lãnh Thương Tiêu cục Thành Đô<color>,bạn quyết định đến đó 1 chuyến.		
+1002	1055	30	40	70	Đến <color=red>Thành Đô<color> tìm Lãnh Sương tiêu cục <color=red> (376,316)<color>.Chủ tiêu cục nói gần đây mắc bệnh nặng, cần có<color=red>50 bộ óc khỉ<color>làm thuốc, bạn quyết định giúp ông ta.		
+1002	1055	30	40	80	Đi <color=red>Thục Cương Sơn<color> giết 50 con khỉ xám, lấy óc khỉ về trị bệnh. Bạn đã giết được 1062 con khỉ 		
+1002	1055	30	40	90	Ông chủ Hạ<color=red> (376,316)<color> vô cùng cảm kích và cho biết: việc này có thể là do bọn đạo tặc Hà Hoa Đạo thực hiện<color=red><color>.Chúng thường xuất hiện ở <color=red>Côn Lôn phái<color>.		
+1002	1055	30	40	100	Nhiệm vụ hoàn thành! Ông chủ Hạ khuyên bạn không nên đuổi cùng giết tận Hà Hoa Đạo		
+1002	1055	30	40	110	Đến <color=red>Côn Lôn phái<color> đánh bại 3 thủ lĩnh của Hà Hoa Đạo: Bích Ngọc<color=red> (234,212)<color>,  Như Yên<color=red> (237,214)<color>,  Tăng Mộng<color=red> (236,212)<color>		
+1002	1055	30	40	120	Về  <color=red>Thành Đô<color>, ông chủ Hạ chủ tiêu cục <color=red> (376,316)<color>nói bọn họ thật ra là con cái nhà lành, chỉ vì lúc đi dạo bị một tên Tiêu sư làm nhục, sau đó bị kẻ khác bắt giữ mới trở nên như thế, tiền tài đã lấy lại được rồi,xin ngươi h		
+1002	1055	30	40	130	Biết được lai lịch thất sự của Hà Hoa Đạo, có thể quay về gặp Liễu Nam Vân phục mệnh.		
+1002	1055	30	40	140	Đến <color=red>Lâm An<color> tìm Liễu Nam Vân <color=red> (171,190)<color>,báo cho anh ta biết 1 chuyện có liên quan đến Liên Hoa Đạo.		
+1002	1055	30	40	1000	Nhiệm vụ hoàn thành!		
+1002	1056	40	50	10	<color=red>Lâm An<color> Liễu Nam Vân <color=red> (171,190)<color> muốn bạn thi đấu 1 trận trong <color=red> Tỷ võ trường<color> để chứng minh bản lĩnh	Bá Võ Thiên Hạ 	Bạn chưa thể chứng minh mình là người mạnh nhất. Vậy bạn sẽ làm gì?
+1002	1056	40	50	20	Đi <color=red>Tỷ võ trường<color> (Dương Châu/Thành Đô/Tương Dương) đấu 1 trận chứng minh bản lĩnh		
+1002	1056	40	50	25	Liễu Nam Vân mượn việc Tỷ võ để dạy bạn đạo lý "Nhân ngoại hữu nhân, Thiên ngoại hữu thiên"		
+1002	1056	40	50	27	Nhiệm vụ hoàn thành! Hoàn thành thi đấu lôi đài.		
+1002	1056	40	50	30	Về <color=red>Lâm An<color> tìm Liễu Nam Vân<color=red> (171,190)<color>.		
+1002	1056	40	50	40	Lần này Liễu Nam Vân bảo bạn đến Tỷ võ trường<color=red> đánh thắng<color>một trận, xem ra có chuyện quan trọng sắp xảy ra.		
+1002	1056	40	50	50	Sau khi nhiệm vụ hoàn thành, Liễu Nam Vân lại sai bạn đi chinh phục <color=red>Du Sương Tân<color>ở Thành Đô		
+1002	1056	40	50	60	Nhiệm vụ hoàn thành! Bạn quyết định đến <color=red>Thành Đô<color> tìm Du Sương Tân <color=red> (421,304)<color>. Thắng được hắn quả không phải chuyện dễ dàng!		
+1002	1056	40	50	70	Sau một trận ác chiến, đánh bại Du Sương Tân. Quay về  <color=red>Lâm An<color> tìm Liễu Nam Vân<color=red> (171,190)<color>.		
+1002	1056	40	50	80	Về <color=red>Lâm An<color>gặp Liễu Nam Vân<color=red> (171,190)<color> phục mệnh.		
+1002	1056	40	50	1000	Nhiệm vụ hoàn thành! Nhận được phần thưởng.		
+1002	1057	50	60	10	<color=red>Lâm An<color>Liễu Nam Vân<color=red> (171,190)<color> muốn  bạn đánh 1 trận <color=red> đại chiến Tống Kim<color>, ít nhất được 200 điểm tích lũy<color=red><color> để kiểm nghiệm bản lĩnh.	Bí mật nhiều năm	Liễu Nam Vân mặc dù là người như vậy?Vậy mà ông ta từng có quá khứ đau thương như thế? Sai lầm tuổi trẻ nên gặp phải sự trừng phạt như thế sao?Thủ đoạn quá độc ác! Đao trong tay, lần này tuyệt ta đối không được do dự.
+1002	1057	50	60	20	Tham gia Đại chiến Tống Kim, đạt đủ điểm tích lũy, xem ra nhiệm vụ quan trọng nhất đang đợi bạn!		
+1002	1057	50	60	30	Về <color=red>Lâm An<color>Liễu Nam Vân <color=red> (171,190)<color> phục mệnh, lấy được phần thưởng.		
+1002	1057	50	60	40	Nhiệm vụ hoàn thành! Trả lời Liễu Nam Vân các vấn đề về Tống Kim.		
+1002	1057	50	60	50	Cần phải trả lời 12 vấn đề về Đại chiến Tống Kim 		
+1002	1057	50	60	60	Trong quá trình trả lời nếu đáp sai, phải trả lời lại từ đầu.		
+1002	1057	50	60	70	Liễu Nam Vân cho bạn biết đại sát thủ <color=red>Long Truy Vũ<color> đã tái xuất giang hồ. Người này năm xưa đã hại chết con của Liễu Nam Vân. Trọng trách này bạn gánh nỗi không?		
+1002	1057	50	60	80	Nhiệm vụ hoàn thành! Long Truy Vũ <color=red> (216,185)<color> tinh thông Dị dung thuật, thường giả trang thành phụ nữ. Có thể hắn đang ở <color=red> đại Lý<color>		
+1002	1057	50	60	90	 Long Truy Vũ hẹn bạn ngoài <color=red> đại Lý<color=red>. Giết Long Truy Vũ<color=red> (216,185)<color>, báo thù cho Liễu Nam Vân.		
+1002	1057	50	60	100	Quay về <color=red>Lâm An<color> báo tin cho Liễu Nam Vân <color=red> (171,190)<color>.		
+1002	1057	50	60	1000	Nhiệm vụ hoàn thành! Liễu Nam Vân rất vui mừng.		
+1003	1058	20	30	10	<color=red>Biện Kinh <color>Thác Bạt <color=red> (209,190)<color> rất tinh thông binh pháp. Hãy tìm ông ta để học hỏi!	Thác Bạt Hoài Xuyên	Gặp Tiêu đầu thành Biện Kinh Thác Bạt Hoài Xuyên, bạn bắt đầu hoang mang về tiền đồ của mình
+1003	1058	20	30	20	Thác Bạt nhờ bạn đến <color=red> đường Môn<color> bắt 50 con Hắc Diệp Hầu. Bạn đã bắt được1063 con Hắc Diệp Hầu.		
+1003	1058	20	30	30	Bắt đủ Hắc Diệp Hầu, Thác Bạt Hoài Xuyên rất hài lòng		
+1003	1058	20	30	40	Nhiệm vụ hoàn thành! Thác Bạt  nhờ bạn đến <color=red>Thành Đô<color> tìm Trâu Trường Cửu<color=red> (392,318)<color> để lấy Bố Phòng đồ của Nam Tống<color=red><color>.		
+1003	1058	20	30	50	Trâu Trường Cửu khuyên bạn mang <color=red>sách da dê<color> lập tức rời khỏi thành,  nếu không sẽ không kịp.		
+1003	1058	20	30	60	Nhiệm vụ hoàn thành! Trâu Trường Cửu sai bạn mang mật tịch đi <color=red>Dương Châu<color> tìm Thẩm Phong<color=red> (210,192)<color>.		
+1003	1058	20	30	70	Đối thoại với Thẩm Phong, phát hiện người này là binh sĩ Tống triều giả dạng.		
+1003	1058	20	30	80	Tên này mắng bạn là Kim Cẩu, không giết hắn làm sao hả giận! 		
+1003	1058	20	30	90	Quay về báo cho Thác Bạt Hoài Xuyên, xem ra âm mưu của Kim Quốc đã dần có manh mối		
+1003	1058	20	30	100	Về <color=red>Biện Kinh<color> gặp Thác Bạt <color=red> (209,190)<color>, Ông ta rất hài lòng! Nhiệm vụ hoàn thành.		
+1003	1059	30	40	10	Lại đi tìm Thác Bạt Hoài Xuyên 	Phản Quốc Chi Thần	Thác Bạt Hoài Xuyên ngày càng tín nhiệm bạn, đồng nghĩa với việc hiểm nguy càng ngày càng cao
+1003	1059	30	40	20	Thác Bạt bảo bạn đến <color=red>Vũ Di Sơn<color> giết 50 con Sói vàng. Bạn giết xong 1063 con Sói vàng		
+1003	1059	30	40	30	Hoàn thành nhiệm vụ giết sói, Thác Bạt Hoài Xuyên vô cùng hài lòng!		
+1003	1059	30	40	40	Nhiệm vụ hoàn thành! Lại đi <color=red>Tương Dương<color> tìm Lưu Uẩn Cổ<color=red> (201,199)<color>, dò thám lai lịch của <color=red>Thi Nghi Sinh<color>,người này hình như là mật thám		
+1003	1059	30	40	50	Lưu Uẩn Cổ phong lưu nho nhã, biểu hiện của ông ta không chút gì giống một tên gian tế của Đại Kim.		
+1003	1059	30	40	60	Lưu Uẩn Cổ cho biết Thi Nghi Sinh thật sự có biểu hiện phản quốc, bạn lập tức quay lại báo cho Thác Bạt Hoài Xuyên.		
+1003	1059	30	40	70	Về <color=red>Biện Kinh<color>gặp Thác Bạt <color=red> (209,190)<color> báo tin. Thác Bạt vô cùng tức giận! 		
+1003	1059	30	40	80	Nhiệm vụ hoàn thành! Thác Bạt  bảo bạn đi <color=red>Lâm An<color> tìm tên gian tế <color=red> (211,189)<color>, lợi dụng hắn để trừ Thi Nghi Sinh		
+1003	1059	30	40	90	Đối thoại với Túy Hán, hắn chính là gia tế của Kim Quốc ẩn cư ở Lâm An		
+1003	1059	30	40	100	Túy Hán vô tình cung cấp cho bạn tin tức của <color=red>Thi Nghi Sinh<color>.		
+1003	1059	30	40	110	Ra <color=red>Lâm An<color> bắt  được Thi Nghi Sinh <color=red> (211,211)<color>, về gặp Thác Bạt phục mệnh		
+1003	1059	30	40	120	Về <color=red>Biện Kinh<color>gặp Thác Bạt <color=red> (209,190)<color> phục mệnh. Nhiệm vụ hoàn thành! 		
+1003	1060	40	50	10	Gần đây nghe nói Nam Tống tổ chức thi đấu lôi đài, có nhiều cao thủ ẩn danh lại xuất hiện. Nhất định đang có 1 âm mưu lớn.	Tương Dương Đại Hào	Gần đây nghe nói Nam Tống tổ chức thi đấu lôi đài, có nhiều cao thủ ẩn danh lại xuất hiện. Nhất định đang có 1 âm mưu lớn.
+1003	1060	40	50	20	Thác Bạt bảo bạn đi tìm <color=red>Tương Dương<color>Lưu Ôn Cổ<color=red> (201,199)<color> điều tra thực hư tỷ thí Lôi đài		
+1003	1060	40	50	30	Lưu Uẩn Cổ cho biết: mục đích là phát động phong trào luyện võ, có thể thấy Nam Tống đang muốn tăng cường biên phòng, chuẩn bị quân lực để chống lại Đại Kim.		
+1003	1060	40	50	40	Bạn quyết định đến <color=red>Tỷ võ trường<color> (Dương Châu/Thành Đô/Tương Dương) thử sức. Sau đó quay lại <color=red>Tương Dương<color> gặp Lưu Ôn Cổ<color=red> (201,199)<color> xin chỉ thị!		
+1003	1060	40	50	50	Lưu Uẩn Cổ nghe bạn kể rõ tình hình vô cùng lo lắng.		
+1003	1060	40	50	60	Lưu Uẩn Cổ bảo bạn lập tức quay về <color=red>Biện Kinh<color> tìm Thác Bạt <color=red> (209,190)<color>,tình hình rất khẩn cấp!		
+1003	1060	40	50	70	Thác Bạt  nghe bạn kể xong vô cùng tức giận.		
+1003	1060	40	50	80	Thác Bạt  bảo bạn đến Tỷ võ trường đánh thắng 1 trận vì uy danh của Đại Kim. Nếu thua đừng quay về!		
+1003	1060	40	50	90	Người đề xướng thi đấu lôi đài là <color=red>Tương Dương<color> đại hào Nguyễn Minh Viễn<color=red> (222,200)<color>,vốn là Đệ tử tục gia của Thiếu Lâm Tự 		
+1003	1060	40	50	100	Thác Bạt bảo bạn đi hạ thủ Nguyễn Minh Viễn.		
+1003	1060	40	50	110	Kết liễu Nguyễn Minh Viễn, quay về <color=red>Biện Kinh<color>gặp Thác Bạt <color=red> (209,190)<color> phục mệnh.		
+1003	1060	40	50	120	Nhiệm vụ hoàn thành! Tiền đồ rộng thênh thang		
+1003	1061	50	60	10	Thác Bạt quả nhiên giữ lời! Hoàng thượng phong cho bạn làm Bình Nam Quân Đô Sát Hiệu úy.	Tuyệt Sát	Thác Bạt quả nhiên giữ lời! Hoàng thượng phong cho bạn làm Bình Nam Quân Đô Sát Hiệu úy.
+1003	1061	50	60	20	Bạn cảm thấy chưa lập được công lao gì, muốn tham gia <color=red> đại chiến Tống Kim<color> lấy <color=red>200 điểm tích lũy<color>.		
+1003	1061	50	60	30	Đạt đủ điểm tích lũy, về <color=red>Biện Kinh<color>gặp Thác Bạt <color=red> (209,190)<color> thương lượng.		
+1003	1061	50	60	40	Thác Bạt cho biết Hoàng Thượng chuẩn bị triệu kiến bạn, cần phải chuẩn bị trước các kiến thức quân sự nhất là <color=red>Chiến trường Tống Kim<color>.		
+1003	1061	50	60	50	Bắt đầu chuẩn bị trả lời! Xem ra bạn rất tự tin!		
+1003	1061	50	60	60	Bạn đã trả lời xong vấn đề! 		
+1003	1061	50	60	70	Thác Bạt vô cùng hài lòng, xem ra bạn đã thật sự lão luyện		
+1003	1061	50	60	80	Thác Bạt Hoài Xuyên sắc mặt có vẻ đăm chiêu! Nhất định đã có chuyện		
+1003	1061	50	60	90	Thác Bạt than thở hóa ra là vì việc Đại quân Nam hạ gặp khó khăn.		
+1003	1061	50	60	100	 Kim binh đang khốn khó tại Tương Dương, bạn phụng mệnh đi trừ <color=red>Sử Thịnh Doãn<color> ở Tương Dương <color=red> (169,219)<color>.		
+1003	1061	50	60	110	Trảm Mã đao của Thịnh Doãn suýt chút nữa đã lấy mạng của bạn. Nhưng bạn vẫn là anh hùng! Quay về <color=red>Biện Kinh<color> gặp Thác Bạt <color=red> (209,190)<color>.		
+1003	1061	50	60	120	Về <color=red>Biện Kinh<color> gặp Thác Bạt <color=red> (209,190)<color>. Lần này bạn đã lập được công to		

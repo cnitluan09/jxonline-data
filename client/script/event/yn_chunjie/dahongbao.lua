@@ -1,0 +1,10 @@
+﻿function main()
+	AddItem(6,0,11,1,1,1,1)
+	AddItem(6,0,11,1,1,1,1)
+	AddItem(6,0,11,1,1,1,1)
+	AddItem(6,0,11,1,1,1,1)
+	AddItem(6,0,11,1,1,1,1)
+	AddItem(6,1,15,1,1,1,1)
+	Earn(100000)
+	Msg2Player("<#>Chúc mừng bạn nhận đươc 5 Pháo hoa, 1 Phi Phong và 10 vạn lượng!")
+end

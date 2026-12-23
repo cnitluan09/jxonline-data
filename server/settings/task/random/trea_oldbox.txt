@@ -1,0 +1,95 @@
+﻿Name	Quality	Genre	Detail	Particular	Level	GoodsFive	ItemRate	IsPublic
+Tên	Phẩm chất	Phân loại vật phẩm	DetailType	ParticularType	đẳng cấp	Ngũ Hành	Tỷ lệ 	Có báo cáo hay không?
+Nhã Điển Chi Hồn	1	141	3	0	1	1	10	1
+Bắc Kinh Chi Mộng	1	142	3	0	1	1	10	1
+Bánh chưng Hạt dẻ 	0	6	0	60	1	1	20000	0
+Bánh chưng Thịt heo	0	6	0	61	1	1	50000	0
+Bánh chưng Thịt bò 	0	6	0	62	1	1	20000	0
+Bánh chưng Thập cẩm	0	6	1	63	1	1	7000	0
+Bánh chưng Thập cẩm Mật ong	0	6	1	64	1	1	8000	0
+Bánh chưng Thập cẩm Bát bửu	0	6	1	65	1	1	10000	0
+Bánh chưng Thập cẩm Bách quả 	0	6	1	66	1	1	30000	0
+Bánh chưng Thập cẩm Thượng hạng	0	6	1	67	1	1	80020	0
+Bánh chưng Thập cẩm Khuất Nguyên	0	6	1	68	1	1	2300	1
+Quế Hoa Tửu	0	6	1	125	1	1	10000	0
+Bánh Trung thu	0	6	1	126	1	1	80000	0
+Phụng Nguyệt Quả Dung	0	6	1	127	1	1	10000	1
+Cống Nguyệt Phù Dung	0	6	1	128	1	1	10000	1
+Bánh chưng nhân đậu	0	6	1	435	1	1	10000	0
+Bánh chưng nấm hương	0	6	1	436	1	1	10000	0
+Bánh chưng trứng	0	6	1	437	1	1	60000	0
+Mặt nạ - Ông Già Noel	0	0	11	70	1	1	5000	0
+Mặt nạ - Thiên Sứ Giáng Sinh	0	0	11	71	1	1	5000	0
+Mặt nạ - Đầu ông địa	0	0	11	72	1	1	5000	0
+Mặt nạ - Nam Sư 	0	0	11	73	1	1	5000	0
+Mặt nạ - Bắc Sư 	0	0	11	74	1	1	5000	0
+Mặt nạ - Long Châu	0	0	11	75	1	1	5000	0
+Mặt nạ - Đầu Rồng	0	0	11	76	1	1	5000	0
+Mặt nạ - Thân Rồng	0	0	11	77	1	1	5000	0
+Mặt nạ - Đuôi Rồng	0	0	11	78	1	1	5000	0
+Mặt nạ - Tuyết Báo	0	0	11	27	1	1	5000	0
+Mặt nạ - Thanh lang	0	0	11	30	1	1	5000	0
+Mặt nạ - Nhím	0	0	11	35	1	1	5000	0
+Mặt nạ - Gấu nâu	0	0	11	38	1	1	5000	0
+Mặt nạ -Trâu rừng	0	0	11	40	1	1	5000	0
+Mặt nạ - Nhãn Kính Mãng xà 	0	0	11	43	1	1	5000	0
+Mặt nạ - Kim Điêu	0	0	11	47	1	1	1000	0
+Mặt nạ - Kim Miêu	0	0	11	54	1	1	5000	0
+Mặt nạ - Kim Tơ Hầu	0	0	11	61	1	1	5000	0
+Mặt nạ - Hươu đốm	0	0	11	65	1	1	5000	0
+Mặt nạ - Heo trắng	0	0	11	66	1	1	5000	0
+Sôcôla tình yêu	0	6	1	833	1	1	100000	0
+Bánh Trung thu hạt sen 	0	6	1	892	1	1	34960	0
+Bánh Trung thu sen trứng	0	6	1	894	1	1	100000	0
+Tàng Bảo Đồ	0	6	2	3	1	1	200000	0
+Trấn Ngục Phá Thiên. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	839	2	1	3500	1
+Đại Bi Chú. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	840	2	1	3500	1
+Luyện Ngục Hủ Cổ. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	841	2	1	3500	1
+Thực Cốt Huyết Nhận. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	842	2	1	3500	1
+Nghịch Chuyển Tâm Kinh. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	843	2	1	3500	1
+Huyền Băng Âm Khí. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	844	2	1	3500	1
+Trần Không Phạm Tẫn. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	845	2	1	3500	1
+Hỏa Phụng Khinh Ngâm. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	846	2	1	3500	1
+Thuần Dương Vô Cực. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	847	2	1	3500	1
+Vân Sinh Kết Hải. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	848	2	1	3500	1
+Trấn Ngục Phá Thiên. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	839	3	1	1200	1
+Đại Bi Chú. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	840	3	1	1200	1
+Luyện Ngục Hủ Cổ. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	841	3	1	1200	1
+Thực Cốt Huyết Nhận. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	842	3	1	1200	1
+Nghịch Chuyển Tâm Kinh. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	843	3	1	1200	1
+Huyền Băng Âm Khí. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	844	3	1	1200	1
+Trần Không Phạm Tẫn. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	845	3	1	1200	1
+Hỏa Phụng Khinh Ngâm. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	846	3	1	1200	1
+Thuần Dương Vô Cực. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	847	3	1	1200	1
+Vân Sinh Kết Hải. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	848	3	1	1200	1
+Trấn Ngục Phá Thiên. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	839	4	1	350	1
+Đại Bi Chú. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	840	4	1	350	1
+Luyện Ngục Hủ Cổ. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	841	4	1	350	1
+Thực Cốt Huyết Nhận. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	842	4	1	350	1
+Nghịch Chuyển Tâm Kinh. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	843	4	1	350	1
+Huyền Băng Âm Khí. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	844	4	1	350	1
+Trần Không Phạm Tẫn. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	845	4	1	350	1
+Hỏa Phụng Khinh Ngâm. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	846	4	1	350	1
+Thuần Dương Vô Cực. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	847	4	1	350	1
+Vân Sinh Kết Hải. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	848	4	1	350	1
+Trấn Ngục Phá Thiên. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	839	5	1	120	1
+Đại Bi Chú. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	840	5	1	120	1
+Luyện Ngục Hủ Cổ. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	841	5	1	120	1
+Thực Cốt Huyết Nhận. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	842	5	1	120	1
+Nghịch Chuyển Tâm Kinh. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	843	5	1	120	1
+Huyền Băng Âm Khí. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	844	5	1	120	1
+Trần Không Phạm Tẫn. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	845	5	1	120	1
+Hỏa Phụng Khinh Ngâm. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	846	5	1	120	1
+Thuần Dương Vô Cực. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	847	5	1	120	1
+Vân Sinh Kết Hải. Đồng hành Mật tịch (Tuyệt kỹ) 	0	6	1	848	5	1	120	1
+武林秘籍	0	6	1	22	1	0	12000	1
+洗髓经	0	6	1	26	1	0	12000	1
+定国之青纱长衫	1	159	1	1	1	0	1000	1
+定国之钨砂发冠	1	160	1	1	1	0	1000	1
+定国之赤绢软靴	1	161	1	1	1	0	1000	1
+定国之紫藤护腕	1	162	1	1	1	0	1000	1
+定国之银蚕腰带	1	163	1	1	1	0	1000	1
+安邦之冰晶石项链	1	164	1	1	1	0	1000	1
+安邦之菊花石指环	1	165	1	1	1	0	1000	1
+安邦之田黄石玉佩	1	166	1	1	1	0	1000	1
+安邦之鸡血石戒指	1	167	1	1	1	0	1000	1

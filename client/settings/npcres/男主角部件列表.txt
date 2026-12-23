@@ -1,0 +1,5 @@
+﻿序号	部件组成	部件1	部件2	部件3	部件4
+0	Đầu khôi	Head	Hair		
+1	Trang bị 	Shoulder	Body	LeftHand	RightHead
+2	Vũ khí 	LeftWeapon	RightWeapon		
+3	Ngựa	HorseFront	HorseMiddle	HorseBack	

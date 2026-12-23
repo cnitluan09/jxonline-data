@@ -1,0 +1,42 @@
+﻿TaskId	TaskName	MapId	MapName	MonsterName	KillCount
+1		141	Dược Vương động tầng 1	Phong Minh 	99
+2		193	Vũ Di sơn	Sói xám	99
+3		92	Thục Cương sơn	Khỉ xám	99
+4		167	Điểm Thương sơn	Xá Lị 	99
+5		122	Hoàng Hà Nguyên Đầu	Bạch Hổ 	99
+6		21	Thanh Thành Sơn	Kền Kền	99
+7		42	Thiên Tâm động	Lưu Lương	99
+8		182	Nghiệt Long động	Lang bổng	99
+9		38	Thiết tháp tầng 1 	Đao binh 	99
+10		56	Hoành Sơn Phái	Kim Điêu	99
+11		166	Thiên Tầm tháp tầng 3	ảnh Côn	99
+12		196	Dương Giác động	Phi Liêm 	99
+13		319	Lâm Du Quan	Bôn Lôi	99
+14		123	Lão Hổ động	Khoái Thối	99
+15		9	Trường Giang Nguyên Đầu	ác Ni	99
+16		181	Lưỡng Thủy động	Sơn tặc	99
+17		202	Phù Dung động	Trường thương	99
+18		224	Sa mạc địa biểu	Xích Luyện Xà 	99
+19		322	Trường Bạch sơn Bắc	Lạc Quang	99
+20		321	Trường Bạch sơn Nam 	Sương Đao 	99
+21		227	Sa Mạc 3	Tật Phong 	99
+22		93	Tiến Cúc động	Giả Giới Nhân	1
+23		93	Tiến Cúc động	Trịnh Cửu Nhật	1
+24		93	Tiến Cúc động	Chu Sở Bá 	1
+25		93	Tiến Cúc động	Trang Minh Trung	1
+26		225	Sa Mạc 1	Cam Chính Cô 	1
+27		225	Sa Mạc 1	Vũ Nhất Thế 	1
+28		225	Sa Mạc 1	Dương Phong  Dật	1
+29		225	Sa Mạc 1	Hà Sinh Vong	1
+30		75	Khoả Lang động	Tăng Chỉ óan	1
+31		75	Khoả Lang động	Vệ Biên Thành	1
+32		75	Khoả Lang động	Cố Thủ Đằng	1
+33		75	Khoả Lang động	Gia Cát Kinh Hồng	1
+34		321	Trường Bạch sơn Nam 	Phan Ngạt Nhạn	1
+35		321	Trường Bạch sơn Nam 	Liên Hình Thái	1
+36		321	Trường Bạch sơn Nam 	Bào Triệt sơn 	1
+37		321	Trường Bạch sơn Nam 	Vạn Hồ Tinh	1
+38		340	Mạc Cao Quật	Trử Thiên Mẫn	1
+39		340	Mạc Cao Quật	Đoạn Lăng Nguyệt	1
+40		340	Mạc Cao Quật	Tả  Dật Minh	1
+41		340	Mạc Cao Quật	Nhậm Thương Khung	1

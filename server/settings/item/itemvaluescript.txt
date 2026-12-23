@@ -1,0 +1,62 @@
+﻿ITEM_NAME	ITEM_QUALITY	ITEM_GENRE	ITEM_DETAILTYPE	ITEM_PARTICULAR	ITEM_LEVEL	ITEM_SERIES	ITEMVALUE	ITEMVALUE_SCRIPT	REMARK
+Thần bí khoáng thạch		6	1	398			100000000		
+Lam Thủy Tinh		4	238	1			50000000		
+Tử Thủy Tinh		4	239	1			50000000		
+Lục Thủy Tinh		4	240	1			50000000		
+Phúc Duyên Lộ (Tiểu)		6	1	122			600000		
+Phúc Duyên Lộ (Trung)		6	1	123			1200000		
+Phúc Duyên Lộ (Đại)		6	1	124			3000000		
+Võ Lâm Mật Tịch		6	1	26			350000000		
+Tụ Tiễn thuật. Bạo Vũ Lê Hoa		6	1	27			50000000		
+Hãm Tĩnh thuật.Loạn Hoàn Kích		6	1	28			10000000		
+Thái Cực Quyền Phổ. Quyển 3		6	1	33			35000000		
+Thái Cực Kiếm Phổ. Quyển 2		6	1	34			45000000		
+Vân Long Kích. Mâu pháp		6	1	35			40000000		
+Lưu Tinh. Đao pháp		6	1	36			45000000		
+Thiên Vương Chùy Pháp. Quyển 1		6	1	37			35000000		
+Thiên Vương Thương pháp. Quyển 2		6	1	38			15000000		
+Thiên Vương Đao pháp.Quyển 3		6	1	39			15000000		
+Thúy Yên Đao pháp		6	1	40			10000000		
+Thúy Yên Song đao		6	1	41			10000000		
+Diệt Kiếm Mật Tịch		6	1	42			15000000		
+Nga Mi  Phật Quang Chưởng Mật Tịch		6	1	43			35000000		
+Phi Đao thuật. Nhiếp Hồn Nguyệt ảnh		6	1	45			25000000		
+Phi Tiêu thuật. Cửu Cung Phi Tinh		6	1	46			10000000		
+Ngũ Độc Chưởng Pháp. Quyển 1		6	1	47			20000000		
+Ngũ Độc Đao pháp. Quyển 2		6	1	48			10000000		
+Ngũ Độc Nhiếp Tâm thuật. Quyển 3		6	1	49			10000000		
+Ngự Phong thuật		6	1	50			15000000		
+Ngự Lôi thuật		6	1	51			10000000		
+Ngự Tâm thuật		6	1	52			20000000		
+Nhiếp Hồn. Chú thuật		6	1	53			10000000		
+Cái Bang Chưởng Pháp		6	1	54			40000000		
+Cái Bang Côn pháp		6	1	55			20000000		
+Thiếu Lâm Quyền Pháp. Quyển 1		6	1	56			20000000		
+Thiếu Lâm Côn pháp. Quyển 2		6	1	57			20000000		
+Thiếu Lâm Đao pháp. Quyển 3		6	1	58			30000000		
+Phổ Độ Mật Tịch		6	1	59			10000000		
+Tẩy Tủy Kinh		6	1	22			50000000		
+Kim Tê		4	979	1			20000000		
+Huyền Tinh Khoáng Thạch 		6	1	147				\script\item\itemvalue\ore.lua	
+Huyền Thiết khoáng		6	1	200				\script\item\itemvalue\ore.lua	
+Mật Ngân khoáng		6	1	201				\script\item\itemvalue\ore.lua	
+Chu Sa khoáng		6	1	202				\script\item\itemvalue\ore.lua	
+Khổng Tước Thạch		6	1	203				\script\item\itemvalue\ore.lua	
+Phù Dung Thạch		6	1	204				\script\item\itemvalue\ore.lua	
+Chung Nhũ thạch		6	1	205				\script\item\itemvalue\ore.lua	
+Trang bị thông thường	0	0						\script\item\itemvalue\equip_normal.lua	
+Trang bị Hoàng Kim	1	0						\script\item\itemvalue\equip_gold.lua	
+Trang bị có thể khảm nạm	2	0						\script\item\itemvalue\equip_enchasable.lua	
+Trấn Bang Thạch [cấp 1]		6	1	1019	1		1000000		
+Trấn Bang Thạch [cấp 2]		6	1	1019	2		2000000		
+Trấn Bang Thạch [cấp 3]		6	1	1019	3		5000000		
+Trấn Bang Thạch [cấp 4]		6	1	1019	4		10000000		
+Trấn Bang Thạch [cấp 5]		6	1	1019	5		20000000		
+Trấn Bang Thạch [cấp 6]		6	1	1019	6		50000000		
+Trấn Bang Thạch [cấp 7]		6	1	1019	7		100000000		
+Trấn Bang Thạch [cấp 8]		6	1	1019	8		200000000		
+Trấn Bang Thạch [cấp 9]		6	1	1019	9		400000000		
+Trấn Bang Thạch [cấp 10]		6	1	1019	10		700000000		
+Phụng Hoàng ấn		6	1	1105	1		3000000		
+Huyền Kim		6	1	3151				\script\item\itemvalue\fantasygold.lua	
+Huyền Kim Chi Tinh		6	1	3152				\script\item\itemvalue\fantasygoldessence.lua	

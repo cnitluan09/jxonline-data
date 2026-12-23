@@ -1,0 +1,21 @@
+﻿TextID	When	Where	Who	Why1	Why2	What
+8001	mấy ngày trước	n	n	một người bạn Nam Cung Hạ Vũ 	n	lúc đi chơi lạc đường
+8002	hôm qua	n	n	một người bạn Nam Cung Tiểu Vũ 	n	Khi mải lo tỉ đấu với người quên mất làm sao để đi ra. 
+8003	hôm kia	n	n	một người bạn ta là Cô Độc Đao	n	khi đi săn bị lạc đường
+8004	vài ngày trước	n	n	một người bạn ta là Lục Tú Tài	n	lạc đường khi tìm người phục thù 
+8005	1 khoảng thời gian trước	n	n	bạn ta Võ Lâm Truyền Nhân	n	tu luyện quên mất đường quay về 
+8006	n	n	n	bạn ta Chưởng Môn Đường Môn	n	lạc đường lúc tìm ngựa bị mất
+8007	n	n	n	bạn ta Chưởng Môn Võ Đang	n	n
+8008	n	n	n	bạn ta Bang chủ Thiên Vương	n	n
+8009	n	n	n	n	n	n
+8010	n	n	n	n	n	n
+8011	n	n	n	n	n	n
+8012	n	n	n	n	n	n
+8013	n	n	n	n	n	n
+8014	n	n	n	n	n	n
+8015	n	n	n	n	n	n
+8016	n	n	n	n	n	n
+8017	n	n	n	n	n	n
+8018	n	n	n	n	n	n
+8019	n	n	n	n	n	n
+8020	n	n	n	n	n	n

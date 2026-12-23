@@ -1,0 +1,6 @@
+﻿TaskType	Rate10	Rate20	Rate30	Rate40	Rate50	Rate60	Rate70	Rate80	Rate90	Rate100
+Loại hình nhiệm vụ 	cấp độ 10	cấp độ 20	cấp độ 30	cấp độ 40	cấp độ 50	 cấp độ 60	cấp độ 70	cấp độ 80	cấp độ 90	cấp độ 100
+Nhiệm vụ Đối thoại 	0	0	0	0	0	0	0	0	0	0
+Nhiệm vụ thu thập 	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000
+Nhiệm vụ Sát quái 	0	0	0	0	0	0	0	100	200	300
+hiển thị nhiệm vụ 	0	0	0	0	0	0	0	0	0	0

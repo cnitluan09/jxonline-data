@@ -1,0 +1,21 @@
+﻿TextID	When	Where	Who	Why1	Why2	What
+8001	ngày xưa rất lâu	n	có vị đại hiệp đã từng nói	muốn trở thành Cao thủ võ lâm tuyệt đỉnh	n	không có phân lượng nhất định
+8002	ta nhớ mười mấy năm trước	n	có vị Võ lâm chí tôn từng nói	muốn trở thành hiệp sĩ được muôn người ngưỡng mộ 	n	không đạt được số lượng nhất định
+8003	n	n	có vị cao thủ danh chấn giang hồ từng nói	muốn xưng bá võ lâm 	n	n
+8004	n	n	có vị quái nhân từng nói	muốn đạt được danh hiệu là người đệ nhất giang hồ 	n	n
+8005	n	n	n	muốn hoàn thành đại nghiệp thu phục Hoàng Triều Cương Thổ 	n	n
+8006	n	n	n	n	n	n
+8007	n	n	n	n	n	n
+8008	n	n	n	n	n	n
+8009	n	n	n	n	n	n
+8010	n	n	n	n	n	n
+8011	n	n	n	n	n	n
+8012	n	n	n	n	n	n
+8013	n	n	n	n	n	n
+8014	n	n	n	n	n	n
+8015	n	n	n	n	n	n
+8016	n	n	n	n	n	n
+8017	n	n	n	n	n	n
+8018	n	n	n	n	n	n
+8019	n	n	n	n	n	n
+8020	n	n	n	n	n	n

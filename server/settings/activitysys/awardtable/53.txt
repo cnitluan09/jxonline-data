@@ -1,0 +1,11 @@
+﻿TableId	AwardName	LuaBuff	Count	Rate	AwardId	ActivityId
+53	Thanh Câu Lệnh	{tbProp={6,1,2369,1,0,0},}	1	1	422	11
+53	Huyền Viên Lệnh	{tbProp={6,1,2351,1,0,0},}	1	0.05	423	11
+53	Thương Lang Lệnh	{tbProp={6,1,2352,1,0,0},}	1	0.2	424	11
+53	Vân Lộc Lệnh	{tbProp={6,1,2353,1,0,0},}	1	1	425	11
+53	Tinh Luyện Thạch	{tbProp={6,1,2280,1,0,0},nExpiredTime=43200,}	1	30	426	11
+53	Huyền tinh khoáng thạch cấp 7	{tbProp={6,1,147,7,0,0},}	1	10	427	11
+53	Huyền tinh khoáng thạch cấp 8	{tbProp={6,1,147,8,0,0},}	1	10	428	11
+53	kinh nghiệm 	"return {nExp=1}"	18000000	10	429	11
+53	kinh nghiệm 	"return {nExp=1}"	12000000	10	430	11
+53	Quả Huy Hoàng	{tbProp={6,1,906,1,0,0},nExpiredTime=43200,}	1	27.75	431	11

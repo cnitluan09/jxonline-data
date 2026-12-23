@@ -1,0 +1,40 @@
+﻿EQUIPNAME	PLATINAID	GOLDID	TASKRATE	RECOIN
+[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão	1	1	4	2
+[Thiên Tứ] Phục Ma Tử Kim Côn	6	6	3	2
+[Thiên Tứ] Tứ Không Giáng Ma Giới Đao	11	11	6	5
+[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy	16	16	8	6
+[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương	21	21	8	5
+[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao	26	26	6	3
+[Thiên Tứ] Vô Gian ỷ Thiên Kiếm	31	31	5	4
+[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu	39	39	5	4
+[Thiên Tứ] Tê Hoàng Phụng Nghi Đao	46	46	5	5
+[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao	51	51	3	2
+[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý	60	60	5	2
+[Thiên Tứ] Minh ảo Tà Sát Độc Nhận	61	61	4	3
+[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao	71	71	4	3
+[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên	76	76	5	4
+[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn	81	81	4	3
+[Thiên Tứ] Ngự Long Giáng Long Cái Y	92	92	5	2
+[Thiên Tứ] Địch Khái Lục Ngọc Trượng	96	96	4	5
+[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương	101	101	4	3
+[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý	115	115	4	2
+[Thiên Tứ] Cập Phong Chân Vũ Kiếm	121	121	7	5
+[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết	126	126	5	4
+[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan	131	131	3	2
+[Thiên Tứ] Mộng Long Huyền Ti Phát Đái	3	3	2	2
+[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều	8	8	2	2
+[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái	13	13	3	3
+[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu	23	23	4	4
+[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn	28	28	3	3
+[Thiên Tứ] Vô Gian Phật Vân Ti Đái	33	33	2.5	3
+[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái	48	48	2.5	3
+[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái	53	53	2	2
+[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển	64	64	2.5	3
+[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu	73	73	2	2
+[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc	83	83	2	2
+[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái	93	93	3	2
+[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái	98	98	3	3
+[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội	114	114	2	2
+[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới	118	118	3	2
+[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm	123	123	3.5	3
+[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái	128	128	2.5	2

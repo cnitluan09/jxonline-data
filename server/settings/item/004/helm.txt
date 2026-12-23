@@ -1,0 +1,141 @@
+﻿名称	ItemGenre	DetailType	ParticularType	动画文件名	对应物件索引	宽度	高度	说明文字	五行属性	价格	等级	是否叠放	基础属性1类型	基础属性1最小值	基础属性1最大值	基础属性2类型	基础属性2最小值	基础属性2最大值	基础属性3类型	基础属性3最小值	基础属性3最大值	基础属性4类型	基础属性4最小值	基础属性4最大值	基础属性5类型	基础属性5最小值	基础属性5最大值	基础属性6类型	基础属性6最小值	基础属性6最大值	基础属性7类型	基础属性7最小值	基础属性7最大值	需求属性1类型	需求属性1数值	需求属性2类型	需求属性2数值	需求属性3类型	需求属性3数值	需求属性4类型	需求属性4数值	需求属性5类型	需求属性5数值	需求属性6类型	需求属性6数值
+Sa Di Giới Cô 	0	7	0	\spr\item\equip\cap\obj-ma-cap01-1.spr	28	2	2	Đai của các tiểu Sa Di thường đeo. 		50	1	0	30	25	25	31	5	5																36	1	32	30	33	0			38	0		
+Tăng Giới Cô 	0	7	0	\spr\item\equip\cap\obj-ma-cap01-1.spr	28	2	2	Đai của các tiểu Sa Di thường đeo. 		125	2	0	30	50	50	31	7	7																36	7	32	50	33	0			38	0		
+Phật ấn Giới Cô 	0	7	0	\spr\item\equip\cap\obj-ma-cap01-1.spr	28	2	2	Đai trên đó có ấn của Phật môn. 		250	3	0	30	75	75	31	9	9																36	13	32	70	33	0			38	0		
+Tăng Già Giới Cô 	0	7	0	\spr\item\equip\cap\obj-ma-cap01-1.spr	28	2	2	Đai của các tiểu Sa Di thường đeo. 		400	4	0	30	100	100	31	11	11																36	19	32	90	33	0			38	0		
+Khôn Lộc mão	0	7	0	\spr\item\equip\cap\obj-ma-cap02-1.spr	28	2	2	Mũ đội bằng bông thượng hạng. 		600	5	0	30	125	125	31	13	13																36	26	32	110	33	0			38	0		
+Lâm Liên Mão	0	7	0	\spr\item\equip\cap\obj-ma-cap02-2.spr	28	2	2	Loại mão làm từ những loại tơ điều thượng hạng. 		900	6	0	30	150	150	31	15	15																36	33	32	130	33	0			38	0		
+Phù Dung Mão	0	7	0	\spr\item\equip\cap\obj-ma-cap02-3.spr	28	2	2	Các Tăng Lữ trung đẳng thường đeo, làm bằng thứ lụa thượng đẳng. 		1250	7	0	30	175	175	31	17	17																36	40	32	150	33	0			38	0		
+Thẩm Luân Mão	0	7	0	\spr\item\equip\cap\obj-ma-cap03-1.spr	28	2	2	Các Tăng Lữ trung đẳng thường đeo, làm bằng thứ lụa thượng đẳng. 		1600	8	0	30	200	200	31	19	19																36	46	32	170	33	0			38	0		
+Niệm Ninh Mão	0	7	0	\spr\item\equip\cap\obj-ma-cap03-2.spr	28	2	2	Các Tăng Lữ thượng đẳng thường đeo. 		2000	9	0	30	225	225	31	21	21																36	53	32	190	33	0			38	0		
+Tỳ Lô mão	0	7	0	\spr\item\equip\cap\obj-ma-cap03-3.spr	28	2	2	Các Tăng Lữ thượng đẳng thường đeo, trên có ấn Phật, Đường Tăng thường đeo nó 		2500	10	0	30	250	250	31	23	23																36	60	32	210	33	0			38	0		
+Mộc Trâm	0	7	1	\spr\item\equip\cap\obj-ma-cap04-1.spr	29	2	2	Loại Trâm Các Đạo sĩ thường dùng. 		50	1	0	30	20	20	31	8	8																36	1	32	20	33	0			38	0	37	4
+Hoàng Dương Mộc Trâm	0	7	1	\spr\item\equip\cap\obj-ma-cap04-1.spr	29	2	2	Loại trâm được tinh chế từ cây Hoàng Dương. 		100	2	0	30	30	30	31	10	10																36	7	32	30	33	0			38	0	37	4
+Càn Khôn kết	0	7	1	\spr\item\equip\cap\obj-ma-cap04-2.spr	28	2	2	Loại đai Các Đạo sĩ thường đeo. 		200	3	0	30	45	45	31	12	12																36	13	32	40	33	0			38	0	37	4
+Thái cực Quán	0	7	1	\spr\item\equip\cap\obj-ma-cap04-3.spr	28	2	2	Loại mũ Các Đạo sĩ thường đeo. 		350	4	0	30	60	60	31	14	14																36	19	32	50	33	0			38	0	37	4
+Bát Quái Cân	0	7	1	\spr\item\equip\cap\obj-ma-cap05-1.spr	28	2	2	Loại khăn Đạo sĩ thường quấn, làm bằng lụa thượng đẳng. 		500	5	0	30	75	75	31	16	16																36	26	32	60	33	0			38	0	37	4
+Càn Khảm Cân	0	7	1	\spr\item\equip\cap\obj-ma-cap05-2.spr	28	2	2	Loại khăn Đạo sĩ thường quấn, làm bằng lụa thượng đẳng.. 		750	6	0	30	90	90	31	18	18																36	33	32	70	33	0			38	0	37	4
+Ngũ Nhạc Quán	0	7	1	\spr\item\equip\cap\obj-ma-cap05-3.spr	28	2	2	Loại mũ Đạo sĩ thường quấn.. 		1000	7	0	30	105	105	31	20	20																36	40	32	80	33	0			38	0	37	4
+Thượng Thanh Quán	0	7	1	\spr\item\equip\cap\obj-ma-cap06-1.spr	28	2	2	Chỉ có những đạo sĩ nào đã tu luyện đến một trình độ nhất định thì mới có thể đội. 		1250	8	0	30	120	120	31	22	22																36	46	32	90	33	0			38	0	37	4
+Tinh Quán	0	7	1	\spr\item\equip\cap\obj-ma-cap06-2.spr	28	2	2	Loại mũ có khắc tên của vị đạo sĩ, thường thấy ở vùng Giang Nam. 		1600	9	0	30	135	135	31	24	24																36	53	32	100	33	0			38	0	37	4
+Ngũ lão quán	0	7	1	\spr\item\equip\cap\obj-ma-cap06-3.spr	28	2	2	Là một trong những loại mũ thượng đẳng. 		2000	10	0	30	150	150	31	26	26																36	60	32	110	33	0			38	0	37	4
+Trúc Lạp	0	7	2	\spr\item\equip\cap\obj-ma-cap07-1.spr	28	2	2	Loại mũ thường thấy ở vùng Giang Nam. 		50	1	0	30	40	40	31	8	8																36	1	32	30	33	20			38	0		
+Ngư Lạp	0	7	2	\spr\item\equip\cap\obj-ma-cap07-1.spr	28	2	2	loại mũ ngư gia thường đội. 		150	2	0	30	68	68	31	10	10																36	7	32	50	33	30			38	0		
+Thẩm Lô Thảo Mão	0	7	2	\spr\item\equip\cap\obj-ma-cap07-2.spr	28	2	2	Loại mũ được tinh chế từ những loài cỏ quý hiếm. 		300	3	0	30	96	96	31	13	13																36	13	32	70	33	40			38	0		
+Chu Tao thảo Mão	0	7	2	\spr\item\equip\cap\obj-ma-cap07-3.spr	28	2	2	Loại mũ được tinh chế từ những loài cỏ quý hiếm. o. 		500	4	0	30	124	124	31	15	15																36	19	32	90	33	50			38	0		
+Huyền Sa Diện Tráo	0	7	2	\spr\item\equip\cap\obj-ma-cap08-1.spr	28	2	2	Loại áo sát thủ thường mặc. 		800	5	0	30	152	152	31	17	17																36	26	32	110	33	60			38	0		
+Thanh Sát diện tráo	0	7	2	\spr\item\equip\cap\obj-ma-cap08-2.spr	28	2	2	Loại áo sát thủ cao cấp thường mặc. 		1200	6	0	30	170	170	31	20	20																36	33	32	130	33	70			38	0		
+Nhân Bì Diện Tráo	0	7	2	\spr\item\equip\cap\obj-ma-cap08-3.spr	28	2	2	Nghe nói sau khi giết người thì lột da làm áo, oán khí cuồn cuộn. 		1750	7	0	30	192	192	31	22	22																36	40	32	150	33	80			38	0		
+Ngũ Độc phát kết	0	7	2	\spr\item\equip\cap\obj-ma-cap09-1.spr	28	2	2	Loại Độc dược chế từ năm loài rắn độc. 		2400	8	0	30	220	220	31	25	25																36	46	32	170	33	90			38	0		
+Bách Độc phát kết	0	7	2	\spr\item\equip\cap\obj-ma-cap09-2.spr	28	2	2	Loại Độc dược chế từ 100 loại hoa có độc. 		3200	9	0	30	248	248	31	27	27																36	53	32	190	33	100			38	0		
+Tu La Phát kết	0	7	2	\spr\item\equip\cap\obj-ma-cap09-3.spr	28	2	2	Là một dị vật trên thế gian, sát khí tỏa ra ngùn ngụt. 		4000	10	0	30	276	276	31	30	30																36	60	32	210	33	110			38	0		
+Nho Cân	0	7	3	\spr\item\equip\cap\obj-ma-cap10-1.spr	28	2	2	Loại khăn các tú tài thường quấn, đi đâu cũng thấy. 		60	1	0	30	40	40	31	8	8																36	1	32	30	33	30			38	0		
+Tiến Kiên Quán	0	7	3	\spr\item\equip\cap\obj-ma-cap10-1.spr	28	2	2	Loại khăn các tú tài thường đội. 		160	2	0	30	70	70	31	10	10																36	7	32	45	33	45			38	0		
+Việt Mỹ Quán	0	7	3	\spr\item\equip\cap\obj-ma-cap10-2.spr	28	2	2	Loại khăn mũ các văn nhân thường đội. 		375	3	0	30	100	100	31	13	13																36	13	32	60	33	60			38	0		
+Phi Yến Quán	0	7	3	\spr\item\equip\cap\obj-ma-cap10-3.spr	28	2	2	Loại mũ rất đẹp, danh sĩ ưa dùng. 		600	4	0	30	130	130	31	15	15																36	19	32	75	33	75			38	0		
+Điêu Thiền Quán	0	7	3	\spr\item\equip\cap\obj-ma-cap11-1.spr	28	2	2	Loại mũ rất đẹp, danh sĩ ưa dùng. 		900	5	0	30	160	160	31	17	17																36	26	32	90	33	90			38	0		
+Lang Tà Quán	0	7	3	\spr\item\equip\cap\obj-ma-cap11-2.spr	28	2	2	Tinh chế bằng thép, đội vào tinh lực tăng lên rất nhanh. 		1250	6	0	30	190	190	31	20	20																36	33	32	105	33	105			38	0		
+Anh Lạc Quán	0	7	3	\spr\item\equip\cap\obj-ma-cap11-3.spr	28	2	2	Loại mũ rất đẹp, được khảm bằng cỏ Anh Lạc, các văn nhân Nho sĩ thường thích đội		1850	7	0	30	220	220	31	22	22																36	40	32	120	33	120			38	0		
+Tử Kim phát Quán	0	7	3	\spr\item\equip\cap\obj-ma-cap12-1.spr	28	2	2	Dùng những loại bạch kim và bảo thạch quý hiếm chế thành, cự kỳ cao quý. 		2500	8	0	30	250	250	31	25	25																36	46	32	135	33	135			38	0		
+Thất Bảo phát Quán	0	7	3	\spr\item\equip\cap\obj-ma-cap12-2.spr	28	2	2	Là loại mũ cao quý, thường do Hoàng Thượng ban tặng. 		3000	9	0	30	280	280	31	27	27																36	53	32	150	33	150			38	0		
+Thông Thiên Phát Quán	0	7	3	\spr\item\equip\cap\obj-ma-cap12-3.spr	28	2	2	Là loại mũ cao quý, chỉ có Hoàng Thượng mới được đội		3750	10	0	30	310	310	31	30	30																36	60	32	165	33	165			38	0		
+Đồng Khôi	0	7	4	\spr\item\equip\cap\obj-ma-cap13-1.spr	29	2	2	Loại khôi làm bằng tinh đồng thượng đẳng. 		185	1	0	30	45	45	31	10	10																36	1	32	35	33	0			38	0		
+Bán Diện Khôi	0	7	4	\spr\item\equip\cap\obj-ma-cap13-1.spr	29	2	2	Loại khôi che một nửa mặt phía trước, có thể chống tên. 		305	2	0	30	75	75	31	13	13																36	7	32	60	33	0			38	0		
+Song Diện Khôi	0	7	4	\spr\item\equip\cap\obj-ma-cap13-2.spr	29	2	2	Loại khôi che kín đầu, chỉ chừa hai lỗ mắt để nhìn. 		560	3	0	30	105	105	31	16	16																36	13	32	85	33	0			38	0		
+Thiết Khôi	0	7	4	\spr\item\equip\cap\obj-ma-cap13-3.spr	29	2	2	Loại khôi làm bằng tinh thép thượng đẳng. 		900	4	0	30	135	135	31	19	19																36	19	32	110	33	0			38	0		
+Tinh Đồng Đầu Khôi	0	7	4	\spr\item\equip\cap\obj-ma-cap14-1.spr	29	2	2	Loại khôi làm bằng tinh đồng thượng đẳng. 		1350	5	0	30	165	165	31	22	22																36	26	32	135	33	0			38	0		
+Cang khôi 	0	7	4	\spr\item\equip\cap\obj-ma-cap14-2.spr	29	2	2	Loại khôi bằng thép nguyên chất. 		1850	6	0	30	195	195	31	25	25																36	33	32	160	33	0			38	0		
+Ngân Khôi	0	7	4	\spr\item\equip\cap\obj-ma-cap14-3.spr	29	2	2	Loại khôi bằng bạc nguyên chất. 		2550	7	0	30	225	225	31	28	28																36	40	32	185	33	0			38	0		
+Tinh Cang Khôi	0	7	4	\spr\item\equip\cap\obj-ma-cap15-1.spr	29	2	2	Loại khôi bằng thép nguyên chất.. 		3250	8	0	30	255	255	31	31	31																36	46	32	210	33	0			38	0		
+Kim Khôi 	0	7	4	\spr\item\equip\cap\obj-ma-cap15-2.spr	31	2	2	Loại khôi giáp bằng vàng, khả năng phòng ngự rất cao. 		4050	9	0	30	285	285	31	34	34																36	53	32	235	33	0			38	0		
+Yểm Nhật khôi	0	7	4	\spr\item\equip\cap\obj-ma-cap15-3.spr	31	2	2	Loại khôi giáp bằng vàng, khả năng phòng ngự rất cao. 		5000	10	0	30	315	315	31	37	37																36	60	32	260	33	0			38	0		
+Phá Bố Cân	0	7	5	\spr\item\equip\cap\obj-ma-cap16-1.spr	28	2	2	Loại khăn những người an mày thường quấn trên đầu, rất rách nát. 		30	1	0	30	25	25	31	8	8																36	1	32	30	33	20			38	0		
+Bát Phương Cân	0	7	5	\spr\item\equip\cap\obj-ma-cap16-1.spr	28	2	2	Loại khăn những người an mày thường quấn trên đầu, hình như cũng không có công dụng gì. 		80	2	0	30	50	50	31	10	10																36	7	32	45	33	25			38	0		
+Tiêu Diêu Cân	0	7	5	\spr\item\equip\cap\obj-ma-cap16-2.spr	28	2	2	Loại khăn những người an mày thường quấn trên đầu. 		185	3	0	30	75	75	31	13	13																36	13	32	60	33	30			38	0		
+Lộ Thiên Cân	0	7	5	\spr\item\equip\cap\obj-ma-cap16-3.spr	28	2	2	Loại khăn những người ăn mày thường quấn trên đầu, rất thông dụng		300	4	0	30	100	100	31	15	15																36	19	32	75	33	35			38	0		
+Bạch Thực Hoàn	0	7	5	\spr\item\equip\cap\obj-ma-cap17-1.spr	28	2	2	Vòng đeo trên cổ, tượng trưng cho đẳng cấp Cái Bang. 		450	5	0	30	125	125	31	17	17																36	26	32	90	33	40			38	0		
+Lưu Ly Hoàn	0	7	5	\spr\item\equip\cap\obj-ma-cap17-2.spr	28	2	2	Loại vòng đeo có khảm nhiều ngọc Lưu Ly. 		600	6	0	30	150	150	31	20	20																36	33	32	105	33	45			38	0		
+Song Tầng Lưu Ly Hoàn	0	7	5	\spr\item\equip\cap\obj-ma-cap17-3.spr	28	2	2	Loại vòng đeo có khảm nhiều ngọc Lưu Ly, có hai lớp. 		900	7	0	30	175	175	31	22	22																36	40	32	120	33	50			38	0		
+Tín nhớa Hoàn	0	7	5	\spr\item\equip\cap\obj-ma-cap18-1.spr	28	2	2	Loại vòng đeo thể hiện tinh thần của Cái Bang. 		1250	8	0	30	200	200	31	25	25																36	46	32	135	33	55			38	0		
+Tình nhớa Hoàn	0	7	5	\spr\item\equip\cap\obj-ma-cap18-2.spr	28	2	2	Loại vòng đeo thể hiện tinh thần của Cái Bang. 		1500	9	0	30	225	225	31	27	27																36	53	32	150	33	60			38	0		
+Trích Tinh hoàn	0	7	5	\spr\item\equip\cap\obj-ma-cap18-3.spr	28	2	2	Loại vòng đeo có khảm nhiều ngọc Lưu Ly, bảo vật của Cái Bang. 		1850	10	0	30	250	250	31	30	30																36	60	32	165	33	65			38	0		
+Bố Cân	0	7	6	\spr\item\equip\cap\obj-ma-cap19-1.spr	28	2	2	Loại khăn thường đội của những người bình dân. 		60	1	0	30	20	20	31	8	8																36	1	32	0	33	20			38	0		
+Bình Đỉnh Cân	0	7	6	\spr\item\equip\cap\obj-ma-cap19-1.spr	28	2	2	Loại khăn thường đội của những người bình dân nhưng đẳng cấp cao hơn một chút so với Bố Cân. 		160	2	0	30	40	40	31	10	10																36	7	32	0	33	25			38	0		
+Bố Nhúng Cân	0	7	6	\spr\item\equip\cap\obj-ma-cap19-1.spr	28	2	2	Loại khăn của những người bình dân, tương đối ấm. 		375	3	0	30	60	60	31	13	13																36	13	32	0	33	30			38	0		
+Nhạn Vũ Cân	0	7	6	\spr\item\equip\cap\obj-ma-cap19-1.spr	28	2	2	Nghe nói dùng lông chim nhạn dệt thành, thực tế chỉ là làm từ những lông chim bình thường mà thôi. 		600	4	0	30	80	80	31	15	15																36	19	32	0	33	35			38	0		
+Y Tơ Phát Đái	0	7	6	\spr\item\equip\cap\obj-ma-cap20-1.spr	28	2	2	Dùng loại tơ tinh phẩm dệt thành, kiểu dáng rất đẹp. 		900	5	0	30	100	100	31	17	17																36	26	32	0	33	40			38	0		
+Kim Tơ Quán	0	7	6	\spr\item\equip\cap\obj-ma-cap20-2.spr	28	2	2	Được làm bằng tơ, tính bảo vệ rất tốt.		1250	6	0	30	120	120	31	20	20																36	33	32	0	33	45			38	0		
+Chu Khởi Quán	0	7	6	\spr\item\equip\cap\obj-ma-cap20-3.spr	28	2	2	Loại mũ dệt bằng tơ thượng phẩm, kiểu dáng rất đẹp. 		1850	7	0	30	140	140	31	22	22																36	40	32	0	33	50			38	0		
+Doanh Giác Mão	0	7	6	\spr\item\equip\cap\obj-ma-cap21-1.spr	28	2	2	Loại mũ dệt bằng tơ thượng phẩm có điểm thêm nhiều hạt ngọc nhỏ, giá rất đắt. 		2500	8	0	30	160	160	31	25	25																36	46	32	0	33	55			38	0		
+Tàm Tơ Mão	0	7	6	\spr\item\equip\cap\obj-ma-cap21-2.spr	28	2	2	Loại mũ dệt bằng tơ thượng phẩm, phong cách quý phái. 		3000	9	0	30	180	180	31	27	27																36	53	32	0	33	60			38	0		
+Ô Tàm Mão	0	7	6	\spr\item\equip\cap\obj-ma-cap21-3.spr	28	2	2	Loại mũ dệt bằng tơ Ô Tầm thượng phẩm, phong cách quý phái. 		3750	10	0	30	200	200	31	30	30																36	60	32	0	33	65			38	0		
+Thích Ni Mão	0	7	7	\spr\item\equip\cap\obj-fm-cap01-1.spr	28	2	2	Loại mũ các ni cô thường đội. 		50	1	0	30	25	25	31	5	5																36	1	32	30					38	1		
+Thích Ni Mão	0	7	7	\spr\item\equip\cap\obj-fm-cap01-1.spr	28	2	2	Loại mũ các ni cô thường đội. 		125	2	0	30	50	50	31	7	7																36	7	32	50					38	1		
+Thích Ni Mão	0	7	7	\spr\item\equip\cap\obj-fm-cap01-1.spr	28	2	2	Loại mũ các ni cô thường đội. 		250	3	0	30	75	75	31	9	9																36	13	32	70					38	1		
+Thích Ni Mão	0	7	7	\spr\item\equip\cap\obj-fm-cap01-1.spr	28	2	2	Loại mũ các ni cô thường đội. 		400	4	0	30	100	100	31	11	11																36	19	32	90					38	1		
+Thanh Mão	0	7	7	\spr\item\equip\cap\obj-fm-cap02-1.spr	28	2	2	Loại mũ màu xanh của Phật gia. 		600	5	0	30	125	125	31	13	13																36	26	32	110					38	1		
+Thanh Anh Mão	0	7	7	\spr\item\equip\cap\obj-fm-cap02-2.spr	28	2	2	Loại mũ màu xanh của Phật gia, có tua rũ xuống. 		900	6	0	30	150	150	31	15	15																36	33	32	130					38	1		
+Thiên Thanh Mão	0	7	7	\spr\item\equip\cap\obj-fm-cap02-3.spr	28	2	2	Loại mũ màu xanh của Phật gia, thanh thoát cao quý. 		1250	7	0	30	175	175	31	17	17																36	40	32	150					38	1		
+Xích ảnh phát Quán	0	7	7	\spr\item\equip\cap\obj-fm-cap03-1.spr	28	2	2	Loại mũ cao cấp của Phật gia, dùng trong những lúc nghiêm trang. 		1600	8	0	30	200	200	31	19	19																36	46	32	170					38	1		
+Vô Tướng Pháp Quán	0	7	7	\spr\item\equip\cap\obj-fm-cap03-2.spr	28	2	2	Loại mũ cao cấp của Phật gia, dùng trong những lúc nghiêm trang. 		2000	9	0	30	225	225	31	21	21																36	53	32	190					38	1		
+Quan Âm Phát Quán	0	7	7	\spr\item\equip\cap\obj-fm-cap03-3.spr	28	2	2	Loại mũ cao cấp của Phật gia. 		2500	10	0	30	250	250	31	23	23																36	60	32	210					38	1		
+Ngân Thoa	0	7	8	\spr\item\equip\cap\obj-fm-cap04-1.spr	30	2	2	Loại trâm cài tóc bằng bạc. 		50	1	0	30	20	20	31	8	8																36	1	32	0	33	20			38	1		
+Ngân Liêm Thoa	0	7	8	\spr\item\equip\cap\obj-fm-cap04-1.spr	30	2	2	Loại trâm cài tóc bằng bạc. 		100	2	0	30	40	40	31	10	10																36	7	32	0	33	25			38	1		
+Ngân Liệm Thoa	0	7	8	\spr\item\equip\cap\obj-fm-cap04-2.spr	30	2	2	Loại trâm cài tóc bằng bạc. 		200	3	0	30	60	60	31	13	13																36	13	32	0	33	30			38	1		
+Ngân Hoàn Thoa	0	7	8	\spr\item\equip\cap\obj-fm-cap04-3.spr	30	2	2	Loại trâm cài tóc bằng bạc. 		350	4	0	30	80	80	31	15	15																36	19	32	0	33	35			38	1		
+Kim Thoa	0	7	8	\spr\item\equip\cap\obj-fm-cap05-1.spr	30	2	2	Loại trâm cài tóc bằng bạc. 		500	5	0	30	100	100	31	17	17																36	26	32	0	33	40			38	1		
+Kim Hoàn Thoa	0	7	8	\spr\item\equip\cap\obj-fm-cap05-2.spr	30	2	2	Loại trâm cài tóc bằng bạc, dáng hơi tròn. 		750	6	0	30	120	120	31	20	20																36	33	32	0	33	45			38	1		
+Kim Bộ Dao	0	7	8	\spr\item\equip\cap\obj-fm-cap05-3.spr	30	2	2	Loại trâm cài tóc bằng vàng. 		1000	7	0	30	140	140	31	22	22																36	40	32	0	33	50			38	1		
+Phỉ Thúy Thoa	0	7	8	\spr\item\equip\cap\obj-fm-cap06-1.spr	30	2	2	Loại trâm cài tóc bằng lụa, có điểm vàng. 		1250	8	0	30	160	160	31	25	25																36	46	32	0	33	55			38	1		
+Thái cực Quán	0	7	8	\spr\item\equip\cap\obj-fm-cap06-2.spr	30	2	2	Là Một loại mũ của các đạo sĩ thường đội, có thể trừ yêu diệt quái. 		1600	9	0	30	180	180	31	27	27																36	53	32	0	33	60			38	1		
+Âm Dương Vô Cực quán	0	7	8	\spr\item\equip\cap\obj-fm-cap06-3.spr	30	2	2	Bảo vật của các đạo gia. 		2000	10	0	30	200	200	31	30	30																36	60	32	0	33	65			38	1		
+BìTrụ 	0	7	9	\spr\item\equip\cap\obj-fm-cap07-1.spr	28	2	2	Loại mũ bảo hộ được tinh chế từ những loại da thú, có khả năng tấn công và phòng ngự rất tốt. 		50	1	0	30	25	25	31	8	8																36	1	32	30	33	20			38	1		
+Đồng Trụ 	0	7	9	\spr\item\equip\cap\obj-fm-cap07-1.spr	28	2	2	Loại giáp trụ bằng đồng, các sĩ binh thường mặc. 		150	2	0	30	50	50	31	10	10																36	7	32	45	33	25			38	1		
+Tinh Đồng Trụ 	0	7	9	\spr\item\equip\cap\obj-fm-cap07-2.spr	28	2	2	Loại khôi được tinh chế bằng đồng. 		300	3	0	30	75	75	31	13	13																36	13	32	60	33	30			38	1		
+Xích Đồn Bì Mão	0	7	9	\spr\item\equip\cap\obj-fm-cap07-3.spr	28	2	2	Loại mũ bảo hộ được làm từ da sư tử biển, tính phòng ngự tất cao. 		500	4	0	30	100	100	31	15	15																36	19	32	75	33	35			38	1		
+Thú Cốt Trâm	0	7	9	\spr\item\equip\cap\obj-fm-cap08-1.spr	30	2	2	Loại Trâm làm bằng xương thú. 		800	5	0	30	125	125	31	17	17																36	26	32	90	33	40			38	1		
+Tử Cốt Trâm	0	7	9	\spr\item\equip\cap\obj-fm-cap08-2.spr	30	2	2	Loại Trâm làm bằng xương thú. 		1200	6	0	30	150	150	31	20	20																36	33	32	105	33	45			38	1		
+Huyền Cốt Trâm	0	7	9	\spr\item\equip\cap\obj-fm-cap08-3.spr	30	2	2	Loại Trâm làm bằng xương thú, rất quý hiếm. 		1750	7	0	30	175	175	31	22	22																36	40	32	120	33	50			38	1		
+Hổ BìDiện Tráo	0	7	9	\spr\item\equip\cap\obj-fm-cap09-1.spr	28	2	2	Loại mũ phòng hộ thượng đẳng bằng da Hổ. 		2400	8	0	30	200	200	31	25	25																36	46	32	135	33	55			38	1		
+Điêu Bì Diện Tráo	0	7	9	\spr\item\equip\cap\obj-fm-cap09-2.spr	28	2	2	Loại mũ phòng hộ thượng đẳng bằng da chồn. 		3200	9	0	30	225	225	31	27	27																36	53	32	150	33	60			38	1		
+Huyền Tê Diện Tráo	0	7	9	\spr\item\equip\cap\obj-fm-cap09-3.spr	28	2	2	Loại mũ phòng hộ thượng đẳng bằng da tê giác, cực kỳ quý hiếm. 		4000	10	0	30	250	250	31	30	30																36	60	32	165	33	65			38	1		
+Thô Thiết Đầu Hoàn	0	7	10	\spr\item\equip\cap\obj-fm-cap10-1.spr	28	2	2	Loại mũ bảo hộ tinh chế từ thép, khả năng phòng ngự rất cao. 		60	1	0	30	25	25	31	8	8																36	1	32	30	33	20			38	1		
+Tế Thiết Đầu Hoàn	0	7	10	\spr\item\equip\cap\obj-fm-cap10-1.spr	28	2	2	Loại mũ bảo hộ tinh chế từ thép, khả năng phòng ngự rất cao. 		160	2	0	30	50	50	31	10	10																36	7	32	45	33	25			38	1		
+Hoàng Đồng Đầu Hoàn	0	7	10	\spr\item\equip\cap\obj-fm-cap10-2.spr	28	2	2	Loại mũ bảo hộ tinh chế từ đồng, khả năng phòng ngự rất cao		375	3	0	30	75	75	31	13	13																36	13	32	60	33	30			38	1		
+Lục Ngọc Đầu Hoàn	0	7	10	\spr\item\equip\cap\obj-fm-cap10-3.spr	28	2	2	Loại mũ bảo hộ tinh chế từ thép có khảm ngọc. 		600	4	0	30	100	100	31	15	15																36	19	32	75	33	35			38	1		
+Kê Vĩ Thoa	0	7	10	\spr\item\equip\cap\obj-fm-cap11-1.spr	30	2	2	Loại thoa được làm từ đuôi chim, rất nữ tính. 		900	5	0	30	125	125	31	17	17																36	26	32	90	33	40			38	1		
+Anh vũ Thoa	0	7	10	\spr\item\equip\cap\obj-fm-cap11-2.spr	30	2	2	Loại trâm thoa làm từ lông chim anh Vũ, rất đẹp. 		1250	6	0	30	150	150	31	20	20																36	33	32	105	33	45			38	1		
+Bàn Xà Thoa	0	7	10	\spr\item\equip\cap\obj-fm-cap11-3.spr	30	2	2	Loại trâm thoa được mài từ bảo thạch, trộn lẫn với da rắn, cực kỳ cao quý. 		1850	7	0	30	175	175	31	22	22																36	40	32	120	33	50			38	1		
+Chu Sa Đầu Hoàn	0	7	10	\spr\item\equip\cap\obj-fm-cap12-1.spr	28	2	2	Loại mũ bảo hộ tinh chế từ thép, có khảm rất nhiều loại đá quý 		2500	8	0	30	200	200	31	25	25																36	46	32	135	33	55			38	1		
+Minh Châu Đầu Hoàn	0	7	10	\spr\item\equip\cap\obj-fm-cap12-2.spr	28	2	2	Loại mũ bảo hộ tinh chế từ vàng, có khảm rất nhiều hạt Dạ Minh Châu. 		3000	9	0	30	225	225	31	27	27																36	53	32	150	33	60			38	1		
+Long Huyết Đầu hoàn	0	7	10	\spr\item\equip\cap\obj-fm-cap12-3.spr	28	2	2	Loại mũ bảo hộ tinhchế từ vàng cực kỳ quý hiếm. 		3750	10	0	30	250	250	31	30	30																36	60	32	165	33	65			38	1		
+Viên Mão	0	7	11	\spr\item\equip\cap\obj-fm-cap13-1.spr	28	2	2	Một loại mũ thông thường. 		185	1	0	30	20	20	31	8	8																36	1	32	0	33	20			38	1		
+Đường Mão	0	7	11	\spr\item\equip\cap\obj-fm-cap13-1.spr	28	2	2	Một loại mũ thông thường. 		305	2	0	30	40	40	31	10	10																36	7	32	0	33	25			38	1		
+Cân Quản Mão	0	7	11	\spr\item\equip\cap\obj-fm-cap13-2.spr	28	2	2	Loại mũ thông thường, ai cũng có thể đội. 		560	3	0	30	60	60	31	13	13																36	13	32	0	33	30			38	1		
+Tỷ Giác Mão	0	7	11	\spr\item\equip\cap\obj-fm-cap13-3.spr	28	2	2	Một loại mũ tương đối cao cấp. 		900	4	0	30	80	80	31	15	15																36	19	32	0	33	35			38	1		
+Thanh Phụng Quán	0	7	11	\spr\item\equip\cap\obj-fm-cap14-1.spr	28	2	2	Một loại khăn mà các nữ tướng rất thích quấn. 		1350	5	0	30	100	100	31	17	17																36	26	32	0	33	40			38	1		
+Kim Phụng Quán	0	7	11	\spr\item\equip\cap\obj-fm-cap14-2.spr	28	2	2	Một loại khăn được dệt từ Kim Tơ. 		1850	6	0	30	120	120	31	20	20																36	33	32	0	33	45			38	1		
+Song Phụng Triều Thiên Quán	0	7	11	\spr\item\equip\cap\obj-fm-cap14-3.spr	28	2	2	Loại mũ bảo hộ tinh chế từ vàng, trùm kín cả đầu. 		2550	7	0	30	140	140	31	22	22																36	40	32	0	33	50			38	1		
+Phỉ Thúy Khôi	0	7	11	\spr\item\equip\cap\obj-fm-cap15-1.spr	31	2	2	Loại mũ bảo hộ tinh chế từ vàng, trùm kín cả đầu. 		3250	8	0	30	160	160	31	25	25																36	46	32	0	33	55			38	1		
+Giải Trại Khôi	0	7	11	\spr\item\equip\cap\obj-fm-cap15-2.spr	31	2	2	Loại mũ đã được yếm bùa chú, tượng trưng cho quyền lực. 		4050	9	0	30	180	180	31	27	27																36	53	32	0	33	60			38	1		
+Long Lân Khôi	0	7	11	\spr\item\equip\cap\obj-fm-cap15-3.spr	31	2	2	Khôi phát ra hào quang như rồng lân uốn lượn, Vừa nhìn đã biết ngay là một phẩm vật cực kỳ quý hiếm. 		5000	10	0	30	200	200	31	30	30																36	60	32	0	33	65			38	1		
+Bố Mão	0	7	12	\spr\item\equip\cap\obj-fm-cap16-1.spr	28	2	2	Loại mũ thông thường. 		30	1	0	30	45	45	31	10	10																36	1	32	35	33	0			38	1		
+Viên Đỉnh Mão	0	7	12	\spr\item\equip\cap\obj-fm-cap16-1.spr	28	2	2	Loại mũ bằng vải có đỉnh tròn. 		80	2	0	30	75	75	31	13	13																36	7	32	60	33	0			38	1		
+Phạm Văn Mão	0	7	12	\spr\item\equip\cap\obj-fm-cap16-2.spr	28	2	2	Loại áo truyền thống của Phật gia, trên đầu có ấn Phật. 		185	3	0	30	105	105	31	16	16																36	13	32	85	33	0			38	1		
+Thanh Văn Khôi	0	7	12	\spr\item\equip\cap\obj-fm-cap16-3.spr	28	2	2	Loại khôi có rất nhiều hoa văn. 		300	4	0	30	135	135	31	19	19																36	19	32	110	33	0			38	1		
+Hồng Anh Thoa	0	7	12	\spr\item\equip\cap\obj-fm-cap17-1.spr	30	2	2	Loại thoa có các tua nhỏ bằng lông chim rũ xuống, cao quý mỹ lệ. 		450	5	0	30	165	165	31	22	22																36	26	32	135	33	0			38	1		
+Xích Huyết Thoa	0	7	12	\spr\item\equip\cap\obj-fm-cap17-2.spr	30	2	2	Một loại trâm thoa quý hiếm, có màu đỏ như huyết. 		600	6	0	30	195	195	31	25	25																36	33	32	160	33	0			38	1		
+Lưu Ly Thoa	0	7	12	\spr\item\equip\cap\obj-fm-cap17-3.spr	30	2	2	Thoa làm từ ngọc Lưu Ly, cực kỳ quý hiếm. 		900	7	0	30	225	225	31	28	28																36	40	32	185	33	0			38	1		
+Lộc nhĩ Thoa	0	7	12	\spr\item\equip\cap\obj-fm-cap18-1.spr	30	2	2	Thoa làm từ gạc hươu, vừa đẹp vừa hữu dụng. 		1250	8	0	30	255	255	31	31	31																36	46	32	210	33	0			38	1		
+Lam Tinh Thoa	0	7	12	\spr\item\equip\cap\obj-fm-cap18-2.spr	30	2	2	Thoa có khảm thủy tinh, cực kỳ quý hiếm. 		1500	9	0	30	285	285	31	34	34																36	53	32	235	33	0			38	1		
+Thanh Tinh Thoa	0	7	12	\spr\item\equip\cap\obj-fm-cap18-3.spr	30	2	2	Thoa có khảm thủy tinh xanh, ánh sáng huyền ảo, cực kỳ quý hiếm		1850	10	0	30	315	315	31	37	37																36	60	32	260	33	0			38	1		
+Hoàng Bố Phát Đái	0	7	13	\spr\item\equip\cap\obj-fm-cap19-1.spr	28	2	2	Một loại đai thắt thông thường. 		60	1	0	30	25	25	31	8	8																36	1	32	30	33	20			38	1		
+Hoàng Bố Phát Đái	0	7	13	\spr\item\equip\cap\obj-fm-cap19-1.spr	28	2	2	Một loại đai thắt thông thường. 		160	2	0	30	50	50	31	10	10																36	7	32	45	33	25			38	1		
+Hoàng Bố Phát Đái	0	7	13	\spr\item\equip\cap\obj-fm-cap19-1.spr	28	2	2	Một loại đai thắt thông thường. 		375	3	0	30	75	75	31	13	13																36	13	32	60	33	30			38	1		
+Hoàng Bố Phát Đái	0	7	13	\spr\item\equip\cap\obj-fm-cap19-1.spr	28	2	2	Một loại đai thắt thông thường. 		600	4	0	30	100	100	31	15	15																36	19	32	75	33	35			38	1		
+Hoàng Đồng Phát Xoa	0	7	13	\spr\item\equip\cap\obj-fm-cap20-1.spr	30	2	2	Loại trâm cài bằng đồng, giá trị tầm thường. 		900	5	0	30	125	125	31	17	17																36	26	32	90	33	40			38	1		
+Hồng Mã Não Phát Xoa	0	7	13	\spr\item\equip\cap\obj-fm-cap20-2.spr	30	2	2	Loại trâm cài bằng Mã Não pha lẫn nhiều loại bảo thạch. 		1250	6	0	30	150	150	31	20	20																36	33	32	105	33	45			38	1		
+Thanh Lưu Ly Phát Xoa	0	7	13	\spr\item\equip\cap\obj-fm-cap20-3.spr	30	2	2	Loại trâm cài bằng Lưu Ly pha lẫn nhiều loại bảo thạch. 		1850	7	0	30	175	175	31	22	22																36	40	32	120	33	50			38	1		
+Huy Thủy Khôi	0	7	13	\spr\item\equip\cap\obj-fm-cap21-1.spr	29	2	2	Loại khôi giáp chỉ dành riêng cho các tướng lĩnh chỉ huy. 		2500	8	0	30	200	200	31	25	25																36	46	32	135	33	55			38	1		
+Phụng Nhãn Khôi	0	7	13	\spr\item\equip\cap\obj-fm-cap21-2.spr	29	2	2	Loại khôi giáp có hình dáng như đầu chim phụng. 		3000	9	0	30	225	225	31	27	27																36	53	32	150	33	60			38	1		
+Kim Phụng Triển Sí 	0	7	13	\spr\item\equip\cap\obj-fm-cap21-3.spr	29	2	2	Loại khôi giáp có hình dáng như đầu chim phụng, chỉ dành cho tướng lĩnh. 		3750	10	0	30	250	250	31	30	30																36	60	32	165	33	65			38	1		

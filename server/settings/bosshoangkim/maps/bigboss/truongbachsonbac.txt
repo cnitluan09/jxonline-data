@@ -1,0 +1,5 @@
+﻿MAPID	POSX	POSY	MAPNAME
+322	1938	3957	Trường Bạch Sơn Bắc
+322	1697	3511	Trường Bạch Sơn Bắc
+322	1595	3976	Trường Bạch Sơn Bắc
+322	2046	3351	Trường Bạch Sơn Bắc

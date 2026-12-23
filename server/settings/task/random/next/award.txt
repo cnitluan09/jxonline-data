@@ -1,0 +1,237 @@
+﻿TaskName	AwardType	AwardText	Genre	Detail	Particular	Level	GoodsFive	Quality	GoodsNum	MoneyNum	ExpNum	ReputeNum	AwardTask	SelectEvent	ArrayID	ArrayRate	AilledAward
+Tên nhiệm vụ 	Loại hình phần thưởng	tên phần thưởng	Tổng loại	Phân loại	Loại nhỏ 	đẳng cấp	Ngũ Hành	Trang bị Hoàng Kim	Số lượng vật phẩm	Tiền	kinh nghiệm 	Danh vọng	Tên nhiệm vụ bắt đầu	Chọn ngẫu nhiên trong sự kiện	ID phân bố 	tỷ lệ phân bố 	hệ thống phần thưởng
+Ngẫu nhiên_Mật Đồ_Thu thập Dược hoàn 	vật phẩm 	Phúc Duyên Lộ (Tiểu) 	6	1	122	1	0		1						1	30	
+Ngẫu nhiên_Mật Đồ_Thu thập Dược hoàn 	vật phẩm 	Phúc Duyên Lộ (Trung) 	6	1	123	1	0		1						1	50	
+Ngẫu nhiên_Mật Đồ_Thu thập Dược hoàn 	vật phẩm 	Phúc Duyên Lộ (Đại) 	6	1	124	1	0		1						1	18	
+Ngẫu nhiên_Mật Đồ_Thu thập Dược hoàn 	vật phẩm 	Thần bí khoáng thạch	6	1	398	1	0		1						1	2	
+Ngẫu nhiên_Mật Đồ_Thu thập Dược hoàn 	Tàng Bảo Đồ	Tàng Bảo Đồ													2	65	
+Ngẫu nhiên_Mật Đồ_Thu thập Dược hoàn 	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	35	
+Ngẫu nhiên_Mật Đồ_Thu thập Dược hoàn 	kinh nghiệm 	1000000 kinh nghiệm									1000000						
+
+Ngẫu nhiên_Mật Đồ_Thu thập Sát Thủ Giản	vật phẩm 	Huyền Tinh cấp 4	6	1	147	4	0		1						1	60	
+Ngẫu nhiên_Mật Đồ_Thu thập Sát Thủ Giản	vật phẩm 	Huyền tinh cấp 5	6	1	147	5	0		1						1	33	
+Ngẫu nhiên_Mật Đồ_Thu thập Sát Thủ Giản	vật phẩm 	Huyền Tinh cấp 6	6	1	147	6	0		1						1	5	
+Ngẫu nhiên_Mật Đồ_Thu thập Sát Thủ Giản	vật phẩm 	Huyền Tinh cấp 7	6	1	147	7	0		1						1	1.5	
+Ngẫu nhiên_Mật Đồ_Thu thập Sát Thủ Giản	vật phẩm 	Huyền tinh cấp 8	6	1	147	8	0		1						1	0.5	
+Ngẫu nhiên_Mật Đồ_Thu thập Sát Thủ Giản	Tàng Bảo Đồ	Tàng Bảo Đồ													2	50	
+Ngẫu nhiên_Mật Đồ_Thu thập Sát Thủ Giản	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	50
+Ngẫu nhiên_Mật Đồ_Thu thập Sát Thủ Giản	kinh nghiệm 	1000000 kinh nghiệm									1000000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập Khoáng Thạch	vật phẩm 	Huyền Tinh cấp 4	6	1	147	4	0		1						1	35
+Ngẫu nhiên_Mật Đồ_Thu thập Khoáng Thạch	vật phẩm 	Huyền tinh cấp 5	6	1	147	5	0		1						1	45
+Ngẫu nhiên_Mật Đồ_Thu thập Khoáng Thạch	vật phẩm 	Huyền Tinh cấp 6	6	1	147	6	0		1						1	16
+Ngẫu nhiên_Mật Đồ_Thu thập Khoáng Thạch	vật phẩm 	Huyền Tinh cấp 7	6	1	147	7	0		1						1	3
+Ngẫu nhiên_Mật Đồ_Thu thập Khoáng Thạch	vật phẩm 	Huyền tinh cấp 8	6	1	147	8	0		1						1	1
+Ngẫu nhiên_Mật Đồ_Thu thập Khoáng Thạch	Tàng Bảo Đồ	Tàng Bảo Đồ													2	90
+Ngẫu nhiên_Mật Đồ_Thu thập Khoáng Thạch	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	10
+Ngẫu nhiên_Mật Đồ_Thu thập Khoáng Thạch	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập Hoa hồng	vật phẩm 	Bách Quả Lộ 	6	1	73	1	0		1						1	20
+Ngẫu nhiên_Mật Đồ_Thu thập Hoa hồng	vật phẩm 	Thiên sơn  Bảo Lộ 	6	1	72	1	0		1						1	20
+Ngẫu nhiên_Mật Đồ_Thu thập Hoa hồng	vật phẩm 	Tiên Thảo Lộ 	6	1	71	1	0		1						1	40
+Ngẫu nhiên_Mật Đồ_Thu thập Hoa hồng	vật phẩm 	Phúc Duyên Lộ (Đại) 	6	1	124	1	0		1						1	20
+Ngẫu nhiên_Mật Đồ_Thu thập Hoa hồng	Tàng Bảo Đồ	Tàng Bảo Đồ													2	75	
+Ngẫu nhiên_Mật Đồ_Thu thập Hoa hồng	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	25	
+Ngẫu nhiên_Mật Đồ_Thu thập Hoa hồng	kinh nghiệm 	500.000 kinh nghiệm									500000						
+
+Ngẫu nhiên_Mật Đồ_Thu thập Định Quốc Đồ Phổ 	vật phẩm 	Huyền tinh cấp 5	6	1	147	5	0		1						1	40	
+Ngẫu nhiên_Mật Đồ_Thu thập Định Quốc Đồ Phổ 	vật phẩm 	Huyền Tinh cấp 6	6	1	147	6	0		1						1	50	
+Ngẫu nhiên_Mật Đồ_Thu thập Định Quốc Đồ Phổ 	vật phẩm 	Huyền Tinh cấp 7	6	1	147	7	0		1						1	6.5	
+Ngẫu nhiên_Mật Đồ_Thu thập Định Quốc Đồ Phổ 	vật phẩm 	Huyền tinh cấp 8	6	1	147	8	0		1						1	3	
+Ngẫu nhiên_Mật Đồ_Thu thập Định Quốc Đồ Phổ 	vật phẩm 	Huyền Tinh cấp 9	6	1	147	9	0		1						1	0.5	
+Ngẫu nhiên_Mật Đồ_Thu thập Định Quốc Đồ Phổ 	kinh nghiệm 	1000000 kinh nghiệm									1000000						
+Ngẫu nhiên_Mật Đồ_Thu thập Định Quốc Đồ Phổ 	Tàng Bảo Đồ	Tàng Bảo Đồ															
+
+Ngẫu nhiên_Mật Đồ_Thu thập An Bang Đồ Phổ 	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Định Quốc Đồ Phổ 
+
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Đường Môn) 	vật phẩm 	Tẩy Tủy Kinh	6	1	22	1	0		1						1	50	
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Đường Môn) 	vật phẩm 	Võ Lâm Mật Tịch	6	1	26	1	0		1						1	50	
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Đường Môn) 	Tàng Bảo Đồ	Tàng Bảo Đồ													2	60
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Đường Môn) 	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	40
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Đường Môn) 	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Ngũ Độc) 	vật phẩm 	Tẩy Tủy Kinh	6	1	22	1	0		1						1	90
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Ngũ Độc) 	vật phẩm 	Võ Lâm Mật Tịch	6	1	26	1	0		1						1	10
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Ngũ Độc) 	Tàng Bảo Đồ	Tàng Bảo Đồ													2	60
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Ngũ Độc) 	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	40
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Ngũ Độc) 	kinh nghiệm 	1000000 kinh nghiệm									1000000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Nga Mi) 	vật phẩm 	Tẩy Tủy Kinh	6	1	22	1	0		1						1	90
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Nga Mi) 	vật phẩm 	Võ Lâm Mật Tịch	6	1	26	1	0		1						1	10
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Nga Mi) 	Tàng Bảo Đồ	Tàng Bảo Đồ														
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng (Nga Mi) 	kinh nghiệm 	1000000 kinh nghiệm									1000000					
+
+Ngẫu nhiên_Mật Đồ_Thu thậpThúy Yên Mật tịch kỹ năng	vật phẩm 	Tẩy Tủy Kinh	6	1	22	1	0		1						1	90
+Ngẫu nhiên_Mật Đồ_Thu thậpThúy Yên Mật tịch kỹ năng	vật phẩm 	Võ Lâm Mật Tịch	6	1	26	1	0		1						1	10
+Ngẫu nhiên_Mật Đồ_Thu thậpThúy Yên Mật tịch kỹ năng	Tàng Bảo Đồ	Tàng Bảo Đồ													2	60
+Ngẫu nhiên_Mật Đồ_Thu thậpThúy Yên Mật tịch kỹ năng	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	40
+Ngẫu nhiên_Mật Đồ_Thu thậpThúy Yên Mật tịch kỹ năng	kinh nghiệm 	1000000 kinh nghiệm									1000000					
+
+Ngẫu nhiên_Mật Đồ_Thu thậpCái Bang Mật tịch kỹ năng	vật phẩm 	Tẩy Tủy Kinh	6	1	22	1	0		1						1	90
+Ngẫu nhiên_Mật Đồ_Thu thậpCái Bang Mật tịch kỹ năng	vật phẩm 	Võ Lâm Mật Tịch	6	1	26	1	0		1						1	10
+Ngẫu nhiên_Mật Đồ_Thu thậpCái Bang Mật tịch kỹ năng	Tàng Bảo Đồ	Tàng Bảo Đồ													2	60
+Ngẫu nhiên_Mật Đồ_Thu thậpCái Bang Mật tịch kỹ năng	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	40
+Ngẫu nhiên_Mật Đồ_Thu thậpCái Bang Mật tịch kỹ năng	kinh nghiệm 	1000000 kinh nghiệm									1000000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Nhẫn	vật phẩm 	Tẩy Tủy Kinh	6	1	22	1	0		1						1	90
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Nhẫn	vật phẩm 	Võ Lâm Mật Tịch	6	1	26	1	0		1						1	10
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Nhẫn	Tàng Bảo Đồ	Tàng Bảo Đồ														
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Nhẫn	kinh nghiệm 	1000000 kinh nghiệm									1000000					
+
+Ngẫu nhiên_Mật Đồ_Thu thậpVõ Đang Mật tịch kỹ năng	vật phẩm 	Tẩy Tủy Kinh	6	1	22	1	0		1						1	90
+Ngẫu nhiên_Mật Đồ_Thu thậpVõ Đang Mật tịch kỹ năng	vật phẩm 	Võ Lâm Mật Tịch	6	1	26	1	0		1						1	10
+Ngẫu nhiên_Mật Đồ_Thu thậpVõ Đang Mật tịch kỹ năng	Tàng Bảo Đồ	Tàng Bảo Đồ													2	60
+Ngẫu nhiên_Mật Đồ_Thu thậpVõ Đang Mật tịch kỹ năng	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	40
+Ngẫu nhiên_Mật Đồ_Thu thậpVõ Đang Mật tịch kỹ năng	kinh nghiệm 	1000000 kinh nghiệm									1000000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Côn Lôn	vật phẩm 	Tẩy Tủy Kinh	6	1	22	1	0		1						1	90
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Côn Lôn	vật phẩm 	Võ Lâm Mật Tịch	6	1	26	1	0		1						1	10
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Côn Lôn	Tàng Bảo Đồ	Tàng Bảo Đồ													2	60
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Côn Lôn	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	40
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Côn Lôn	kinh nghiệm 	1000000 kinh nghiệm									1000000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập Thiếu Lâm Mật tịch kỹ năng	vật phẩm 	Tẩy Tủy Kinh	6	1	22	1	0		1						1	90
+Ngẫu nhiên_Mật Đồ_Thu thập Thiếu Lâm Mật tịch kỹ năng	vật phẩm 	Võ Lâm Mật Tịch	6	1	26	1	0		1						1	10
+Ngẫu nhiên_Mật Đồ_Thu thập Thiếu Lâm Mật tịch kỹ năng	Tàng Bảo Đồ	Tàng Bảo Đồ													2	60
+Ngẫu nhiên_Mật Đồ_Thu thập Thiếu Lâm Mật tịch kỹ năng	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	40
+Ngẫu nhiên_Mật Đồ_Thu thập Thiếu Lâm Mật tịch kỹ năng	kinh nghiệm 	1000000 kinh nghiệm									1000000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Vương	vật phẩm 	Tẩy Tủy Kinh	6	1	22	1	0		1						1	90
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Vương	vật phẩm 	Võ Lâm Mật Tịch	6	1	26	1	0		1						1	10
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Vương	Tàng Bảo Đồ	Tàng Bảo Đồ													2	60
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Vương	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	40
+Ngẫu nhiên_Mật Đồ_Thu thập Mật tịch kỹ năng Thiên Vương	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Thiên Hoàng 	vật phẩm 	Tinh Hồng Bảo Thạch	4	353	1	1	0		1						1	20
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Thiên Hoàng 	vật phẩm 	Tử Thủy Tinh	4	239	1	1	0		1						1	20
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Thiên Hoàng 	vật phẩm 	Lam Thủy Tinh	4	238	1	1	0		1						1	20
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Thiên Hoàng 	vật phẩm 	Lục Thủy Tinh	4	240	1	1	0		1						1	20
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Thiên Hoàng 	vật phẩm 	Thần bí khoáng thạch	6	1	398	1	0		1						1	20
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Thiên Hoàng 	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Thiên Hoàng 	Tàng Bảo Đồ	Tàng Bảo Đồ														
+
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Kim Phong	vật phẩm 	Tinh Hồng Bảo Thạch	4	353	1	1	0		1						1	20
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Kim Phong	vật phẩm 	Tử Thủy Tinh	4	239	1	1	0		1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Kim Phong	vật phẩm 	Lam Thủy Tinh	4	238	1	1	0		1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Kim Phong	vật phẩm 	Lục Thủy Tinh	4	240	1	1	0		1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Kim Phong	vật phẩm 	Thần bí khoáng thạch	6	1	398	1	0		1						1	5
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Kim Phong	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+Ngẫu nhiên_Mật Đồ_Thu thập một bộ Kim Phong	Tàng Bảo Đồ	Tàng Bảo Đồ														
+
+Ngẫu nhiên_Mật Đồ_Thu thập Tàng Bảo Đồ Toái Phiến 	vật phẩm 	Tinh Hồng Bảo Thạch	4	353	1	1	0		1						1	30
+Ngẫu nhiên_Mật Đồ_Thu thập Tàng Bảo Đồ Toái Phiến 	vật phẩm 	Tử Thủy Tinh	4	239	1	1	0		1						1	20
+Ngẫu nhiên_Mật Đồ_Thu thập Tàng Bảo Đồ Toái Phiến 	vật phẩm 	Lam Thủy Tinh	4	238	1	1	0		1						1	20
+Ngẫu nhiên_Mật Đồ_Thu thập Tàng Bảo Đồ Toái Phiến 	vật phẩm 	Lục Thủy Tinh	4	240	1	1	0		1						1	20
+Ngẫu nhiên_Mật Đồ_Thu thập Tàng Bảo Đồ Toái Phiến 	vật phẩm 	Thần bí khoáng thạch	6	1	398	1	0		1						1	10
+Ngẫu nhiên_Mật Đồ_Thu thập Tàng Bảo Đồ Toái Phiến 	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+Ngẫu nhiên_Mật Đồ_Thu thập Tàng Bảo Đồ Toái Phiến 	Tàng Bảo Đồ	Tàng Bảo Đồ														
+
+Ngẫu nhiên_Mật Đồ_Thu thập toàn bộ Định Quốc 	Trang bị Hoàng Kim	Đại Mã Hổ Trích Tinh hoàn						194	1						1	24
+Ngẫu nhiên_Mật Đồ_Thu thập toàn bộ Định Quốc 	Trang bị Hoàng Kim	Đại Mã Hổ Đường Nghê giáp						195	1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập toàn bộ Định Quốc 	Trang bị Hoàng Kim	Đại Mã Hổ Bạch Kim yêu đái						198	1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập toàn bộ Định Quốc 	Trang bị Hoàng Kim	Đại Mã Hổ Thiên Tàm Ngoa						201	1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập toàn bộ Định Quốc 	Trang bị Hoàng Kim	Đại Mã Hổ Bôn Lôi Toàn Long thương						203	1						1	1
+Ngẫu nhiên_Mật Đồ_Thu thập toàn bộ Định Quốc 	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+Ngẫu nhiên_Mật Đồ_Thu thập toàn bộ Định Quốc 	Tàng Bảo Đồ	Tàng Bảo Đồ														
+
+Ngẫu nhiên_Mật Đồ_Thu thập một bộHiệp Cốt	Trang bị Hoàng Kim	Đại Mã Hổ Trích Tinh hoàn						194	1						1	24
+Ngẫu nhiên_Mật Đồ_Thu thập một bộHiệp Cốt	Trang bị Hoàng Kim	Đại Mã Hổ Đường Nghê giáp						195	1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập một bộHiệp Cốt	Trang bị Hoàng Kim	Đại Mã Hổ Bạch Kim yêu đái						198	1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập một bộHiệp Cốt	Trang bị Hoàng Kim	Đại Mã Hổ Thiên Tàm Ngoa						201	1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập một bộHiệp Cốt	Trang bị Hoàng Kim	Đại Mã Hổ Bắc Kinh Chi Mộng						197	1						1	1
+Ngẫu nhiên_Mật Đồ_Thu thập một bộHiệp Cốt	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+Ngẫu nhiên_Mật Đồ_Thu thập một bộHiệp Cốt	Tàng Bảo Đồ	Tàng Bảo Đồ														
+
+Ngẫu nhiên_Mật Đồ_Thu thập một bộNhu Tình	Trang bị Hoàng Kim	Đại Mã Hổ Lục Phỉ Thúy Hộ Thân phù 						196	1						1	24
+Ngẫu nhiên_Mật Đồ_Thu thập một bộNhu Tình	Trang bị Hoàng Kim	Đại Mã Hổ Đường Nghê giáp						195	1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập một bộNhu Tình	Trang bị Hoàng Kim	Đại Mã Hổ Thiên Tàm Hộ Uyển						199	1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập một bộNhu Tình	Trang bị Hoàng Kim	Đại Mã Hổ Thiên Tàm Ngoa						201	1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập một bộNhu Tình	Trang bị Hoàng Kim	Đại Mã Hổ Nha Điển Chi Hồn						202	1						1	1
+Ngẫu nhiên_Mật Đồ_Thu thập một bộNhu Tình	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+Ngẫu nhiên_Mật Đồ_Thu thập một bộNhu Tình	Tàng Bảo Đồ	Tàng Bảo Đồ														
+
+Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm	vật phẩm 	Tiên Thảo Lộ 	6	1	71	1	0		1						1	40
+Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm	vật phẩm 	Huyền tinh cấp 5	6	1	147	5	0		1						1	47
+Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm	vật phẩm 	Lam Thủy Tinh	4	238	1	1	0		1						1	10
+Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm	vật phẩm 	Huyền tinh cấp 8	6	1	147	8	0		1						1	3
+Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm	Tàng Bảo Đồ	Tàng Bảo Đồ													2	65
+Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	35
+Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập Đại Phong Đao	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm
+Ngẫu nhiên_Mật Đồ_Thu thập Kim Cô Bổng	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm
+Ngẫu nhiên_Mật Đồ_Thu thập Phá Thiên Kích	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm
+Ngẫu nhiên_Mật Đồ_Thu thập Phá Thiên Chùy	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm
+Ngẫu nhiên_Mật Đồ_Thu thập Bá Vương Tiêu	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm
+Ngẫu nhiên_Mật Đồ_Thu thập Túy Nguyệt Đao	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm
+Ngẫu nhiên_Mật Đồ_Thu thập Khổng Tước Linh	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Huyền Thiết Kiếm
+
+Ngẫu nhiên_Mật Đồ_Thu thập Nhẫn	vật phẩm 	Tiên Thảo Lộ 	6	1	71	1	0		1						1	25	
+Ngẫu nhiên_Mật Đồ_Thu thập Nhẫn	vật phẩm 	Huyền tinh cấp 5	6	1	147	5	0		1						1	30	
+Ngẫu nhiên_Mật Đồ_Thu thập Nhẫn	vật phẩm 	Lam Thủy Tinh	4	238	1	1	0		1						1	40	
+Ngẫu nhiên_Mật Đồ_Thu thập Nhẫn	vật phẩm 	Thần bí khoáng thạch	6	1	398	1	0		1						1	5	
+Ngẫu nhiên_Mật Đồ_Thu thập Nhẫn	Tàng Bảo Đồ	Tàng Bảo Đồ													2	80	
+Ngẫu nhiên_Mật Đồ_Thu thập Nhẫn	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	20	
+Ngẫu nhiên_Mật Đồ_Thu thập Nhẫn	kinh nghiệm 	1500000 kinh nghiệm									1500000						
+
+Ngẫu nhiên_Mật Đồ_Thu thập Dây chuyền	vật phẩm 	Tiên Thảo Lộ 	6	1	71	1	0		1						1	40
+Ngẫu nhiên_Mật Đồ_Thu thập Dây chuyền	vật phẩm 	Huyền tinh cấp 5	6	1	147	5	0		1						1	30
+Ngẫu nhiên_Mật Đồ_Thu thập Dây chuyền	vật phẩm 	Lam Thủy Tinh	4	238	1	1	0		1						1	26
+Ngẫu nhiên_Mật Đồ_Thu thập Dây chuyền	vật phẩm 	Thần bí khoáng thạch	6	1	398	1	0		1						1	4
+Ngẫu nhiên_Mật Đồ_Thu thập Dây chuyền	Tàng Bảo Đồ	Tàng Bảo Đồ													2	80
+Ngẫu nhiên_Mật Đồ_Thu thập Dây chuyền	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	20
+Ngẫu nhiên_Mật Đồ_Thu thập Dây chuyền	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+
+Ngẫu nhiên_Mật Đồ_Thu thậpHộ Thân phù 	vật phẩm 	Tiên Thảo Lộ 	6	1	71	1	0		1						1	35
+Ngẫu nhiên_Mật Đồ_Thu thậpHộ Thân phù 	vật phẩm 	Huyền tinh cấp 5	6	1	147	5	0		1						1	35
+Ngẫu nhiên_Mật Đồ_Thu thậpHộ Thân phù 	vật phẩm 	Lam Thủy Tinh	4	238	1	1	0		1						1	26
+Ngẫu nhiên_Mật Đồ_Thu thậpHộ Thân phù 	vật phẩm 	Thần bí khoáng thạch	6	1	398	1	0		1						1	4
+Ngẫu nhiên_Mật Đồ_Thu thậpHộ Thân phù 	Tàng Bảo Đồ	Tàng Bảo Đồ													2	80
+Ngẫu nhiên_Mật Đồ_Thu thậpHộ Thân phù 	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	20
+Ngẫu nhiên_Mật Đồ_Thu thậpHộ Thân phù 	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập Hương Nang	vật phẩm 	Tiên Thảo Lộ 	6	1	71	1	0		1						1	30
+Ngẫu nhiên_Mật Đồ_Thu thập Hương Nang	vật phẩm 	Huyền tinh cấp 5	6	1	147	5	0		1						1	40
+Ngẫu nhiên_Mật Đồ_Thu thập Hương Nang	vật phẩm 	Lam Thủy Tinh	4	238	1	1	0		1						1	25
+Ngẫu nhiên_Mật Đồ_Thu thập Hương Nang	vật phẩm 	Thần bí khoáng thạch	6	1	398	1	0		1						1	5
+Ngẫu nhiên_Mật Đồ_Thu thập Hương Nang	Tàng Bảo Đồ	Tàng Bảo Đồ													2	80
+Ngẫu nhiên_Mật Đồ_Thu thập Hương Nang	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	20
+Ngẫu nhiên_Mật Đồ_Thu thập Hương Nang	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Bội	vật phẩm 	Tiên Thảo Lộ 	6	1	71	1	0		1						1	26
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Bội	vật phẩm 	Huyền tinh cấp 5	6	1	147	5	0		1						1	40
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Bội	vật phẩm 	Lam Thủy Tinh	4	238	1	1	0		1						1	30
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Bội	vật phẩm 	Thần bí khoáng thạch	6	1	398	1	0		1						1	4
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Bội	Tàng Bảo Đồ	Tàng Bảo Đồ													2	80
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Bội	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	20
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Bội	kinh nghiệm 	1500000 kinh nghiệm									1500000					
+
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 	vật phẩm 	Tiên Thảo Lộ 	6	1	71	1	0		1						1	35	
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 	vật phẩm 	Huyền tinh cấp 5	6	1	147	5	0		1						1	35	
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 	vật phẩm 	Lam Thủy Tinh	4	238	1	1	0		1						1	27	
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 	vật phẩm 	Thần bí khoáng thạch	6	1	398	1	0		1						1	3	
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 	Tàng Bảo Đồ	Tàng Bảo Đồ													2	65	
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	35	
+Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 	kinh nghiệm 	1500000 kinh nghiệm									1500000						
+
+Ngẫu nhiên_Mật Đồ_Thu thập Hộ uyển	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 
+Ngẫu nhiên_Mật Đồ_Thu thập Thông Thiên Phát Quán	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 
+Ngẫu nhiên_Mật Đồ_Thu thập Yểm Nhật Khôi	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 
+Ngẫu nhiên_Mật Đồ_Thu thập Bạch Kim yêu đái	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 
+Ngẫu nhiên_Mật Đồ_Thu thậpThiên Tàm Ngoa	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 
+Ngẫu nhiên_Mật Đồ_Thu thập Phi Phụng Ngoa	hệ thống phần thưởng																Ngẫu nhiên_Mật Đồ_Thu thập Ngọc Trạc 
+随机_卷轴_收集全套水晶	物品	玄木武林荣誉令	6	1	1294	1	0			1						1	48	
+随机_卷轴_收集全套水晶	物品	青铜武林荣誉令	6	1	1256	1	0			1						1	48
+随机_卷轴_收集全套水晶	物品	白银武林荣誉令	6	1	1255	1	0			1						1	3
+随机_卷轴_收集全套水晶	物品	黄金武林荣誉令	6	1	1254	1	0			1						1	1
+随机_卷轴_收集全套水晶	藏宝图	藏宝图														2	85
+随机_卷轴_收集全套水晶	物品	玫瑰花雨	6	0	20	1	0			1						2	15
+随机_卷轴_收集全套水晶	经验	1500000经验										1500000					
+
+随机_卷轴_收集全套玄晶	物品	玄木武林荣誉令	6	1	1294	1	0			1						1	30
+随机_卷轴_收集全套玄晶	物品	青铜武林荣誉令	6	1	1256	1	0			1						1	65
+随机_卷轴_收集全套玄晶	物品	白银武林荣誉令	6	1	1255	1	0			1						1	4
+随机_卷轴_收集全套玄晶	物品	黄金武林荣誉令	6	1	1254	1	0			1						1	1
+随机_卷轴_收集全套玄晶	藏宝图	藏宝图														2	85
+随机_卷轴_收集全套玄晶	物品	玫瑰花雨	6	0	20	1	0			1						2	15
+随机_卷轴_收集全套玄晶	经验	1500000经验										1500000					

@@ -1,0 +1,42 @@
+﻿TaskName	AwardType	AwardText	Genre	Detail	Particular	Level	GoodsFive	Quality	GoodsNum	MoneyNum	ExpNum	ReputeNum	AwardTask	SelectEvent	ArrayID	ArrayRate	AilledAward
+Tên nhiệm vụ 	Loại hình phần thưởng	tên phần thưởng	Tổng loại	Phân loại	Loại nhỏ 	đẳng cấp	Ngũ Hành	Trang bị Hoàng Kim	Số lượng vật phẩm	Tiền	kinh nghiệm 	Danh vọng	Tên nhiệm vụ bắt đầu	Chọn ngẫu nhiên trong sự kiện	ID phân bố 	tỷ lệ phân bố 	hệ thống phần thưởng
+Ngẫu nhiên_Sát quái_Tẩu Thạch	kinh nghiệm 	30 vạn kinh nghiệm									300000				1	15	
+Ngẫu nhiên_Sát quái_Tẩu Thạch	kinh nghiệm 	50 vạn kinh nghiệm									500000				1	45	
+Ngẫu nhiên_Sát quái_Tẩu Thạch	kinh nghiệm 	100 vạn kinh nghiệm									1000000				1	30	
+Ngẫu nhiên_Sát quái_Tẩu Thạch	kinh nghiệm 	500 vạn kinh nghiệm									5000000				1	10	
+Ngẫu nhiên_Sát quái_Tẩu Thạch	vật phẩm 	Thần bí Đại Hồng Bao	6	1	402	1	0		1						2	5	
+Ngẫu nhiên_Sát quái_Tẩu Thạch	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	70	
+Ngẫu nhiên_Sát quái_Tẩu Thạch	Ngẫu nhiên_Mật đồ nhiệm vụ 	Ngẫu nhiên_Mật đồ nhiệm vụ 													2	25	
+
+Ngẫu nhiên_Sát quái_Phi Sa	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_Mạc Tặc	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_Sa Đạo	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_Đao Trảm (Trường Bạch bắc) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_ Lạc Quang (Trường Bạch bắc) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_ Hàn Thương (Trường Bạch bắc) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_Đoạt Phách (Trường Bạch bắc) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_ Sản Vũ 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_ Giáng Chùy 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_ Lãnh Đao 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_ Sương Đao 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+
+Ngẫu nhiên_Sát quái_ tầng 3 Sa Mạc_ Tật Vũ 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_ tầng 3 Sa Mạc_ Tật Viêm	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_tầng 3 Sa Mạc_ Tật Vũ 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_tầng 3 Sa Mạc_ Tật Phong	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_tầng 3 Sa Mạc_ Tật Điện	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_tầng 2 Sa Mạc_ Lưu Vân	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_tầng 2 Sa Mạc_ Lưu Quang	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_tầng 2 Sa Mạc_ Lưu Phong	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_tầng 4 Dược Vương_ Kế Chủy	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_tầng 4 Dược Vương_ Xuyên sơn 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_tầng 4 Dược Vương_ Đao Khách	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_Hắc Cân (Khoả Lang động) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_ Lang Bổng (Khoả Lang động) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_ảnh Côn (Khoả Lang động) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_Đao Khách (Tiến Cúc động) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_Đoạt Mệnh Liêm (Tiến Cúc động) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_ Báo Đốm (Tiến Cúc động) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_Voi (Cán Viên động) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_Voi Hoàng Hà (Cán Viên động) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch
+Ngẫu nhiên_Sát quái_Nhãn Kính Xà (Cán Viên động) 	hệ thống phần thưởng																Ngẫu nhiên_Sát quái_Tẩu Thạch

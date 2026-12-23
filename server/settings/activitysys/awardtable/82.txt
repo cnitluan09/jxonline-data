@@ -1,0 +1,10 @@
+﻿TableId	AwardName	LuaBuff	Count	Rate	AwardId	ActivityId	News
+82	Huyền Viên Lệnh	{tbProp={6,1,2351,1,0,0},}	1	0.5	771	20	
+82	Hỗn Nguyên Linh Lộ	{tbProp={6,1,2312,1,0,0},}	1	50	772	20	
+82	Tài Bảo Thủy Tặc	{tbProp={6,1,2376,1,0,0},}	1	6	773	20	
+82	Bảo rương thần bí của Dã Tẩu	{tbProp={6,1,2374,1,0,0},}	1	6	774	20	
+82	Kim Tinh Hổ Vương	{tbProp={0,10,14,1,5,0},nExpiredTime=43200,}	1	2	775	20	
+82	Thí Luyện Thiếp	{tbProp={6,1,2317,1,0,0},}	1	6	776	20	
+82	Quả Huy Hoàng (cao) 	{tbProp={6,1,906,1,0,0},nExpiredTime=43200,}	1	21.7	777	20	
+82	Thương Lang Lệnh	{tbProp={6,1,2352,1,0,0},}	1	7.7	778	20	
+82	Tử Mãng Lệnh	{tbProp={6,1,2350,1,0,0},}	1	0.1	792	20	

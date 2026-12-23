@@ -1,0 +1,18 @@
+﻿TableId	AwardName	LuaBuff	Count	Rate	AwardId	ActivityId
+26	Thần Nông Chân Đơn	"return {tbProp={6,1,2113,1,0,0},nExpiredTime=20091210,}"	1	5.000000	148	4
+26	Ngũ Hành Kỳ Thạch	"return {tbProp={6,1,2125,1,0,0},}"	1	26.000000	149	4
+26	Sách địa lý	"return {tbProp={6,1,2172,1,0,0},nExpiredTime=20100201,}"	1	10.000000	150	4
+26	Tiên Thảo Lộ đặc biệt	"return {tbProp={6,1,1181,1,0,0},}"	1	5.000000	151	4
+26	Hoàn Mỹ Kim Bài	"return {tbProp={6,1,2129,1,0,0},}"	1	9.100000	152	4
+26	Kệ sách	"return {tbProp={6,1,2171,1,0,0},nExpiredTime=20091210,}"	1	0.8000000	153	4
+26	Khiêu chiến Lễ bao	"return {tbProp={6,1,2006,1,0,0},}"	1	10.740000	154	4
+26	Nến Bát trân phúc nguyệt	"return {tbProp={6,1,1817,1,0,0},}"	1	10.000000	155	4
+26	Phi Tốc hoàn	"return {tbProp={6,0,6,1,0,0},}"	1	5.000000	156	4
+26	Đại Lực hoàn	"return {tbProp={6,0,3,1,0,0},}"	1	5.000000	157	4
+26	Đại Mã Hổ Bắc Kinh Chi Mộng	"return {tbProp={0,197},nQuality=1,}"	1	0.005000000	158	4
+26	Đại Mã Hổ Nha Điển Chi Hồn	"return {tbProp={0,202},nQuality=1,}"	1	0.005000000	159	4
+26	Thiên Sơn Tuyết Liên	"return {tbProp={6,1,1431,1,0,0},}"	1	0.05000000	160	4
+26	Thần bí khoáng thạch	"return {tbProp={6,1,398,1,0,0},}"	1	0.3000000	161	4
+26	Huyền tinh khoáng thạch cấp 6	"return {tbProp={6,1,147,6,0,0},}"	1	7.000000	162	4
+26	Huyền tinh khoáng thạch cấp 7	"return {tbProp={6,1,147,7,0,0},}"	1	5.000000	163	4
+26	Huyền tinh khoáng thạch cấp 8	"return {tbProp={6,1,147,8,0,0},}"	1	1.000000	164	4

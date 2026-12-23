@@ -1,0 +1,127 @@
+﻿TaskName	AwardType	AwardText	Genre	Detail	Particular	Level	GoodsFive	Quality	GoodsNum	MoneyNum	ExpNum	ReputeNum	AwardTask	SelectEvent	ArrayID	ArrayRate	AilledAward
+Tên nhiệm vụ 	Loại hình phần thưởng	tên phần thưởng	Tổng loại	Phân loại	Loại nhỏ 	đẳng cấp	Ngũ Hành	Trang bị Hoàng Kim	Số lượng vật phẩm	Tiền	kinh nghiệm 	Danh vọng	Tên nhiệm vụ bắt đầu	Chọn ngẫu nhiên trong sự kiện	ID phân bố 	tỷ lệ phân bố 	hệ thống phần thưởng
+Ngẫu nhiên_Thu thập_Trường Mệnh hoàn	kinh nghiệm 	30 vạn kinh nghiệm									300000				1	25	
+Ngẫu nhiên_Thu thập_Trường Mệnh hoàn	kinh nghiệm 	50 vạn kinh nghiệm									500000				1	40	
+Ngẫu nhiên_Thu thập_Trường Mệnh hoàn	kinh nghiệm 	100 vạn kinh nghiệm									1000000				1	30	
+Ngẫu nhiên_Thu thập_Trường Mệnh hoàn	kinh nghiệm 	500 vạn kinh nghiệm									5000000				1	5	
+Ngẫu nhiên_Thu thập_Trường Mệnh hoàn	vật phẩm 	Thần bí Đại Hồng Bao	6	1	402	1	0		1						2	5	
+Ngẫu nhiên_Thu thập_Trường Mệnh hoàn	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	70	
+Ngẫu nhiên_Thu thập_Trường Mệnh hoàn	Ngẫu nhiên_Mật đồ nhiệm vụ 	Ngẫu nhiên_Mật đồ nhiệm vụ 													2	25	
+
+Ngẫu nhiên_Thu thập_Gia Bào hoàn	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Trường Mệnh hoàn
+
+Ngẫu nhiên_Thu thập_Đại Lực hoàn	kinh nghiệm 	30 vạn kinh nghiệm									300000				1	10	
+Ngẫu nhiên_Thu thập_Đại Lực hoàn	kinh nghiệm 	50 vạn kinh nghiệm									500000				1	40	
+Ngẫu nhiên_Thu thập_Đại Lực hoàn	kinh nghiệm 	100 vạn kinh nghiệm									1000000				1	35	
+Ngẫu nhiên_Thu thập_Đại Lực hoàn	kinh nghiệm 	500 vạn kinh nghiệm									5000000				1	15	
+Ngẫu nhiên_Thu thập_Đại Lực hoàn	vật phẩm 	Thần bí Đại Hồng Bao	6	1	402	1	0		1						2	5	
+Ngẫu nhiên_Thu thập_Đại Lực hoàn	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	70	
+Ngẫu nhiên_Thu thập_Đại Lực hoàn	Ngẫu nhiên_Mật đồ nhiệm vụ 	Ngẫu nhiên_Mật đồ nhiệm vụ 													2	25	
+
+Ngẫu nhiên_Thu thập_Cao Thiểm hoàn	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Trường Mệnh hoàn
+Ngẫu nhiên_Thu thập_Cao Trung hoàn	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Trường Mệnh hoàn
+
+Ngẫu nhiên_Thu thập_Phi Tốc hoàn	kinh nghiệm 	30 vạn kinh nghiệm									300000				1	15	
+Ngẫu nhiên_Thu thập_Phi Tốc hoàn	kinh nghiệm 	50 vạn kinh nghiệm									500000				1	45	
+Ngẫu nhiên_Thu thập_Phi Tốc hoàn	kinh nghiệm 	100 vạn kinh nghiệm									1000000				1	30	
+Ngẫu nhiên_Thu thập_Phi Tốc hoàn	kinh nghiệm 	500 vạn kinh nghiệm									5000000				1	10	
+Ngẫu nhiên_Thu thập_Phi Tốc hoàn	vật phẩm 	Thần bí Đại Hồng Bao	6	1	402	1	0		1						2	5	
+Ngẫu nhiên_Thu thập_Phi Tốc hoàn	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	70	
+Ngẫu nhiên_Thu thập_Phi Tốc hoàn	Ngẫu nhiên_Mật đồ nhiệm vụ 	Ngẫu nhiên_Mật đồ nhiệm vụ 													2	25	
+
+Ngẫu nhiên_Thu thập_Băng Phòng hoàn	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Trường Mệnh hoàn
+Ngẫu nhiên_Thu thập_Lôi phòng hoàn	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Trường Mệnh hoàn
+Ngẫu nhiên_Thu thập_Hỏa phòng hoàn	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Trường Mệnh hoàn
+Ngẫu nhiên_Thu thập_Độc phòng hoàn	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Trường Mệnh hoàn
+
+
+Ngẫu nhiên_Thu thập_Huyền Thiết Nguyên Khoáng	kinh nghiệm 	30 vạn kinh nghiệm									300000				1	25	
+Ngẫu nhiên_Thu thập_Huyền Thiết Nguyên Khoáng	kinh nghiệm 	50 vạn kinh nghiệm									500000				1	40	
+Ngẫu nhiên_Thu thập_Huyền Thiết Nguyên Khoáng	kinh nghiệm 	100 vạn kinh nghiệm									1000000				1	30	
+Ngẫu nhiên_Thu thập_Huyền Thiết Nguyên Khoáng	kinh nghiệm 	500 vạn kinh nghiệm									5000000				1	5	
+Ngẫu nhiên_Thu thập_Huyền Thiết Nguyên Khoáng	vật phẩm 	Thần bí Đại Hồng Bao	6	1	402	1	0		1						2	5	
+Ngẫu nhiên_Thu thập_Huyền Thiết Nguyên Khoáng	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	70	
+Ngẫu nhiên_Thu thập_Huyền Thiết Nguyên Khoáng	Ngẫu nhiên_Mật đồ nhiệm vụ 	Ngẫu nhiên_Mật đồ nhiệm vụ 													2	25	
+
+Ngẫu nhiên_Thu thập_Khổng Tước Nguyên Thạch 	kinh nghiệm 	30 vạn kinh nghiệm									300000				1	15	
+Ngẫu nhiên_Thu thập_Khổng Tước Nguyên Thạch 	kinh nghiệm 	50 vạn kinh nghiệm									500000				1	45	
+Ngẫu nhiên_Thu thập_Khổng Tước Nguyên Thạch 	kinh nghiệm 	100 vạn kinh nghiệm									1000000				1	30	
+Ngẫu nhiên_Thu thập_Khổng Tước Nguyên Thạch 	kinh nghiệm 	500 vạn kinh nghiệm									5000000				1	10	
+Ngẫu nhiên_Thu thập_Khổng Tước Nguyên Thạch 	vật phẩm 	Thần bí Đại Hồng Bao	6	1	402	1	0		1						2	5	
+Ngẫu nhiên_Thu thập_Khổng Tước Nguyên Thạch 	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	70	
+Ngẫu nhiên_Thu thập_Khổng Tước Nguyên Thạch 	Ngẫu nhiên_Mật đồ nhiệm vụ 	Ngẫu nhiên_Mật đồ nhiệm vụ 													2	25	
+
+Ngẫu nhiên_Thu thập_Phù Dung Nguyên Thạch 	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Khổng Tước Nguyên Thạch 
+Ngẫu nhiên_Thu thập_Chung Nhũ Nguyên Thạch 	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Khổng Tước Nguyên Thạch 
+
+Ngẫu nhiên_Thu thập_Mật Ngân Nguyên Khoáng	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Huyền Thiết Nguyên Khoáng
+Ngẫu nhiên_Thu thập_Chu Sa Nguyên Khoáng	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Huyền Thiết Nguyên Khoáng
+
+Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 	kinh nghiệm 	30 vạn kinh nghiệm									300000				1	15	
+Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 	kinh nghiệm 	50 vạn kinh nghiệm									500000				1	40	
+Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 	kinh nghiệm 	100 vạn kinh nghiệm									1000000				1	30	
+Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 	kinh nghiệm 	500 vạn kinh nghiệm									5000000				1	15	
+Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 	vật phẩm 	Thần bí Đại Hồng Bao	6	1	402	1	0		1						2	5	
+Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	70	
+Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 	Ngẫu nhiên_Mật đồ nhiệm vụ 	Ngẫu nhiên_Mật đồ nhiệm vụ 													2	25	
+
+Ngẫu nhiên_Thu thập__Sát Thủ Giản cấp 90 (Mộc) 	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 
+Ngẫu nhiên_Thu thập_ Sát Thủ Giản cấp 90 (Thủy) 	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 
+Ngẫu nhiên_Thu thập_ Sát Thủ Giản cấp 90 (Hỏa) 	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 
+Ngẫu nhiên_Thu thập_ Sát Thủ Giản cấp 90 (Thổ) 	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Sát Thủ Giản cấp 90 (Kim) 
+
+
+Ngẫu nhiên_Thu thập_Pháo Hoa	kinh nghiệm 	30 vạn kinh nghiệm									300000				1	25	
+Ngẫu nhiên_Thu thập_Pháo Hoa	kinh nghiệm 	50 vạn kinh nghiệm									500000				1	40	
+Ngẫu nhiên_Thu thập_Pháo Hoa	kinh nghiệm 	100 vạn kinh nghiệm									1000000				1	30	
+Ngẫu nhiên_Thu thập_Pháo Hoa	kinh nghiệm 	500 vạn kinh nghiệm									5000000				1	5	
+Ngẫu nhiên_Thu thập_Pháo Hoa	vật phẩm 	Thần bí Đại Hồng Bao	6	1	402	1	0		1						2	5	
+Ngẫu nhiên_Thu thập_Pháo Hoa	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	70	
+Ngẫu nhiên_Thu thập_Pháo Hoa	Ngẫu nhiên_Mật đồ nhiệm vụ 	Ngẫu nhiên_Mật đồ nhiệm vụ 													2	25	
+
+Ngẫu nhiên_Thu thập_Phi Phong	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Pháo Hoa
+Ngẫu nhiên_Thu thập_Tâm Tâm	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Pháo Hoa
+Ngẫu nhiên_Thu thập_Thiên sơn  Bảo Lộ 	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Pháo Hoa
+Ngẫu nhiên_Thu thập_Bách Quả Lộ 	hệ thống phần thưởng																Ngẫu nhiên_Thu thập_Pháo Hoa
+
+Ngẫu nhiên_Thu thập_Tiểu Phúc Duyên	kinh nghiệm 	30 vạn kinh nghiệm									300000				1	15	
+Ngẫu nhiên_Thu thập_Tiểu Phúc Duyên	kinh nghiệm 	50 vạn kinh nghiệm									500000				1	35	
+Ngẫu nhiên_Thu thập_Tiểu Phúc Duyên	kinh nghiệm 	100 vạn kinh nghiệm									1000000				1	40	
+Ngẫu nhiên_Thu thập_Tiểu Phúc Duyên	kinh nghiệm 	500 vạn kinh nghiệm									5000000				1	10	
+Ngẫu nhiên_Thu thập_Tiểu Phúc Duyên	vật phẩm 	Thần bí Đại Hồng Bao	6	1	402	1	0		1						2	5	
+Ngẫu nhiên_Thu thập_Tiểu Phúc Duyên	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	70	
+Ngẫu nhiên_Thu thập_Tiểu Phúc Duyên	Ngẫu nhiên_Mật đồ nhiệm vụ 	Ngẫu nhiên_Mật đồ nhiệm vụ 													2	25	
+
+Ngẫu nhiên_Thu thập_Đại Phúc Duyên	kinh nghiệm 	30 vạn kinh nghiệm									300000				1	5	
+Ngẫu nhiên_Thu thập_Đại Phúc Duyên	kinh nghiệm 	50 vạn kinh nghiệm									500000				1	5	
+Ngẫu nhiên_Thu thập_Đại Phúc Duyên	kinh nghiệm 	100 vạn kinh nghiệm									1000000				1	35
+Ngẫu nhiên_Thu thập_Đại Phúc Duyên	kinh nghiệm 	500 vạn kinh nghiệm									5000000				1	55
+Ngẫu nhiên_Thu thập_Đại Phúc Duyên	vật phẩm 	Thần bí Đại Hồng Bao	6	1	402	1	0		1						2	5
+Ngẫu nhiên_Thu thập_Đại Phúc Duyên	vật phẩm 	Mai Khôi Hoa Vũ 	6	0	20	1	0		1						2	65
+Ngẫu nhiên_Thu thập_Đại Phúc Duyên	Ngẫu nhiên_Mật đồ nhiệm vụ 	Ngẫu nhiên_Mật đồ nhiệm vụ 													2	30
+
+随机_收集_一级玄晶	经验	30万经验										300000				1	25	
+随机_收集_一级玄晶	经验	50万经验										500000				1	40	
+随机_收集_一级玄晶	经验	100万经验										1000000				1	30	
+随机_收集_一级玄晶	经验	500万经验										5000000				1	5	
+随机_收集_一级玄晶	物品	神秘大红包	6	1	402	1	0			1						2	5	
+随机_收集_一级玄晶	物品	玫瑰花雨	6	0	20	1	0			1						2	70	
+随机_收集_一级玄晶	随机任务卷轴	随机任务卷轴														2	25	
+
+随机_收集_二级玄晶	奖励索引																	随机_收集_一级玄晶
+
+随机_收集_三级玄晶	经验	30万经验										300000				1	15
+随机_收集_三级玄晶	经验	50万经验										500000				1	45
+随机_收集_三级玄晶	经验	100万经验										1000000				1	30
+随机_收集_三级玄晶	经验	500万经验										5000000				1	10
+随机_收集_三级玄晶	物品	神秘大红包	6	1	402	1	0			1						2	5
+随机_收集_三级玄晶	物品	玫瑰花雨	6	0	20	1	0			1						2	70
+随机_收集_三级玄晶	随机任务卷轴	随机任务卷轴														2	25
+
+随机_收集_四级玄晶	经验	30万经验										300000				1	10
+随机_收集_四级玄晶	经验	50万经验										500000				1	40
+随机_收集_四级玄晶	经验	100万经验										1000000				1	35
+随机_收集_四级玄晶	经验	500万经验										5000000				1	15
+随机_收集_四级玄晶	物品	神秘大红包	6	1	402	1	0			1						2	5
+随机_收集_四级玄晶	物品	玫瑰花雨	6	0	20	1	0			1						2	70
+随机_收集_四级玄晶	随机任务卷轴	随机任务卷轴														2	25

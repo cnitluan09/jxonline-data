@@ -1,0 +1,21 @@
+﻿TextID	When	Where	Who	Why1	Why2	What
+8001	hôm qua	n	tên gọi Mã Viên ngoại	n	n	giá hết sức rẻ 
+8002	hôm kia	n	tên gọi Từ Chuyên Viên	n	n	chất lượng rất tốt
+8003	vừa mới	n	tên gọi Lý Đại Chủy	n	n	đang đánh bát chiết
+8004	n	n	tên gọi Chu Đức Phúc	n	n	đang đánh thất chiết
+8005	n	n	tự xưng là Lục Tú Tài	n	n	đang vét kho bán hết
+8006	n	n	tự xưng là Liêu Tướng Quân	n	n	đang buôn bán lớn
+8007	n	n	xưng là Võ Lâm Truyền Nhân	n	n	là do danh sư tà môn chế tạo
+8008	n	n	tự xưng là Đệ tử Thiên Vương 	n	n	vật phẩm hiếm thấy
+8009	n	n	xưng là đệ tử Võ Đang 	n	n	vật phẩm đắt giá 
+8010	n	n	xưng là Độc Cô Đao	n	n	là do thợ rèn chế tạo
+8011	n	n	xưng là Chưởng Môn Đường Môn	n	n	kì vật hiếm thấy
+8012	n	n	Xưng là Chưởng môn Võ Đang	n	n	n
+8013	n	n	Tự xưng là Đại Đệ Tử Côn Lôn Phái	n	n	n
+8014	n	n	Tự xưng là Thiên Cơ Toán	n	n	n
+8015	n	n	Tự xưng là Hoàn Nhan Bất Liệt	n	n	n
+8016	n	n	Tự xưng là Tây Phương Cầu Bại	n	n	n
+8017	n	n	Tự xưng là Nam Cung Phi Tiên	n	n	n
+8018	n	n	tự xưng là Phó Chưởng Môn Dường Môn	n	n	n
+8019	n	n	tự xưng là giáo đầu Thiên Nhẫn Giáo	n	n	n
+8020	n	n	tự xưng là Cô Độc Trường Thương	n	n	n

@@ -1,0 +1,5 @@
+﻿MAPID	POSX	POSY	MAPNAME
+202	1647	3100	Phù Dung Động
+202	1535	3032	Phù Dung Động
+202	1618	2950	Phù Dung Động
+202	1528	2768	Phù Dung Động

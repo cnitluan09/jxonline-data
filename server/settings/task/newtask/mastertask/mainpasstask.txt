@@ -1,0 +1,142 @@
+﻿TaskId	Level	Value	Text	Title	Desc
+1000	0	10	Long Ngũ mừng bạn gia nhập nghĩa quân. Trước tiên hãy đi tìm Võ sư học võ. Cần mang theo <color=red>3 miếng thịt tươi<color> tặng Võ sư làm đồ nhấm. Nhấn <color=red>phím R<color> để đi nhanh. Nhấn <color=red>phím Tab<color> mở bản đồ nhỏ. Nhấn <color=red>phím F12<color> để xem cẩm nang hướng dẫn	Long Ngũ luyện thức	Công nguyên năm 1160, Kim vương Hoàn Nhan Lượng quyết tâm thực hiện mưu đồ thôn tính Trung nguyên. Thiên hạ đại loạn, quần hùng nổi dậy. Trai tráng đều lấy họ Long Ngũ làm danh nghĩa giương cờ khởi nghĩa
+1000	0	20	Võ sư đã nhận được miếng thịt tươi.		
+1000	0	30	Võ sư dạy bạn: lúc luyện công có thể nhấn <color=red>phím V<color> để ngồi xuống lấy lại sinh khí.		
+1000	0	40	Võ sư dạy bạn Ngũ hành công kích và ngũ hành tương khắc,<color=red>Kim khắc Mộc, Mộc khắc Thổ, Thổ khắc Thủy, Thủy khắc Hỏa, Hỏa khắc Kim<color>. Bạn lại đi tìm Long Ngũ.		
+1000	0	50	Long Ngũ dạy bạn nhấn <color=red>F3<color> mở giao diện Thuộc tính, sẽ thấy: Sức mạnh, Thân pháp, Nội công, Sinh kh.Sức mạnh ảnh hưởng đến sử dụng vũ khí và khả năng công kích ngoại công.Mỗi lần cộng <color=red>5<color>điểm sức mạnh sẽ tăng<color=red>1<color>điểm tấn công cơ bản.Thân pháp ảnh hưởng đến việc tấn công cơ bản ngoại công.Mỗi lần cộng <color=red>5<color> điểm thân pháp sẽ tăng <color=red>1<color> điểm tấn công cơ bản. Đồng thời thân pháp cũng ảnh hưởng đến khả năng né tránh của nhân vật. Kim Mộc Thủy Hỏa Thổ mỗi hệ tăng <color=red>1<color> điểm thân pháp, nhân vật tăng <color=red>4<color>điểm sinh lực. <color=red>Ngoại công<color> tăng sinh lực,<color=red>nội công<color> tăng nội lực. Ngũ hành khác nhau, tăng máu và nội lực cũng khác nhau. Bạn bây giờ có thể thử xem, quy luật là?Mỗi lần tăng <color=red>1<color> điểm ngoại công đối ứng với Kim Mộc Thủy Hỏa Thổ mỗi thứ tăng <color=red>8,5,6,7,3<color> điểm sinh lực. Mỗi lần tăng <color=red>1<color> điểm nội công ứng với Kim Mộc Thủy Hỏa Thổ mỗi thứ 		
+1000	0	60	Long Ngũ bảo bạn luyện đến <color=red>cấp 3<color> hãy quay lại		
+1000	3	70	Nam Bắc chiến loạn, Long Ngũ bảo bạn vào Tân Thủ Thôn tìm Thương nhân học hỏi, ông ta bảo bạn đến Chủ dược điếm.		
+1000	3	80	Long Ngũ bảo bạn đến gặp Chủ dược điếm thỉnh giáo		
+1000	3	90	Chủ dược điếm tặng bạn một ít dược phẩm, dạy bạn nếu muốn mua số lượng nhiều, có thể nhấn <color=red>Shift<color><color=red>+ chuột phải<color> vào vật phẩm cần mua, sau đó nhập vào số lượng cần mua.		
+1000	3	100	Chủ dược điếm đã dạy xong, tiếp theo bạn có thể vào thôn trấn tìm <color=red>Thợ rèn<color> học tập.		
+1000	3	110	Thợ rèn dạy bạn: chiếu theo Ngũ hành mà chọn binh khí, thì có khả năng kích hoạt lẫn nhau thuộc tính ẩn của trang bị. Nhấn <color=red>F4<color> mở hành trang, nhấn F3 mở giao diện trang bị, dùng chuột trái kéo trang bị vào vị trí tương ứng là có thể sử dụng.		
+1000	3	120	Thợ rèn bảo bạn đến Bà chủ tạp hóa đối thoại, nếu như tìm không được bà chủ tiệm có thể nhờ ông chủ tiệm, lời của thợ rèn rất khó hiểu, hình như Bà chủ tạp hóa đang che giấu chuyện gì.		
+1000	3	130	Thì ra bà chủ tiệm và Long Ngũ có 1 mối liên hệ mật thiết. Nghe bạn do Long Ngũ phái đến, liền đưa cho bạn 1 đôi giày và 2 tấm Thổ địa phù, và cho bạn biết một ít tin tức về bộ giáp tuyệt thế Thiên Hoàng Long Khí.		
+1000	3	140	Bà chủ tạp hóa cho bạn vài lời khuyên. Bạn biết có thể quay về tìm Long Ngũ.		
+1000	3	150	Long Ngũ nói với bạn lúc rảnh có thể tìm Võ sư học khinh công, không học cũng không ảnh hưởng gì.		
+1000	5	160	Long Ngũ bảo bạn cấp 5 hãy quay lại tìm ông.
+1000	5	170	Long Ngũ dạy bạn cách tán gẫu. Nhấn phím <color=red>Enter<color> mở ô đối thoại. Nhập lời thoại sau đó nhấn <color=red>Enter<color> phát đi.Tại bên trái dòng nhập chữ là nút chọn kênh, nhấp chuột nút có thể chọn kênh đối thoại, Như thế bạn có thể thấy nội dung đối thoại của kênh mà bạn chọn.Trong trò chơi bạn gắp bất cứ vấn đề nào có thể thông qua tán gẫu với người khác nhờ giúp đỡ. Nhấn <color=red>Ctrl + chuột trái<color> vào người muốn đối thoại, là có thể cùng họ đối thoại, hoặc nhấn<color=red>ctrl+ chuột phải<color> vào người khác, chọn lệnh "tán gẫu" trong giao diện vừa hiện ra.
+1000	5	180	Long Ngũ lại nhờ bạn đi tìm 5 miếng thịt tươi giao cho võ sư 
+1000	5	190	Võ sư dạy bạn ấn phím <color=red>F6<color> mở giao diện hảo hữu, nhấn nút tìm kiếm ở phía dưới, có thể chọn tên người chơi, hoặc tự mình định vị. Đương nhiên cũng có thể nhấn <color=red>Ctrl<color> + <color=red>chuột phải<color> lên đối phương,chọn <color=red>hảo hữu<color> trong menu hiện ra
+1000	5	200	Võ sư tặng bạn 1 thanh bảo kiếm và 1 sợi dây chuyền, đồng thời cho bạn biết trên trang bị có thể kích hoạt lẫn nhau.Ông ấy nói sau này muốn kích hoạt trang bị, nhấn <color=red>F4<color> xem mỗi <color=red>dòng thuộc tính<color> màu vàng phía dưới là hiển 
+1000	5	210	Long Ngũ bảo bạn đến cấp 10 hãy quay lại tìm ông ta
+1000	10	220	Long Ngũ bảo bạn có thể đi tìm Dã Tẩu, tiếp nhận một vài nhiệm vụ nhỏ, thông qua việc làm nhiệm vụ, có thể được nhiều thứ trong mơ mới có. Đương nhiên nếu bạn không làm được cũng không ảnh hưởng gì đến nhiệm vụ hiện tại.
+1000	10	230	Bây giờ bạn đã có thể tìm Đệ tử tiêp dẫn của các môn phái trong thôn để nhập môn học nghệ 
+1000	10	240	Long Ngũ cho bạn biết sau khi nhập môn phái, đến nói chuyện với npc giúp đỡ của môn phái, Long Ngũ sẽ ở đó đợi bạn.
+1000	10	250	Đối thoại với Đệ tử môn phái.
+1000	10	260	Đệ tử môn phái cho biết: nếu trong môn phái thì đi tìm npc trợ giúp, nếu đã xuất sư thì cứ đi tìm Long Ngũ thỉnh giáo
+1000	10	270	Long Ngũ cho bạn biết võ công chia ra làm <color=red>nội công và ngoại công<color>, Ngũ hành cũng chia thành <color=red>hệ nội công<color> và <color=red>hệ ngoại công<color>. Lúc luyện võ công nên chọn kỹ.Các <color=red>thuộc tính hỗ trợ<color> trên vũ kh
+1000	10	280	Long Ngũ bảo bạn đến cấp<color=red>20<color> hãy đến gặp npc trợ giúp của môn phái để thỉnh giáo
+1000	20	290	Long Ngũ cho bạn biết, Kim Cẩu đột nhiên tập kích vào thôn, Bà chủ tạp hóa bị chúng sát hạ. Bạn khuyên Long Ngũ đừng quá đau buồn
+1000	20	300	Long Ngũ cho bạn biết những người có thể giúp đỡ bạn. Chính phái đến Phượng Tường tìm Ngạo Vân Tông <color=red> (198,206)<color>.Trung lập đi Lâm An tìm Liễu Nam Vân <color=red> (171,190)<color>. Tà phái đi Biện Kinh tìm Thác Bạt Hoài Xuyên<color=red> (209,19
+1000	20	310	Nếu biết bạn là người của Long Ngũ giới thiệu đến, chắc chắn sẽ thu nhận bạn.
+1000	20	320	Trước tiên hãy tham quan thành thị 		
+1000	20	330	Nói chuyện với người giúp bạn, hình như họ có nhiều bí mật.		
+1000	20	340	Người giúp bạn bảo bạn vào thành tìm Võ Lâm Truyền Nhân		
+1000	20	350	Võ Lâm Truyền Nhân giới thiệu về <color=red> Phúc duyên<color>. <color=red> Phúc duyên<color>là phương thức tích lũy <color=red>2 giờ<color> chơi thì có thể đến <color=red> 7 thành lớn <color> hoặc <color=red>Đào Hoa Nguyên<color> tìm Võ Lâm Truyền Nhân nhận		
+1000	20	360	Võ Lâm Truyền Nhân bảo bạn đi <color=red>Lâm An<color> tìm Chủ tiền trang <color=red> (180,191)<color>.		
+1000	20	370	Chủ tiền trang cho bạn biết, sau khi nạp thẻ, có thể chọn đổi giờ chơi hoặc đổi thành nguyên bảo.		
+1000	20	380	Chủ tiền trang bảo bạn đến tìm Thợ rèn trong thành hỏi một vài vấn đề.		
+1000	20	390	Thợ rèn cho bạn biết, "Thiên Hoàng Long Khí" đã tái xuất giang hồ, không biết sẽ còn đẫm máu bao lâu nữa. Ông ấy hi vọng bạn có thể giúp thiên hạ tránh khỏi tai kiếp này, cũng không biết tại sao ông ta lại tin tưởng bạn như vậy, lại còn tặng bạn 1 bộ áo g		
+1000	20	400	áo giáp dường như có chút hư hỏng, Thợ rèn bảo để ông ta sửa một chút<color=red><color>.		
+1000	20	410	Thợ rèn dạy bạn lợi dụng Ngũ hành sinh khắc để kích hoạt thuộc tính ẩn trên trang bị. Nếu trang bị đúng thì <color=red>thuộc tính ẩn <color> sẽ <color=red>tự động kích hoạt<color>.<color=red>Kim sinh Thủy,Thủy sinh Mộc, Mộc sinh Hỏa, Hỏa sinh Thổ, Thổ sinh Kim<color>		
+1000	20	420	Thợ rèn tặng bạn <color=red>1 giờ<color>,<color=red>10 điểm may mắn<color>, điểm may mắn tức là lúc luyện công sẽ có khả năng lấy được trang bị tốt.<color=red>điểm may mắn<color> cao nhất là<color=red>255<color>.Thợ rèn bảo bạn quay về tìm người đã sai bạn đến đây.		
+1000	20	430	Người giúp đỡ trao cho bạn một túi thư của Long Ngũ.		
+1000	20	440	Nhận được túi thư của Long Ngũ 		
+1001	20	10	Long Ngũ bảo bạn đi tìm Mạc Sầu <color=red> (182,198)<color> ở <color=red>Đại Lý<color>. Đằng sau cô gái này hình như có 1 tổ chức thần bí gọi là Bạch Đạo.	Bí mật Tầm Long hội	Hiểm nguy đang bắt đầu chờ bạn! Nhưng tiền đồ cũng có thể từ đây mà ra!
+1001	20	20	Mạc Sầu phát hiện trong thư có độc! Bạn không muốn để lộ danh tính của Long Ngũ, xem ra bên trong có uẩn khúc.Mạc Sầu hẹn bạn ở ngoài thành Đại Lý. ác chiến xem ra khó tránh khỏi.		
+1001	20	30	Mạc Sầu hẹn bạn tại bến tàu ngoài thành Đại Lý <color=red> (204,186)<color>.		
+1001	20	40	Thắng được Mạc Sầu khiến bao hao tổn không ít sinh lực. Nhưng tài năng của bạn đã được bộc. Hãy trở lại thành <color=red> (182,198)<color> tìm cô ta. Mạc Sầu thất bại mà vẫn vui vẻ, bạn cảm thấy rất kỳ lạ.		
+1001	20	50	Mạc Sầu rất ngưỡng mộ bạn và hé lộ tin tức của Thiên Hoàng Long Khí. Bộ giáp này Tần Thủy Hoàng triệu tập thợ rèn 7 nước chế tạo ra. Xung quanh bộ giáp thần bí này còn bao nhiêu âm mưu?		
+1001	20	60	Mạc Sầu bảo bạn đi <color=red>Phượng Tường<color> tìm Ngạo Vân Tông<color=red> (198,206)<color>, ông ta sẽ cho bạn biết nhiều bí mật!		
+1001	30	70	Mạc Sầu bảo bạn đến Thành Đô tìm Công Tử Tiếu, hắn tường đến Tín Tướng tự. Nghe nói hắn có Hộ Uyển  "Hoàng Kim Lân"của bộ Thiên Hoàng Long Khí.	Công Tử Tiếu	Công Tử Tiếu của cải như núi, môn hạ có hơn 3 ngàn sĩ tử. Nhưng chỉ vì 1 chữ Tình mà bất chấp tất cả.
+1001	30	80	Mạc Sầu cho bạn biết, <color=red>Thành Đô<color> Công Tử Tiếu <color=red> (403,319)<color> là người trượng nghĩa. Lần này Bạn đi không thể dùng sức cưỡng ép. Nếu như huynh ấy một mực cự tuyệt thì quay lại tìm cách khác.		
+1001	30	90	Đến Thành Đô tìm Công Tử Tiếu. Hóa ra vì bảo vệ Hoàng Kim Lân,y phải tránh sự truy sát của giang hồ, vợ y ta bị bệnh và qua đời.Công Tử Tiếu mới đã mất cái quý nhất trên đời, nhưng đã quá muộn rồi.		
+1001	30	100	<color=red>Thành Đô<color> Công Tử Tiếu <color=red> (403,319)<color> bảo bạn đến <color=red>tầng 1 Dược Vương Động<color> tìm thuộc hạ của y là Giới Lưu Phong <color=red> (192,207)<color>, chỉ cần bạn đánh bại hắn, Hoàng Kim Lân tùy bạn lấy.		
+1001	30	110	Đánh bại Giới Lưu Phong <color=red> (192,207)<color> lấy được <color=red>Hoàng Kim Lân<color>. Bạn lập tức quay về tìm Mạc Sầu.		
+1001	30	120	Đưa Hoàng Kim Lân cho <color=red><color>Mạc Sầu <color=red> (182,198)<color>, Mạc Sầu không thể giấu được niềm vui!		
+1001	30	130	Mạc Sầu lại bảo bạn đi gặp <color=red>Ngạo Vân Tông<color> tại Phượng Tường <color=red> (198,206)<color>, biết đâu sẽ có chuyện hay!		
+1001	40	140	Mạc Sầu cho bạn biết, Tầm Long Hội ở <color=red>Dương Châu<color> có Hạ Vô Thư người phụ trách mạng lưới tình báo khu vực này <color=red> (212,195)<color> dường như giấu kín tin tức về Thiên Hoàng Long Khí. Y không muốn tin đây là sự thật, có thể chỉ có bạn mới làm rõ tất cả.	Dương Châu loạn khởi	Lúc bạn tiến sâu vào Tầm Long hội thật ra là 1 tổ chức như thế nào? Liệu bạn có đủ sức đảm đương trọng trách này?
+1001	40	150	Mạc Sầu bảo bạn đi <color=red>Dương Châu<color> tìm  Hạ Vô Thư<color=red> (212,195)<color> điều tra tung tích Cửu Hiện Chi Chỉ 		
+1001	40	160	Cửu Hiện chi Chỉ cũng là 1 phần của bộ Thiên Hoàng Long Khí. Bạn phát hiện sự thần bí của bộ báo giáp này ngày càng nhiều.		
+1001	40	170	Hạ Vô Thư bảo bạn đến <color=red>tầng 3 Điểm Thương động<color> tìm Tử Đao Hiệp <color=red> (194,190)<color> biết đâu sẽ có chút manh mối!		
+1001	40	180	Lấy được thủ cấp Tử đao Hiệp khiến bạn hao tổn không ít sinh lực! Bạn lập tức mang Cửu Hiện Chi Chỉ  về <color=red>Đại Lý<color> tìm Mạc Sầu <color=red> (182,198)<color>.		
+1001	40	190	Mạc Sầu rất hài lòng về bạn nên nhờ bạn đi <color=red>PhụngTường<color> tìm Ngạo Vân Tông<color=red> (198,206)<color> báo chút tin tức!		
+1001	40	200	Mạc Sầu nói sẽ sẽ lại tìm bạn! Hình  như cô ta đang có tâm sự gì đó!		
+1001	50	210	Mạc Xảo Nhi cho biết Mạc Sầu đã bị thích khách bắt đi. Việc này liệu có liên quan tới Thiên Hoàng Long Khí chăng?	Hắc Y Dạ Kiếp	Mạc Sầu bị bắt cóc! Nhân vật giấu mặt là ai đây!
+1001	50	220	Mạc sầu đã dặn Xảo Nhi, nếu có chuyện gì bất trắc, hãy đến <color=red>Lâm An<color> tìm Mạnh Phàm <color=red> (203,187)<color>, chỉ có ông ta mới giải quyết được mọi chuyện.		
+1001	50	230	Mãi đến khi nhận được bồ câu truyền tin của Xảo Nhi, Mạnh Phàm mới tin tưởng bạn.		
+1001	50	240	Mạnh Phàm bảo bạn đến <color=red>Hưởng Thủy động<color> tìm Oán Độc<color=red> (264,207)<color> lấy thủ cấp của hắn về!		
+1001	50	250	Cuối cùng bạn cũng có thể chiến thắng hoàn thành nhiệm vụ!		
+1001	50	260	Xin bạn hãy nhẫn nại chờ đợi sự sắp xếp của Mạnh Phàm.		
+1001	50	270	Mạnh Phàm cho biết <color=red>Ngạo Vân Tông<color> tại Phượng Tường <color=red> (198,206)<color>, trở thành thủ lĩnh trẻ tuổi nhất của Tầm Long hội từ khi thành lập đến nay, ông ta quá xuất sắc vì thế luôn bị đố kỵ và kẻ thù ám hại!		
+1001	60	280	Mạnh Phàm quả nhiên biểu hiện năng lực siêu phàm của mình, ông ta không những điều tra ra tung tích của Mạc Sầu, thậm chí phát hiện tin tức liên quan đến Thiên Hoàng Long Khí.Mạnh Phàm quyết định giao nhiệm vụ đi cứu Mạc Sầu giao cho bạn, còn ông ta đi hồ Bà Dương thám thính tin tức của Long Khí.	Chủ Nhân Tầm Long Hội	Kẻ thần bí đã bắt Mạc Sầu đi, Thiên Hoàng Khí Kinh xuất hiện ở hồ Bà Dương, mọi việc ngày càng phức tạp, muốn tìm ra đầu mối, trước tiên hãy điều tra từ Tương Dương, bên trong dường như có nhiều bí mật không muốn người biết?Kẻ thần bí sao lại muốn giết Mạc Sầu?
+1001	60	290	Mạnh Phàm cho bạn biết Mạc Sầu bị một Nam nhân thần bí<color=red> (211,195)<color> đem đến mật đạo <color=red>Nha môn Tương Dương<color> khuyên bạn phải hết sức cẩn thận		
+1001	60	300	Dù thắng Nam nhân thần bí cũng không làm cho bạn vui mừng, vì hắn lại bảo bạn về Đại Lý tìm Mạc Sầu, bên trong có bí mật gì đây?		
+1001	60	310	Thì ra Nam nhân thần bí này là chủ nhân Tầm Long Hội đã mất tích trên giang hồ từ lâu!<color=red> <color>! Chính ông ta đã cứu Mạc Sầu. Vợ ông ta <color=red>Hoàn Nhan Nhược Tuyết<color> bị giam tại một hang động bí mật tại Trung nguyên, chỉ khi giao được Thiên Hoàng Long Khí thì ông ta mới cứu được vợ mình.		
+1001	60	320	Mạc Sầu lại cùng Nam Cung Phi Vân đi Đại Lý <color=red>Thiên Long Tự<color> cô ta dặn bạn đi nhận một món quà từ <color=red>Long Ngũ<color>.		
+1002	20	10	Thư của Long Ngũ nói rõ, bạn nên đi <color=red>Biện Kinh<color> tìm Phó Nam Băng <color=red> (212,197)<color>.	Câu chuyện Lâm Uyên Nhai	Long Ngũ giới thiệu bạn đến Biện Kinh gặp Phó Nam Băng <color=red> (212,197)<color>, là 1 người trong tổ chức Lâm Uyên Nhai. Xem ra bạn đã không thể an nhàn nữa rồi!
+1002	20	20	Phó Nam Băng xem thư xong rất căng thẳng! Xem ra đã có chuyện quan trọng!		
+1002	20	30	Phó Nam Băng bảo bạn đi bắt trừ phản quốc <color=red>Ninh Tướng quân ở La Tiêu Sơn <color><color=red> (254,172)<color>. Bạn quyết chứng tỏ cho Phó Nam Băng thấy thực lực của mình.		
+1002	20	40	Trừ Ninh tướng quân không khó bằng việc bạn tìm được hắn. Cuối cùng bạn cũng có thể thở phào quay về tìm Phó Nam Băng.		
+1002	20	50	Phó Nam Băng rất ngạc nhiên với biểu hiện của bạn. Thật không ngờ 1 tên nhà quê lần đầu rời khỏi lều tranh lại có thể dễ dàng lấy mạng Nam Tống tướng quân.		
+1002	20	60	Phó Nam Băng bảo bạn đi tìm Liễu Nam Vân <color=red> (171,190)<color>. ở đó bạn sẽ học được nhiều điều quý giá.		
+1002	30	70	Phó Nam Băng cho biết, trên giang hồ có 3 người không thể giết được: 1 là Nhạc Võ Mục, 2 là Độc Cô Kiếm, 3 là Lư Thiện Tượng. Bạn có vẻ không tin?	Vua sát thủ 	Giang hồ thân bất do kỷ! Bạn đã quyết định kế hoạch cho mình chưa?
+1002	30	80	Phó Nam Băng bảo bạn đi <color=red>Khoái Hoạt Lâm<color> thử sức với Lư Thiện Tượng <color=red> (201,199)<color>, người này võ nghệ cao cường. Hi vọng bạn sẽ bình an trở về!		
+1002	30	90	Không biết là may mắn hay thật sự bạn đã trở thành cao thủ, nhưng sự thật trước mắt là Lư Thiện Tượng đã phải van xin bạn tha mạng!		
+1002	30	100	Quay về <color=red>Biện Kinh<color> tìm <color=red>Phó Nam Băng<color> phục mệnh. Sau đó nghỉ ngơi một thời gian.		
+1002	30	110	Phó Nam Băng dặn bạn, lúc rảnh rỗi nên đến Thành Đô tìm Liễu Nam Vân <color=red> (171,190)<color>. Chỉ có không ngừng luyện tập, bạn mới chiếm 1 vị trí trong kế hoạch của ông ta, xem ra Phó Nam Băng đã rất tín nhiệm bạn.		
+1002	40	120	Cuối cùng cơ hội cũng đã đến. Phó Nam Băng bảo bạn đến Thúy Yên môn tìm Đại sư tỷ Lệ Thu Thủy, cô ta sẽ nói với bạn bước tiếp theo.	Phản tướng thì chết	Có liên quan đến tin tức về Thiên Hoàng Long Khí, lại là bí mật kinh người của Lâm Uyên Nhai
+1002	40	130	Lúc bảo bạn đi <color=red>Thúy Yên môn<color> tìm Lệ Thu Thủy <color=red> (43,84)<color>, Bạn cảm thấy lời nói của Phó Nam Băng không đáng tin cậy!		
+1002	40	140	Người trong giang hồ nghe đến Thúy Yên Lệ Thu Thủy đều biến sắc, Cô ta quá kiêu ngạo và hung ác		
+1002	40	150	Lệ Thu Thủy bảo bạn đến <color=red>Kinh Hoàng động<color> giết Từ Tự Lực<color=red> (181,214)<color>, đây là cơ hội để bạn chứng tỏ bản thân, một lần thành công mới được làm cho nhiều người tin tưởng, thế gian này vốn dĩ không có thứ gì tự nhiên mà có!		
+1002	40	160	Lại 1 tên tướng lĩnh phản quốc! Rèn luyện ý chí kiên cường dũng cảm là thứ mà bạn đang cần. Đã đến lúc quay về tìm <color=red>Lệ Thu Thủy rồi<color>.		
+1002	40	170	Bỗng nhiên bạn phát hiện, mình đã lấy được Chiến giáp Bạch Long Tức trong Thiên Hoàng Long Khí, lúc đưa nó cho Lệ Thu Thủy, trong lòng không vui chút nào!		
+1002	40	180	Đến lúc về tìm Phó Nam Băng rồi. Cuối cùng đã có thể rời Thúy Yên môn. Nhưng trước tiên hãy đi <color=red>Thành Đô<color> tìm Liễu Nam Vân<color=red> (171,190)<color>, biết đâu sẽ lại có nmang mối gì!		
+1002	50	190	Chiến Thương "Long Đoạn" trong "Thiên Hoàng Bát Khí" là Trấn Bang Chi Bảo của Thiên Vương Bang, đáng tiếc đã bị kẻ cướp đi. Thiên Vương Bang là một phần quan trọng của Lâm Uyên Nhai, Bang chủ <color=red>Dương Anh<color> là chủ nhân của Lâm Uyên Nhai. Chuyện này cùng với <color=red>Hàn Giang Độc Điếu Tẩu<color><color=red> (205,199)<color>ắt có liên quan.	Danh Thương Long Đoạn	Sau 1 thời gian nghỉ ngơi! Bạn quyết định không để cho tuổi trẻ trôi qua lãng phí nữa!
+1002	50	200	Người này có cống hiến rất nhiều cho Thiên Vương, chủ nhân của họ không muốn đích thân ra tay! Bạn có thể đảm nhận việc này không?		
+1002	50	210	Bạn hình như đã phát hiện ra được chút manh mối!		
+1002	50	215	Độc Điếu Tẩu bảo bạn xuống đáy Động Đình hồ <color=red> (199,206)<color> gặp ông ta. Hình như trong tay ông ta đang giữ bảo khí Long Đoạn.		
+1002	50	220	Một lần nữa bạn lại thể hiện được bãn lĩnh trác tuyệt của mình. Long Đoạn đang ở trong tay. Hãy mau đi tìm <color=red>Phó Nam Băng<color>.		
+1002	50	230	Phó Nam Băng nhìn thấy Long Đoạn như muốn phát rồ! Xem hắn lúcthì như Ma Vương lúc thì như Phật vậy.		
+1002	50	240	Phó Nam Băng nói sau này sẽ có lúc tìm bạn.Bây giờ bạn hãy đi <color=red>Lâm An<color> tìm Liễu Nam Vân <color=red> (171,190)<color>, tiếp tục giúp đỡ Lâm Uyên Nhai.		
+1002	60	250	Phó Nam Băng lại tìm bạn, hắn nói Tầm Long hội đã thu thập được 2 loại thần binh, nếu để họ thu thập đầy đủ, kế hoạch Lâm Uyên Nhai sẽ không thể hoàn thành. Vì sự kỳ vọng của thiên hạ, bạn nhất định phải đoạt lại thần binh! Đến Thiếu Lâm Tự tìm Không Tịch Thần Tăng đi.	Hổ Khẩu Đoạt Bảo 	Đại nghĩa! Gian tà! Ôi giang hồ sao lắm gian truân! Cuối cùng ai chính ai tà!
+1002	60	260	Bảo khí hiện đang ở trong tay của Không Tịch <color=red> (221,177)<color>.Hắn đang ẩn tích tại <color=red>Thiếu Lâm Tự<color>. Lâm Uyên Nhai đang đặt kỳ vọng vào bạn.		
+1002	60	270	Không Tịch<color=red> (218,166)<color> một lòng hướng Phật không muốn màng đến ân oán giang hồ.		
+1002	60	280	Không Tịch xác nhận Long Khí đang trong tay ông ta, nếu bạn nhất định muốn đoạt lấy, hãy đến khu rừng hậu sơn Thiếu Lâm Tự <color=red> (218,166)<color> tìm ông ta.		
+1002	60	290	Thật sự võ công của Không Tịch quá yếu kém hay vì ông ta không còn màng sự thắng thua? Bạn lấy được 2 bộ Bảo khí nhưng trong lòng không vui!		
+1002	60	300	Một lần nữa Phó Nam Băng lại phát rồ khi nhìn thấy Bảo khí! Rõ ràng hắn đang có 1 âm mưu lớn!		
+1002	60	310	Phó Nam Băng bảo bạn đi tìm <color=red>chỗ Long Ngũ<color>, sẽ lại có nhiệm vụ cho bạn!		
+1003	20	10	Hãy đến <color=red>Chu Tiên Trấn<color> tìm <color=red>Vân Nhi?215,198)<color>. Cô gái này và Trấn Minh Chi Liên có quan hệ gì?Xem ra phải đi 1 chuyến mới được.	Long khí chi họa	Thiên Hoàng Long Khí thật sự đã làm cho giang hồ dậy sóng! Bạn cũng khó mà thoát khỏi sức hút hấp dẫn của nó!
+1003	20	20	Vân Nhi bảo bạn đến <color=red>Lâm An<color> tìm <color=red> (203,200?Thái Công Công hiện có <color>1 bình<color=red> Thiên Hương Ngọc Chỉ Cao<color>, xem ra vấn đề không đơn giản vậy đâu!		
+1003	20	30	Thái Công Công nhờ bạn đi <color=red>Phục Ngưu Sơn đông<color> tìm <color=red>Tiểu Kỳ Nhi?226,205)<color> đoạt lại Kim Phật, sau đó sẽ cho bạn biết tung tích của Trấn Minh Chi Liên		
+1003	20	40	Bạn mau đi lấy Kim Phật về cho ông ta thôi!		
+1003	20	50	Thái Công Công không nuốt lời, bạn nhận được Thiên Hương Ngọc Chi Cao, đưa về cho Vân Nhi.		
+1003	20	100	Vân Nhi bảo bạn đi <color=red>Dương Châu<color> tìm <color=red>Tiêu sư (199,194)<color>.<enter>		
+1003	20	108	Đợi đến lúc đẳng cấp của bạn đạt đến 30 hãy đi Dương Châu tìm Tiêu sư.		
+1003	20	109	Bây giờ bạn có thể đi Dương Châu tìm Tiêu sư, chỉ có ông ấy mới biết được Hạ Hầu Phục ở đâu.		
+1003	30	110	Cuối cùng cũng biết ai đang giữ Trấn Minh Chi Liên. Bạn lập tức đi Thành Đô, đến <color=red>trên Thanh Thành sơn<color> tìm <color=red>Hạ Hầu Phục?338,246)<color>.	Giang hồ quả có những chuyện mà ta không thấy sẽ không bao giờ tin!	Tiền đồ đang mở rộng nhưng cũng lắm chông gai! Chỉ có bạn mới tự quyết định được số phận cho mình mà thôi!
+1003	30	120	Bạn mang trong lòng nỗi nghi vấn quay lại tìm <color=red>Vân Nhi<color>.		
+1003	30	140	Thế giới này thật sự có người cái gì cũng biết sao? Dù không tin nhưng bạn cũng đến <color=red>Long Tuyền thôn<color> tìm <color=red>Phó Lôi Thư?199,203)<color>		
+1003	30	150	Không mất đồng nào vẫn moi được tin tức từ Phó Lôi Thư. Bạn lập tức đến <color=red>Ngũ Độcgiáo<color> tìm <color=red>Mặc Thù Hương Chủ<color> hỏi thăm tin tức.		
+1003	30	160	Hương Chủ đã quá già yếu không muốn nói chuyện với bạn. Bạn quay về gặp <color=red>Phó Lôi Thư<color> hỏi tung tích con gái của Tang Chu.		
+1003	30	170	Phó Lôi Thư quả bất phàm. Bạn hãy đến <color=red>Võ Đang phái<color> dò la tin tức<enter>		
+1003	30	208	Đợi đến lúc đẳng cấp của bạn trên 40 có thể Đào Thạch Môn sẽ nhờ bạn giúp ông ta trừ phản đồ Tiêu Vô Thường.		
+1003	30	209	Bạn bây giờ có thể giúp Đào Thạch Môn trừ phản đồ.		
+1003	40	210	Chỉ vì Trấn Minh Chi Liên mà thiên hạ đại loạn. Bạn quyết định đến <color=red>Thục Cương Sơn<color> diệt <color=red>Tiêu Vô Thường?243,200)<color>.	Mẫu Tử tình đoạn	Cổ nhân có câu chữ hiếu làm đầu, lý do có thể khiến 1 người hận thân sinh không nhiều. Vậy thì vì lí do gì khiến 2 mẫu tử trở mặt thành thù?
+1003	40	220	Tiếng kêu bi thảm của Tiêu Vô Thường như vang tận trời cao.Chỉ vì một sợi Trấn Minh Chi Liên 3 người đã phải bỏ mạng. Thiên Hoàng Long Khí thật sự muốn lấy máu của vạn người mới chịu kết thúc hay sao?		
+1003	40	230	Cầm Trấn Minh Chi Liên tay, bạn cảm thấy trong lòng hoang mang khó tả! Đến <color=red>Long Tuyền thôn tìm Phó Lôi Thư<color>.<enter>		
+1003	50	300	Một lời của Phó Lôi Thư giúp bạn thấy được phương hướng! Mang trên mình 1 sứ mệnh khó hoàn thành về <color=red>Biện Kinh<color> dể dò hỏi thăm tin tức.	Nụ cười cuối cùng của Đồ Đơn	Trấn Minh Chi Liên của Thiên Hoàng Long Khí trên tay bạn phát ra màu xanh huyền ảo! Không ai có thể dự báo trước đều gì sẽ xảy ra!
+1003	50	310	Như Ngọc giới thiệu bạn với <color=red>Trần Tam Bảo?219,187)<color>, người này nắm được nhiều bí mật của Kim triều.		
+1003	50	328	Trần Tam Bảo có vẻ xem thường bạn! Có thể đẳng cấp của bạn chưa đạt đến 50! Hay là sau này quay lại tìm hắn vậy!		
+1003	50	329	Bạn có thể đến Biện Kinh tìm Trần Tam Bảo.		
+1003	50	330	Để thâm nhập Kim triều, bạn quyết định hứa giúp Trần Tam Bảo đến <color=red>Nhạn Đãng Sơn<color> đoạt Lam Hoa sứ bị <color=red>đạo tặc Lục Phi?74,191)<color>cướp đi.		
+1003	50	340	Bạn đã ngày càng dấn sâu vào chuyện giang hồ! Bây giờ khó mà rút tay ra! Trước mắt hãy mang Lam Hoa sứ về cho Trần Tam  Bảo. Mọi chuyện sau hẵng tính!		
+1003	50	350	ẩn tình? Âm mưu? Thảm họa?Mang theo nỗi nghi vấn quay về Biện Kinh tìm Kim Quốc tướng quân <color=red>Đồ Đơn?211,189)<color>.		
+1003	50	360	Khi nghe Đồ Đan nhắc đến 4 chữ Hoàn Nhan Hồng Khang, bạn lập tức liên tưởng đến 3 chữ khác: Thiên Nhẫn giáo<enter>		
+1003	60	400	Đoan Mộc Duệ dường như không vừa lòng khi nhắc đến em gái hắn, bất luận thế nào tìm được <color=red>Đoan Mộc Thanh<color> thì có thể tìm được Hoàn Nhan Hồng Khang, tìm được Hoàn Nhan Hồng Khang sẽ biết manh mối Bàn Long Côi. Bạn hãy đi <color=red>Long Môn trấn<color>thực hiện kế hoạch của mình.	Không có ai không chết 	Lại có 1 người bại dưới tay bạn, không biết người tiếp theo sẽ là ai! 9 miếng Thiên Hoàng Long Khí có thể đã nhuốm không ít máu! Cuối cùng là vì cái gì đây? Danh vọng? Vinh quang? Tiền tài?
+1003	60	408	Đoan Mộc Thanh thấy thân thủ của bạn có vẻ không vui lắm! Hay đợi đạt đến 60 hãy quay lại tìm cô ta vậy!		
+1003	60	409	Bạn đã có thể đi Long Môn trấn tìm  Đoan Mộc Thanh		
+1003	60	410	Nhìn dáng vẻ yêu kiều của Đoan Mộc Thanh bạn sẽ không thể ngờ đây là 1 sát thủ vô tình! Vì Thiên Hoàng Long Khí, bạn quyết định đến <color=red>Linh Cốc động<color> tìm Anh hùng kháng Kim <color=red>Liêu Định?193,196)<color>.		
+1003	60	420	ánh mắt của Liêu Định khiến bạn vô cùng hoang mang! Rốt cuộc phía sau còn ẩn chứa điều gì? Bạn về <color=red>Long Môn trấn <color> hỏi <color=red>Đoan Mộc Thanh<color> cho tỏ tường.		
+1003	60	430	Miếng Ngọc bội Bàn Long Côi này đã nhuốm máu bao nhiêu người? Đằng sau Thiên Hoàng Long Khí còn ẩn chứa những bí mật gì?Xem ra bạn vẫn còn nhiều việc phải làm. Bây giờ hãy về tìm <color=red>Long Ngũ<color> thỉnh giáo!		

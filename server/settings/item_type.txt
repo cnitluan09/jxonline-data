@@ -1,0 +1,13 @@
+﻿ITEM_TYPE	ONLY_IN_MAP_TYPE	DESCRIPTION
+Chủng loại vật phẩm	Chỉ có thể sử dụng 	Miêu tả 
+PK		tăng mức sinh lực, nội lực và nâng cao kháng tính
+CITYWAR	TONGGONGCHENG	Đạo cụ công thành bang hội
+SONGJIN	SONGJIN,FENGHUO	Đạo cụ Tống Kim
+SONGJIN_SP	SONGJIN,SONGJIN_NONE	Đạo cụ Tống Kim
+TRANSFER		Di ảnh Phù
+MATE		Tâm Tâm Tương ánh phù 
+SPECIAL		Vật phẩm đặc biệt (sau khi sử dụng có thể nhận được đạo cụ thuộc chủng loại khác) 
+CHRISTMAS	CHRISTMAS,DUANWUJIE,SPRING,RACEGAME	Hoạt động Giáng Sinh
+CALLNPC		Đạo cụ để gọi ra NPC chiến đấu ở vị trí hiện tại
+SPRING	SPRING	Hoạt động năm mới
+DUANWUJIE	DUANWUJIE	Hoạt động tết Đoan Ngọ

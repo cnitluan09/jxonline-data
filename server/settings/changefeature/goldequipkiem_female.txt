@@ -1,0 +1,7 @@
+﻿Name	Feature	Price
+Kiếm	133	100
+Huyền Thiết Kiếm	20	100
+Huyền Thiết Kiếm	76	100
+Kiếm Màu Tím	58	100
+Kiếm Hệ Thủy	57	100
+Kiếm Hệ Thổ	37	100

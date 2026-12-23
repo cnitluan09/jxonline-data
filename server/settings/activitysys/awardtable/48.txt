@@ -1,0 +1,3 @@
+﻿TableId	AwardName	LuaBuff	Count	Rate	AwardId	ActivityId	News
+48	Cây nêu [cấp 4]	"return {tbProp={6,1,2234,4,0,0},nExpiredTime=20100329,pFun = function() Msg2Player([[Thật đáng tiếc! Ta nghĩ lần sau ngươi sẽ thành công!]]); end}"	1	30.000000	531	12	
+48	Cây nêu [cấp 5]	"return {tbProp={6,1,2234,5,0,0},nExpiredTime=20100329,pFun = function() Msg2Player(format([[Chúc mừng đại hiệp đã nhận được cây nêu (cấp %d)]],5)); end}"	1	70.000000	532	12	

@@ -1,0 +1,22 @@
+﻿TaskName	AwardType	Genre	Detail	Particular	Level	GoodsFive	Quality	GoodsNum	MoneyNum	ExpNum	ReputeNum	AwardTask	SelectEvent	ArrayID	ArrayRate	AwardText
+Tên nhiệm vụ 	Loại hình phần thưởng	Tổng loại	Phân loại	Loại nhỏ 	đẳng cấp	Ngũ Hành	Trang bị Hoàng Kim	Số lượng vật phẩm	Tiền	kinh nghiệm 	Danh vọng	Tên nhiệm vụ bắt đầu	Chọn ngẫu nhiên trong sự kiện	Nhóm số ID, tối đa 3	Tỷ lệ (%) trong nhóm số 	tên phần thưởng
+Ngẫu nhiên_Đối thoại_Thúy Yên Hà Mộ Tuyết	kinh nghiệm 									1000				1	99	1.000 điểm kinh nghiệm 
+Ngẫu nhiên_Đối thoại_Thúy Yên Hà Mộ Tuyết	Ngẫu nhiên_Mật đồ nhiệm vụ 													1	1	1 Mật đồ nhiệm vụ 
+Ngẫu nhiên_Đối thoại_Thúy Yên Hà Mộ Tuyết	kinh nghiệm 									5000						5.000 điểm kinh nghiệm 
+Ngẫu nhiên_Đối thoại__ Chủ dược điếm (Tương Dương) 	kinh nghiệm 									10000				1	98	10.000 điểm kinh nghiệm 
+Ngẫu nhiên_Đối thoại__ Chủ dược điếm (Tương Dương) 	Ngẫu nhiên_Mật đồ nhiệm vụ 													1	2	1 Mật đồ nhiệm vụ 
+Ngẫu nhiên_Đối thoại__ Chủ dược điếm (Tương Dương) 	kinh nghiệm 									15000						15.000 điểm kinh nghiệm 
+Ngẫu nhiên_Đối thoại_Học trò thợ rèn (Thành Đô) 	kinh nghiệm 									5000				1	98	5.000 điểm kinh nghiệm 
+Ngẫu nhiên_Đối thoại_Học trò thợ rèn (Thành Đô) 	Ngẫu nhiên_Mật đồ nhiệm vụ 													1	2	1 Mật đồ nhiệm vụ 
+Ngẫu nhiên_Đối thoại_Học trò thợ rèn (Thành Đô) 	kinh nghiệm 									10000						10.000 điểm kinh nghiệm 
+Ngẫu nhiên_Đối thoại_ Tân Nhị Thẩm (Thành Đô) 	kinh nghiệm 									8000				1	96	8.000 điểm kinh nghiệm 
+Ngẫu nhiên_Đối thoại_ Tân Nhị Thẩm (Thành Đô) 	Ngẫu nhiên_Mật đồ nhiệm vụ 													1	4	1 Mật đồ nhiệm vụ 
+Ngẫu nhiên_Đối thoại_ Tân Nhị Thẩm (Thành Đô) 	kinh nghiệm 									12000						12.000 điểm kinh nghiệm 
+Ngẫu nhiên_Đối thoại__Dịch Quan_Dương Châu	Bắt đầu nhiệm vụ 											Ngẫu nhiên_Đối thoại__Dịch Quan_Dương Châu_01				
+Ngẫu nhiên_Đối thoại__Dịch Quan_Dương Châu_01	kinh nghiệm 									5000				1	90	5.000 điểm kinh nghiệm 
+Ngẫu nhiên_Đối thoại__Dịch Quan_Dương Châu_01	Ngẫu nhiên_Mật đồ nhiệm vụ 													1	10	1 Mật đồ nhiệm vụ 
+Ngẫu nhiên_Đối thoại__Dịch Quan_Dương Châu_01	kinh nghiệm 									10000						10.000 điểm kinh nghiệm 
+Ngẫu nhiên_Đối thoại_Thẩm Phong (Dương Châu) 	Bắt đầu nhiệm vụ 											Ngẫu nhiên_Đối thoại_Thẩm Phong (Dương Châu) _01				
+Ngẫu nhiên_Đối thoại_Thẩm Phong (Dương Châu) _01	kinh nghiệm 									5000				1	90	5.000 điểm kinh nghiệm 
+Ngẫu nhiên_Đối thoại_Thẩm Phong (Dương Châu) _01	Ngẫu nhiên_Mật đồ nhiệm vụ 													1	10	1 Mật đồ nhiệm vụ 
+Ngẫu nhiên_Đối thoại_Thẩm Phong (Dương Châu) _01	kinh nghiệm 									10000						10.000 điểm kinh nghiệm 

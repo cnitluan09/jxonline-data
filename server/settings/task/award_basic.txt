@@ -1,0 +1,99 @@
+﻿Name	Quality	Genre	Detail	Particular	GoodsFive	Level	Magiclevel	TaskValue
+An Bang Băng Tinh Thạch Hạng Liên	1	164	0	0	0	1	0	9900000000
+Nhu Tình Cân Quốc Nghê Thường	1	190	0	2	11	1	0	9000000000
+An Bang Kê Huyết Thạch Giới Chỉ 	1	167	0	0	0	1	0	3600000000
+An Bang Điền Hoàng Thạch Ngọc Bội	1	166	0	0	0	1	0	3000000000
+An Bang Cúc Hoa Thạch Chỉ hoàn	1	165	0	0	0	1	0	3000000000
+Lưu Tinh. Đao pháp	0	6	1	36	0	1	0	2400000000
+Thái Cực Quyền Phổ. Quyển 3	0	6	1	33	0	1	0	1900000000
+Cái Bang Chưởng Pháp	0	6	1	54	0	1	0	1800000000
+Hiệp Cốt Tình ý Kết	1	189	0	9	0	1	0	1800000000
+Định Quốc Ô Sa Phát Quán	1	160	0	0	0	1	0	1800000000
+Thái Cực Kiếm Phổ. Quyển 2	0	6	1	34	0	1	0	1700000000
+Nga Mi  Phật Quang Chưởng Mật Tịch	0	6	1	43	0	1	0	1700000000
+Nhu Tình  Tuệ Tâm Ngọc Bội	1	193	0	9	0	1	0	1600000000
+Thiên Vương Thương pháp. Quyển 2	0	6	1	38	0	1	0	1600000000
+Diệt Kiếm Mật Tịch	0	6	1	42	0	1	0	1600000000
+Cái Bang Côn pháp	0	6	1	55	0	1	0	1500000000
+Định Quốc Thanh Sa Trường Sam	1	159	0	0	0	1	0	1500000000
+Tụ Tiễn thuật. Bạo Vũ Lê Hoa	0	6	1	27	0	1	0	1400000000
+Phi Đao thuật. Nhiếp Hồn Nguyệt ảnh	0	6	1	45	0	1	0	1300000000
+Huyền Tinh cấp 8	0	6	1	147	0	8	0	1260400000
+Võ Lâm Mật Tịch	0	6	1	26	0	1	0	1200000000
+Định Quốc Tử Đằng Hộ uyển	1	162	0	0	0	1	0	1200000000
+Thiên Vương Chùy Pháp. Quyển 1	0	6	1	37	0	1	0	1100000000
+Thúy Yên Đao pháp	0	6	1	40	0	1	0	1000000000
+Thúy Yên Song đao	0	6	1	41	0	1	0	1000000000
+Phi Tiêu thuật. Cửu Cung Phi Tinh	0	6	1	46	0	1	0	1000000000
+Ngũ Độc Chưởng Pháp. Quyển 1	0	6	1	47	0	1	0	1000000000
+Ngự Lôi thuật	0	6	1	51	0	1	0	1000000000
+Ngự Phong thuật	0	6	1	50	0	1	0	900000000
+Định Quốc Xích Quyên Nhuyễn Ngoa	1	161	0	0	0	1	0	900000000
+Tẩy Tủy Kinh	0	6	1	22	0	1	0	900000000
+Vân Long Kích. Mâu pháp	0	6	1	35	0	1	0	900000000
+Hiệp Cốt Thiết Huyết Sam	1	186	0	2	0	1	0	900000000
+Định Quốc Ngân Tàm Yêu đái	1	163	0	0	0	1	0	700000000
+Thiên Vương Đao pháp.Quyển 3	0	6	1	39	0	1	0	700000000
+Ngũ Độc Đao pháp. Quyển 2	0	6	1	48	0	1	0	700000000
+Thiếu Lâm Đao pháp. Quyển 3	0	6	1	58	0	1	0	700000000
+Hãm Tĩnh thuật.Loạn Hoàn Kích	0	6	1	28	0	1	0	600000000
+Ngũ Độc Nhiếp Tâm thuật. Quyển 3	0	6	1	49	0	1	0	600000000
+Ngự Tâm thuật	0	6	1	52	0	1	0	600000000
+Nhiếp Hồn. Chú thuật	0	6	1	53	0	1	0	600000000
+Thiếu Lâm Quyền Pháp. Quyển 1	0	6	1	56	0	1	0	600000000
+Thiếu Lâm Côn pháp. Quyển 2	0	6	1	57	0	1	0	560000000
+Phổ Độ Mật Tịch	0	6	1	59	0	1	0	560000000
+Huyền Tinh cấp 7	0	6	1	147	0	7	0	367700000
+Bàn Nhược Tâm Kinh	0	6	1	12	0	1	0	240000000
+Tinh Hồng Bảo Thạch	0	4	353	1	0	1	0	200000000
+Huyền Tinh cấp 6	0	6	1	147	0	6	0	113140000
+Thiết La Hán	0	6	1	23	0	1	0	60000000
+Nhu Tình  Phụng Nghi Giới Chỉ 	1	192	0	3	0	1	0	40000000
+Hiệp Cốt Đa Tình Hoàn	1	187	0	4	0	1	0	40000000
+Hiệp Cốt Đan Tâm Giới	1	188	0	3	0	1	0	40000000
+Nhu Tình Thục Nữ Hạng Liên	1	191	0	4	0	1	0	40000000
+Huyền Tinh cấp 5	0	6	1	147	0	5	0	33000000
+Tiên Thảo Lộ 	0	6	1	71	0	1	0	24000000
+Phi Phong	0	6	1	15	0	1	0	15000000
+Huyền Tinh cấp 4	0	6	1	147	0	4	0	9000000
+Thiên sơn  Bảo Lộ 	0	6	1	72	0	1	0	4000000
+Đại Lực hoàn	0	6	0	3	0	1	0	3500000
+Phi Tốc hoàn	0	6	0	6	0	1	0	3000000
+Bách Quả Lộ 	0	6	1	73	0	1	0	3000000
+Phúc Duyên Lộ (Đại) 	0	6	1	124	0	1	0	3000000
+Huyền tinh cấp 3	0	6	1	147	0	3	0	2250000
+Trường Mệnh hoàn	0	6	0	1	0	1	0	1200000
+Gia Bào hoàn	0	6	0	2	0	1	0	1200000
+Phúc Duyên Lộ (Trung) 	0	6	1	123	0	1	0	1200000
+Cao Thiểm hoàn	0	6	0	4	0	1	0	1000000
+Cao Trung hoàn	0	6	0	5	0	1	0	800000
+Băng Phòng hoàn	0	6	0	7	0	1	0	800000
+Lôi Phòng hoàn	0	6	0	8	0	1	0	800000
+Hỏa Phòng hoàn	0	6	0	9	0	1	0	800000
+Độc Phòng hoàn	0	6	0	10	0	1	0	800000
+Phúc Duyên Lộ (Tiểu) 	0	6	1	122	0	1	0	600000
+Thiệp màu	0	6	1	1053	0	1	0	500000
+Thiệp Như ý 	0	6	1	1016	0	1	0	500000
+Huyền tinh cấp 2	0	6	1	147	0	2	0	500000
+Tâm Tâm Tương ánh phù 	0	6	1	18	0	1	0	300000
+Chung Nhũ Nguyên Thạch 	0	6	1	154	0	1	0	150000
+Chung Nhũ Nguyên Thạch 	0	6	1	154	1	1	0	150000
+Chung Nhũ Nguyên Thạch 	0	6	1	154	2	1	0	150000
+Chung Nhũ Nguyên Thạch 	0	6	1	154	3	1	0	150000
+Chung Nhũ Nguyên Thạch 	0	6	1	154	4	1	0	150000
+Phù Dung Nguyên Thạch 	0	6	1	152	0	1	0	150000
+Phù Dung Nguyên Thạch 	0	6	1	152	1	1	0	150000
+Phù Dung Nguyên Thạch 	0	6	1	152	2	1	0	150000
+Phù Dung Nguyên Thạch 	0	6	1	152	3	1	0	150000
+Phù Dung Nguyên Thạch 	0	6	1	152	4	1	0	150000
+Khổng Tước Nguyên Thạch 	0	6	1	150	0	1	0	150000
+Khổng Tước Nguyên Thạch 	0	6	1	150	1	1	0	150000
+Khổng Tước Nguyên Thạch 	0	6	1	150	2	1	0	150000
+Khổng Tước Nguyên Thạch 	0	6	1	150	3	1	0	150000
+Khổng Tước Nguyên Thạch 	0	6	1	150	4	1	0	150000
+Huyền tinh cấp 1	0	6	1	147	0	1	0	100000
+Chu Sa Nguyên Khoáng	0	6	1	153	0	1	0	50000
+Mật Ngân Nguyên Khoáng	0	6	1	151	0	1	0	50000
+Huyền Thiết Nguyên Khoáng	0	6	1	149	0	1	0	50000
+Mai Khôi Hoa Vũ 	0	6	0	20	0	1	0	30000
+Pháo Hoa	0	6	0	11	0	1	0	10000

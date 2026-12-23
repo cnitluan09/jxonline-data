@@ -1,0 +1,21 @@
+﻿名称	道具种类	具体类别	详细类别	动画文件名	对应物件索引	宽度	高度	说明文字	五行属性	价格	等级	是否叠放	基础属性1类型	基础属性1最小值	基础属性1最大值	基础属性2类型	基础属性2最小值	基础属性2最大值	基础属性3类型	基础属性3最小值	基础属性3最大值	基础属性4类型	基础属性4最小值	基础属性4最大值	基础属性5类型	基础属性5最小值	基础属性5最大值	基础属性6类型	基础属性6最小值	基础属性6最大值	基础属性7类型	基础属性7最小值	基础属性7最大值	需求属性1类型	需求属性1数值	需求属性2类型	需求属性2数值	需求属性3类型	需求属性3数值	需求属性4类型	需求属性4数值	需求属性5类型	需求属性5数值	需求属性6类型	需求属性6数值
+Dây chuyền Đồng	0	4	0	\spr\item\equip\nick\obj_neck01.spr	36	2	1	Dây chuyền đồng, dùng để gạt trẻ con. 		300	1	0																						36	1	38	1								
+Ngân Hạng Liệm	0	4	0	\spr\item\equip\nick\obj_neck02.spr	36	2	1	Dây chuyền Bạc, nhưng đối với người nghèo thì cũng đáng là hàng quý phẩm. 		1200	2	0																						36	7	38	1								
+Kim Hạng Liệm	0	4	0	\spr\item\equip\nick\obj_neck03.spr	36	2	1	Dây chuyền vàng, các vương tôn quý tử thường đeo. 		2700	3	0																						36	14	38	1								
+Bạch Kim Hạng Liệm	0	4	0	\spr\item\equip\nick\obj_neck04.spr	36	2	1	Dây chuyền bạch kim, rất hiếm tìm được trong các thành thị. 		4800	4	0																						36	20	38	1								
+Ngọc Châu Hạng Liệm	0	4	0	\spr\item\equip\nick\obj_neck05.spr	36	2	1	Được xâu từ những hạt ngọc thạch, nghìn vàng cũng khó mua. 		7500	5	0																						36	27	38	1								
+Lục Tùng Thạch Hạng Liệm	0	4	0	\spr\item\equip\nick\obj_neck06.spr	36	2	1	Xâu từ Lục Tùng Thạch quý hiếm, đeo vào có thể tĩnh tâm định thần. 		10800	6	0																						36	34	38	1								
+Thủy Tinh Hạng Liệm	0	4	0	\spr\item\equip\nick\obj-neck07.spr	36	2	1	Bảo vật quý hiếm, nghìn vàng khó mua. 		14700	7	0																						36	40	38	1								
+Khổng Tước Thạch Hạng Liệm	0	4	0	\spr\item\equip\nick\obj-neck08.spr	36	2	1	Xâu từ Khổng Tước Thạch, ánh sáng huyền ảo, cực kỳ sang trọng. 		19200	8	0																						36	47	38	1								
+Trân Châu Hạng Liệm	0	4	0	\spr\item\equip\nick\obj-neck09.spr	36	2	1	Xâu từ những viên Đại trân châu, nghìn vàng khó mua. 		24300	9	0																						36	54	38	1								
+Toàn Thạch Hạng Liệm	0	4	0	\spr\item\equip\nick\obj-neck10.spr	36	2	1	Xâu từ những viên Toàn thạch, nghe nói cũng được mang từ hải ngoại về. 		30000	10	0																						36	60	38	1								
+Lục Tùng Thạch hộ thân phù	0	4	1	\spr\item\equip\nick\obj-neck11.spr	36	2	1	Lệnh phù bằng Lục Tùng Thạch thông thường, không đáng giá. 		300	1	0																						36	1	38	0								
+San hô hộ thân phù	0	4	1	\spr\item\equip\nick\obj-neck12.spr	36	2	1	Làm từ loại san hô thông thường, giá trị không cao. 		1200	2	0																						36	7	38	0								
+Miêu nhãn hộ thân phù	0	4	1	\spr\item\equip\nick\obj-neck13.spr	36	2	1	Làm từ da hổ, rất có giá trị. 		2700	3	0																						36	14	38	0								
+Hổ Tình hộ thân phù	0	4	1	\spr\item\equip\nick\obj-neck14.spr	36	2	1	Làm từ da chim nhạn, rất hiếm thấy. 		4800	4	0																						36	20	38	0								
+Thủy Tinh hộ thân phù	0	4	1	\spr\item\equip\nick\obj-neck15.spr	36	2	1	Làm từ Thủy tinh, rất có giá trị. 		7500	5	0																						36	27	38	0								
+Hổ Phách hộ thân phù	0	4	1	\spr\item\equip\nick\obj-neck16.spr	36	2	1	Làm từ Hổ Phách, rất có giá trị. 		10800	6	0																						36	34	38	0
+Bạch Phỉ Thúy hộ thân phù	0	4	1	\spr\item\equip\nick\obj-neck17.spr	36	2	1	Làm từ Bạch Phỉ Thúy quý hiếm. 		14700	7	0																						36	40	38	0
+Hồng Phỉ Thúy hộ thân phù	0	4	1	\spr\item\equip\nick\obj-neck18.spr	36	2	1	Làm từ Hồng Phỉ Thúy quý hiếm. 		19200	8	0																						36	47	38	0
+Tử Phỉ Thúy hộ thân phù	0	4	1	\spr\item\equip\nick\obj-neck19.spr	36	2	1	Loại lệnh phù làm bằng da con Phỉ Thúy, rất hiếm thấy. 		24300	9	0																						36	54	38	0
+Lục Phỉ Thúy hộ thân phù	0	4	1	\spr\item\equip\nick\obj-neck20.spr	36	2	1	Loại lệnh phù bằng Lục Phỉ Thúy cực quý, chỉ Phật quốc Quốc sư mới có. 		30000	10	0																						36	60	38	0

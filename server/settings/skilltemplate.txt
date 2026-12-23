@@ -1,0 +1,318 @@
+﻿[SkillName]
+Type=String
+StaticName = Tên chiêu thức
+
+[SkillId]
+Type=Number
+StaticName = mã số kỹ năng
+Value=0
+
+[SkillStyle]
+Type=IndexList
+StaticName = Loại kỹ năng
+Value=Loại bẫy/loại chiến đấu/loại chủ động/loại bị động/loại bùa chú/loại luyện độc/loại tăng độc/
+DefaultValue=0
+
+
+[IsPhysical]
+Type=IndexList
+StaticName = Kỹ năng Vật lý 
+Value = Sai/Đúng
+
+[IsAura]
+Type=IndexList
+StaticName = Kỹ năng Hỗ trợ 
+Value = Sai/Đúng
+
+
+[WaitTime]
+Type=Number
+StaticName = Thời gian phát xuất 1 chiêu
+
+
+[StateSpecialId]
+Type=Number
+StaticName = hiệu quả trạng thái kỹ năng
+
+
+[SkillIcon]
+Type=String
+StaticName = icon kỹ năng
+
+[PreCastSpr]
+Type=String
+StaticName = Thuyết minh ảnh động
+DefaultValue=
+
+[LRSkill]
+Type=IndexList
+StaticName = Kỹ năng chuột trái, phải
+Value = Trái, phải đều được/Chuột trái/Chuột phải/đều không được
+
+
+[NeedShadow]
+Type=IndexList
+StaticName = mảnh vụn yêu cầu
+Value = Sai/Đúng
+
+
+
+[MaxShadowNum]
+Type=Number
+StaticName = Số lượng mảnh vụn
+
+
+[AttackRadius]
+Type=Number
+StaticName  =  Phạm vi công kích 
+Value=1
+
+
+
+[MslsGenerate]
+Type=IndexList
+StaticName = Phương thức nổ bẫy
+Value = phổ thông/cùng lúc sản sinh/theo thứ tự/ngẫu nhiên/ngẫu nhiên đồng thời/từ trung tâm phát tán
+
+[MslsGenerateData]
+Type=Number
+StaticName = Số lượng bẫy đặt
+Value=1
+
+[CharClass]
+Type=IndexList
+StaticName  =  thuộc tính nhân vật 
+Value = Vô hệ/Kim/Thủy/Mộc/Hỏa/Thổ 
+
+
+[MisslesForm]
+Type=IndexList
+StaticName = cách thức đặt bẫy
+Value = hình phiến/hình tia/mảnh vụn/hình tròn/ngẫu nhiên/khu vực/định điểm/bản thân
+
+
+[ChildSkillId]
+Type=Number
+StaticName = mã số kỹ năng
+
+[ChildSkillLevel]
+Type=Number
+StaticName = Đẳng cấp kỹ năng
+
+[ChildSkillNum]
+Type=Number
+StaticName = Số lượng kỹ năng
+Value=1
+
+[BaseSkill]
+Type=IndexList
+StaticName = Kỹ năng cơ bản
+Value = Sai/Đúng
+DefaultValue=1
+
+[CharAnimId]
+Type=Number
+StaticName = Số hiệu ảnh động nhân vật
+
+[EventSkillLevel]
+Type=Number
+StaticName = Đẳng cấp kỹ năng
+Value=1
+
+[IsMelee]
+Type=IndexList
+StaticName = Có phải kỹ năng chiến đấu
+Value = Sai/Đúng
+
+
+[SkillCostType]
+Type=IndexList
+StaticName = Tiêu hao kỹ năng
+Value=MANA|LIFE|STAMINA|MONEY
+
+[CostValue]
+Type=Number
+StaticName = Trị số tiêu hao
+Value=0
+
+[TimePerCast]
+Type=Number
+StaticName = Thời gian giãn cách xuất chiêu
+Value=
+
+
+[TargetOnly]
+Type=IndexList
+StaticName = Công kích mục tiêu
+Value = Sai/Đúng
+
+
+[TargetEnemy]
+Type=IndexList
+StaticName = đâm thẳng vào đối phương
+Value = Sai/Đúng
+
+
+[TargetAlly]
+Type=IndexList
+StaticName = đâm thẳng vào đối phương
+Value = Sai/Đúng
+
+
+[TargetObj]
+Type=IndexList
+StaticName = đâm thẳng vào đối phương
+Value = Sai/Đúng
+
+
+[ByMissle]
+Type=IndexList
+StaticName = do bẫy nổ ra
+Value = Sai/Đúng
+
+
+[IsUseAR]
+Type=IndexList
+StaticName = Tỉ lệ thành công
+Value = Sai/Đúng
+
+
+[StartEvent]
+Type=IndexList
+StaticName = Bắt đầu sự kiện
+Value = Sai/Đúng
+
+
+[StartSkillId]
+Type=Number
+StaticName = Mở mã số kỹ năng
+Value=0
+
+
+[FlyEvent]
+Type=IndexList
+StaticName = Khởi động sự kiện
+Value = Sai/Đúng
+
+
+[FlySkillId]
+Type=Number
+StaticName = khởi động mã số kỹ năng
+Value=
+
+
+[FlyEventTime]
+Type=Number
+StaticName = Thời gian thi triển chiêu thức
+Value=
+
+
+[CollideEvent]
+Type=IndexList
+StaticName = Sự kiện trùng lặp
+Value = Sai/Đúng
+
+
+[CollideSkillId]
+Type=Number
+StaticName =  mã số kỹ năng trùng lặp
+Value=
+
+
+[VanishedEvent]
+Type=IndexList
+StaticName = Hủy bỏ sự kiện
+Value = Sai/Đúng
+
+
+[VanishedSkillId]
+Type=Number
+StaticName = Mất tài khoản
+Value=
+
+
+[Param1]
+Type=Number
+StaticName = Tham số 1
+Value=
+
+
+[Param1Memo]
+Type=String
+StaticName = Tham số 1 Chú thích
+Value=
+
+
+[Param2]
+Type=Number
+StaticName = Tham số 2
+Value=
+
+
+[Param2Memo]
+Type=String
+StaticName = Tham số 2 Chú thích
+Value=
+
+[LvlSetScript]
+Type=String
+
+[LvlSetting1]
+Type=String
+
+[LvlData1]
+Type=String
+
+[LvlSetting2]
+Type=String
+
+[LvlData2]
+Type=String
+
+[LvlSetting3]
+Type=String
+
+[LvlData3]
+Type=String
+
+[LvlSetting4]
+Type=String
+
+[LvlData4]
+Type=String
+
+[LvlSetting5]
+Type=String
+
+[LvlData5]
+Type=String
+
+[LvlSetting6]
+Type=String
+
+[LvlData6]
+Type=String
+
+[LvlSetting7]
+Type=String
+
+[LvlData7]
+Type=String
+
+[LvlSetting8]
+Type=String
+
+[LvlData8]
+Type=String
+
+[LvlSetting9]
+Type=String
+
+[LvlData9]
+Type=String
+
+[LvlSetting10]
+Type=String
+
+[LvlData10]
+Type=String

@@ -1,0 +1,42 @@
+﻿ActivityId	ActivityName	CountTask	MaxCount	Param1	Param2	Param3	Param4	Param5	Param6	Param7	Param8	Param9	Param10	WeekResetFlag
+1	BOSS	2862	1	5	0	0	0	0	0	0	0	0	0	0
+2	Thuyền Phong Lăng Độ	2863	2	5	5	0	0	0	0	0	0	0	0	0
+3	Thời gian khiêu chiến	2864	2	5	5	0	0	0	0	0	0	0	0	0
+4	Tống Kim	2865	1	3	0	0	0	0	0	0	0	0	0	0
+5	Bảo tàng Viêm Đế	2866	2	5	5	0	0	0	0	0	0	0	0	0
+6	Công Thành	2867	1	10	0	0	0	0	0	0	0	0	0	1
+7	Võ lâm liên đấu	2868	3	10	5	2	0	0	0	0	0	0	0	0
+8	Huy Hoàng Chi Quả	2869	1	5	0	0	0	0	0	0	0	0	0	0
+9	Đố đèn Hoa Sơn	3167	2	2	1	0	0	0	0	0	0	0	0	0
+10	Nhiệm vụ Tín Sứ 	2870	2	5	2	0	0	0	0	0	0	0	0	0
+11	Nhiệm vụ Sát thủ 	2871	2	3	3	0	0	0	0	0	0	0	0	0
+12	Nhiệm vụ Dã Tẩu	3168	5	1	1	1	1	1	0	0	0	0	0	0
+13	Phong Hỏa Liên Thành	2872	1	5	0	0	0	0	0	0	0	0	0	0
+14	Thiên Tử Quốc Chiến	2873	1	6	0	0	0	0	0	0	0	0	0	1
+15	Nhiệm vụ Danh Nhân Đường	2874	1	5	0	0	0	0	0	0	0	0	0	0
+16	Thu nhặt thuốc hợp thành	2875	2	5	2	0	0	0	0	0	0	0	0	0
+17	Thiên Trì Mật Cảnh	2876	2	1	1	0	0	0	0	0	0	0	0	0
+18	Ngũ Thái Kết Tinh	2877	2	1	1	0	0	0	0	0	0	0	0	0
+19	Hoạt động hàng tháng	2878	5	5	4	3	2	1	0	0	0	0	0	0
+20	Nhiệm vụ hàng ngày	2879	5	5	2	0	0	0	0	0	0	0	0	0
+21	Online nhận hành hiệp lệnh	2822	1	5	0	0	0	0	0	0	0	0	0	0
+22	Mộc Nhân	3169	2	1	1	0	0	0	0	0	0	0	0	0
+23	Nhiệm vụ Long mạch	2883	1	5	0	0	0	0	0	0	0	0	0	0
+24	Kiếm Gia Mê Cung.	3158	2	3	3	0	0	0	0	0	0	0	0	0
+25	Loạn Chiến Cửu Châu Cốc	3156	3	5	2	1	0	0	0	0	0	0	0	0
+26	Hoàng Thành Tư huấn luyện cung	3160	2	5	2	0	0	0	0	0	0	0	0	0
+27	Thí Luyện Đường	3151	2	1	1	0	0	0	0	0	0	0	0	0
+28	Hành Hiệp Kỳ	3152	1	5	0	0	0	0	0	0	0	0	0	0
+29	Phú quý cẩm hạp	3153	1	5	0	0	0	0	0	0	0	0	0	0
+30	Vi sơn đảo	3155	1	1	0	0	0	0	0	0	0	0	0	0
+31	Đăng nhập có quà	4113	1	5	0	0	0	0	0	0	0	0	0	0
+32	Long Môn Tiêu Cục	4114	3	5	5	5	0	0	0	0	0	0	0	0
+33	Chiến Long Động Qủa Hoàng Kim	4115	1	5	0	0	0	0	0	0	0	0	0	0
+34	Thành Bảo Bang Hội	4116	1	8	0	0	0	0	0	0	0	0	0	1
+35	Võ Lâm Minh Chủ	4117	1	3	0	0	0	0	0	0	0	0	0	0
+36	Chiến Phù Ly	4118	1	7	0	0	0	0	0	0	0	0	0	0
+37	Thăm may mắn	4119	1	5	0	0	0	0	0	0	0	0	0	0
+38	Cây Thiên Lộc	4120	1	5	0	0	0	0	0	0	0	0	0	0
+39	Tư Quá Nhai	4121	1	3	0	0	0	0	0	0	0	0	0	0
+40	Nhiệm vụ Bắc Đẩu Lão Nhân	4122	3	2	2	2	0	0	0	0	0	0	0	0
+41	Huyết Chiến Thương Lang	4171	1	10	0	0	0	0	0	0	0	0	0	0

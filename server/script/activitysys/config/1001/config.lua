@@ -1,0 +1,86 @@
+﻿Include("\\script\\activitysys\\config\\1001\\variables.lua")
+tbConfig = {}
+-- tbConfig[1] = --Số trận tống kim 2000 điểm trong tuần
+-- {
+	-- nId = 1,
+	-- szMessageType = "FinishSongJin",
+	-- szName = "Tống kim cao cấp 2000 điểm",
+	-- nStartDate = nil,
+	-- nEndDate  = nil,
+	-- tbMessageParam = {-2,"3"},
+	-- tbCondition = 
+	-- {
+		-- {"PlayerFunLib:CheckBT_PL_BATTLEPOINT",	{2000,">="} },
+	-- },
+	-- tbActition = 
+	-- {
+		-- {"ThisActivity:VngAddWeeklyTask", {nTSK_TONGKIM_WEEKLY_MATCH_COUNT, 1}},
+	-- },
+-- }
+-- tbConfig[2] =
+-- {
+	-- nId = 2,
+	-- szMessageType = "Chuanguan",
+	-- szName = "Hoàn thành vượt ải trong tuần",
+	-- nStartDate = nil,
+	-- nEndDate  = nil,
+	-- tbMessageParam = {"28"},
+	-- tbCondition = 
+	-- {
+	-- },
+	-- tbActition = 
+	-- {
+		-- {"ThisActivity:VngAddWeeklyTask", {nTSK_VUOTAI_WEEKLY_MATCH_COUNT, 1}},
+		-- {"PlayerFunLib:GetItem",	{{tbProp={6,1,30162,1,0,0}, nExpiredTime=24*60,},1,"KyNang150", "VuotAi28"} },
+	-- },
+-- }
+-- tbConfig[3] = --Viêm đế
+-- {
+	-- nId = 3,
+	-- szMessageType = "YDBZguoguan",
+	-- szName = "Vượt qua ải Viêm Đế thứ 5",
+	-- nStartDate = nil,
+	-- nEndDate  = nil,
+	-- tbMessageParam = {5},
+	-- tbCondition = 
+	-- {
+	-- },
+	-- tbActition = 
+	-- {
+		-- {"ThisActivity:VngAddWeeklyTask", {nTSK_VIEMDE_WEEKLY_MATCH_COUNT, 1}},
+		-- {"PlayerFunLib:GetItem",	{{tbProp={6,1,30163,1,0,0}, nExpiredTime=24*60,},1,"KyNang150", "VuotAiViemDe5"} },
+	-- },
+-- }
+-- tbConfig[4] =		--Vượt ải 17
+-- {
+	-- nId = 4,
+	-- szMessageType = "Chuanguan",
+	-- szName = "Vượt qua ải 17",
+	-- nStartDate = nil,
+	-- nEndDate  = nil,
+	-- tbMessageParam = {"17"},
+	-- tbCondition = 
+	-- {
+	-- },
+	-- tbActition = 
+	-- {
+		-- {"PlayerFunLib:GetItem",	{{tbProp={6,1,30162,1,0,0}, nExpiredTime=24*60,},1,"KyNang150", "VuotAi17"} },
+	-- },
+-- }
+-- tbConfig[5] = --Viêm đế - vượt ải thứ 10
+-- {
+	-- nId = 5,
+	-- szMessageType = "YDBZguoguan",
+	-- szName = "Vượt qua ải Viêm Đế thứ 10",
+	-- nStartDate = nil,
+	-- nEndDate  = nil,
+	-- tbMessageParam = {10},
+	-- tbCondition = 
+	-- {
+	-- },
+	-- tbActition = 
+	-- {
+		-- {"PlayerFunLib:GetItem",	{{tbProp={6,1,30163,1,0,0}, nExpiredTime=24*60,},1,"KyNang150", "VuotAiViemDe10"} },
+	-- },
+-- }
+

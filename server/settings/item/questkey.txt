@@ -1,0 +1,435 @@
+﻿名称	道具种类	具体类别	动画文件名	对应物件索引	宽度	高度	说明文字	详细类别
+Thúy Vũ Trâm	4	0	\spr\item\questkey\taskobj001.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Hoa Đại Man Đà La 	4	1	\spr\item\questkey\taskobj002.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Cá Ngân Tuyết	4	2	\spr\item\questkey\taskobj003.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Bích Thường Phụng Điệp	4	3	\spr\item\questkey\taskobj004.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Con giun đỏ	4	4	\spr\item\questkey\taskobj005.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Vũ Đồng Quan âm 	4	5	\spr\item\questkey\taskobj006.spr	41	1	2	Vật phẩm trong nhiệm vụ	0
+Nhiệm vụ xuất sư	4	6	\spr\item\questkey\taskobj007.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Lạc Đà Đầu Cốt	4	7	\spr\item\questkey\taskobj008.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Kim Tơ Hầu	4	8	\spr\item\questkey\taskobj009.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Huyết Hồn Thần Kiếm	4	9	\spr\item\questkey\taskobj010.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Một núm tóc	4	10	\spr\item\questkey\taskobj011.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Phục Hy Tỏa	4	11	\spr\item\questkey\taskobj012.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Viêm đế Tỏa	4	12	\spr\item\questkey\taskobj013.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Thiếu Hạo Tỏa	4	13	\spr\item\questkey\taskobj014.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Chuyên Húc Tỏa	4	14	\spr\item\questkey\taskobj015.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Hoàng Đế Tỏa	4	15	\spr\item\questkey\taskobj016.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Ngũ Sắc Thạch	4	16	\spr\item\questkey\taskobj017.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Bạch Ngọc Như ý	4	17	\spr\item\questkey\taskobj018.spr	41	1	1	Loại ngọc được mài từ những loại bảo thạch thượng đẳng, màu sắc lóng lánh, lễ vật để gia nhập Nga Mi phái. 	0
+Tả bán diện đồng kính	4	18	\spr\item\questkey\taskobj019.spr	41	1	1	Một tấm gương bằng đồng đỏ, chỉ nhìn được nửa bên trái. 	0
+Hữu bán diện đồng kính	4	19	\spr\item\questkey\taskobj019-1.spr	41	1	1	Một tấm gương bằng đồng đỏ, chỉ nhìn được nửa bên phải. 	0
+Đồng Kính	4	20	\spr\item\questkey\taskobj020.spr	41	1	1	Một tấm gương bằng đồng đỏ, nhìn được toàn diện. 	0
+Phù Dung Cẩm Kê Đồ	4	21	\spr\item\questkey\taskobj021.spr	41	1	1	Một bức danh họa thời Tống, vẽ cảnh đàn gà đang chơi đùa với bướm, nét vẽ tinh tế sống động như thậtvừa hoa lệ vừa phú quý. 	0
+Bách Điểu Triều Phụng Điển Phổ	4	22	\spr\item\questkey\taskobj022.spr	41	1	1	Một bức tranh tuyệt phẩm thất truyền đã lâu. vẽ cảnh hàng trăm loại chim đến chúc thọ cho Phụng Hoàng.	0
+Kim Tuyến Tú Tượng Kim Cang Kinh	4	23	\spr\item\questkey\taskobj023.spr	41	1	1	Những tượng Phật và kinh sách được làm từ những sợi Kim tuyến, là Phật môn chi bảo. 	0
+Yên Ngọc Chỉ Hoàn	4	24	\spr\item\questkey\taskobj024.spr	41	1	1	Một chiếc vòng ngọc hồng sắc, tín vật của chưởng môn Nga Mi phái. 	0
+Toàn Thạch	4	25	\spr\item\questkey\taskobj025.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Kim Liên Hoa	4	26	\spr\item\questkey\taskobj026.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Bát Nhã Ba La Mật Đa Tâm Kinh	4	27	\spr\item\questkey\taskobj027.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Dịch Cân Kinh	4	28	\spr\item\questkey\taskobj028.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Một xâu tràng hạt	4	29	\spr\item\questkey\taskobj029.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Một cây thiền trượng	4	30	\spr\item\questkey\taskobj030.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Một cái Mộc Ngư	4	31	\spr\item\questkey\taskobj031.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Một cái bát của nhà sư	4	32	\spr\item\questkey\taskobj032.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Thanh Sắc Trúc trượng	4	33	\spr\item\questkey\taskobj033.spr	41	1	2	Một cây gậy trúc ngắn màu xanh, chạm trổ khéo léo, làm lễ vật gia nhập Đường môn. 	0
+Bạch Sắc Trúc trượng	4	34	\spr\item\questkey\taskobj034.spr	41	1	2	Một cây gậy trúc ngắn màu trắng, chạm trổ khéo léo, làm lễ vật gia nhập Đường môn. 	0
+Tử Sắc Trúc trượng	4	35	\spr\item\questkey\taskobj035.spr	41	1	2	Một cây gậy trúc màu tím, chạm trổ khéo léo, làm lễ vật gia nhập Đường môn. 	0
+Ma Vũ Châm 	4	36	\spr\item\questkey\taskobj036.spr	41	1	2	Một loại kim nhỏ giống như râu kiến, màu đen, có thể giết người vô hình, độc môn ám khí của Đường môn. 	0
+Chiếc khăn Quái Thạch trận thứ nhất	4	37	\spr\item\questkey\taskobj040.spr	41	1	1	Một chiếc khăn tơ màu trắng, phía trên viết một chữ "Thiện". 	0
+Chiếc khăn Quái Thạch trận thứ hai	4	38	\spr\item\questkey\taskobj038.spr	41	1	1	Một chiếc khăn tơ màu trắng, phía trên viết một chữ "Sấn". 	0
+Chiếc khăn Quái Thạch trận thứ ba	4	39	\spr\item\questkey\taskobj037.spr	41	1	1	Một chiếc khăn tơ màu trắng, phía trên viết một chữ "Giả". 	0
+Chiếc khăn Quái Thạch trận thứ tư	4	40	\spr\item\questkey\taskobj039.spr	41	1	1	Một chiếc khăn tơ màu trắng, phía trên viết một chữ "Tử". 	0
+Kim Hạng Quyền	4	41	\spr\item\questkey\taskobj041.spr	41	1	1	Tinh chế từ vàng, có khảm bảo thạch, vô cùng quý hiếm. 	0
+Hỏa khí Phổ	4	42	\spr\item\questkey\taskobj042.spr	41	1	1	Mật phổ của Đường môn, trong đó chỉ rất tường tận về các loại hỏa khí và cách sử dụng. 	0
+Da của ve sầu	4	43	\spr\item\questkey\taskobj043.spr	41	1	1	Loại dược liệu chuyên trị các bệnh kỳ quái. 	0
+Gan rắn độc	4	44	\spr\item\questkey\taskobj044.spr	41	1	1	Loại dược liệu chuyên trị các bệnh kỳ quái. 	0
+Võ hạt Anh Túc	4	45	\spr\item\questkey\taskobj045.spr	41	1	1	Loại dược liệu chuyên trị các bệnh kỳ quái. 	0
+Đuôi của rết độc	4	46	\spr\item\questkey\taskobj046.spr	41	1	1	Loại dược liệu chuyên trị các bệnh kỳ quái. 	0
+Đầu của Thiên Tàm	4	47	\spr\item\questkey\taskobj047.spr	41	1	1	Loại dược liệu chuyên trị các bệnh kỳ quái. 	0
+ám khí Phổ	4	48	\spr\item\questkey\taskobj048.spr	41	1	1	Mật phổ của Đường môn, trong đó chỉ rất tường tận về các loại ám khí và cách sử dụng. . 	0
+Thất Tinh Tuyệt mệnh Kiếm	4	49	\spr\item\questkey\taskobj049.spr	41	1	1	Một loại kiếm sắt sức tàn phá khủng khiếp. 	0
+Vũ Vương Kiếm	4	50	\spr\item\questkey\taskobj050.spr	41	1	1	Một thanh bảo kiếm thời cổ, được lưu giữ trên núi Hoa Sơn. 	0
+Miếng lệnh bài vỡ thứ nhất	4	51	\spr\item\questkey\taskobj051-1.spr	41	1	1	Miếng vỡ thứ nhất của Thất Sát Lệnh bài. 	0
+Miếng lệnh bài vỡ thứ nhì	4	52	\spr\item\questkey\taskobj051-2.spr	41	1	1	Miếng vỡ thứ nhì của Thất Sát Lệnh bài. 	0
+Miếng lệnh bài vỡ thứ ba	4	53	\spr\item\questkey\taskobj051-3.spr	41	1	1	Miếng vỡ thứ ba của Thất Sát Lệnh bài. 	0
+Miếng lệnh bài vỡ thứ tư	4	54	\spr\item\questkey\taskobj051-4.spr	41	1	1	Miếng vỡ thứ tư của Thất Sát Lệnh bài. 	0
+Miếng lệnh bài vỡ thứ năm	4	55	\spr\item\questkey\taskobj051-5.spr	41	1	1	Miếng vỡ thứ năm của Thất Sát Lệnh bài. 	0
+Miếng lệnh bài vỡ thứ sáu	4	56	\spr\item\questkey\taskobj051-6.spr	41	1	1	Miếng vỡ thứ sáu của Thất Sát Lệnh bài. 	0
+Miếng lệnh bài vỡ thứ bảy	4	57	\spr\item\questkey\taskobj051.spr	41	1	2	Miếng vỡ thứ bảy của Thất Sát Lệnh bài. 	0
+Nhật Nguyệt Song Luân	4	58	\spr\item\questkey\taskobj052.spr	41	1	1	Là loại vũ khí đặc biệt của Thiên nhẫn giáo, một chiếc bằng vàng và một chiếc bằng bạc	0
+Cáp Huyết Hồng 	4	59	\spr\item\questkey\taskobj053.spr	41	1	1	Một loại bảo thạch màu hồng huyết. 	0
+Băng Tinh Lam 	4	60	\spr\item\questkey\taskobj054.spr	41	1	1	Một loại bảo thạch màu lam. 	0
+Tổ Mẫu Lục 	4	61	\spr\item\questkey\taskobj055.spr	41	1	1	Một viên bảo thạch màu xanh lục. 	0
+Vân Mộng Tử 	4	62	\spr\item\questkey\taskobj056.spr	41	1	1	Một loại bảo thạch màu xanh tím. 	0
+Ngân Trâm	4	63	\spr\item\questkey\taskobj057.spr	41	1	2	Một chiếc Ngân trâm của nữ giới. 	0
+ Hương Nang	4	64	\spr\item\questkey\taskobj058.spr	41	1	2	Một loại hương dược bằng phấn hồng, mùi thơm quyến rũ. 	0
+Thùng gỗ	4	65	\spr\item\questkey\taskobj059.spr	41	1	1	Một cái thùng gỗ. 	0
+Chiếc Đạo bào bằng tơ Thiên Tàm	4	66	\spr\item\questkey\taskobj060.spr	41	1	2	Một chiếc Đạo bào màu xám đã bị Hỏa Lang cắn phá. 	0
+天蚕  	4	67	\spr\item\questkey\taskobj061.spr	41	1	1	Một loại tơ bạch sắc, tính mềm dẻo khó loại nào có thể bì. 	0
+Chiếc Đạo bào bằng tơ Thiên Tàm đã được vá lại	4	68	\spr\item\questkey\taskobj062.spr	41	1	2	Một chiếc Đạo bào màu xám hoàn hảo	0
+Ngọc Thanh Chân Kinh	4	69	\spr\item\questkey\taskobj063.spr	41	1	1	Đạo giáo Tam Thanh Bảo Điển. 	0
+Thượng Thanh Chân Kinh	4	70	\spr\item\questkey\taskobj064.spr	41	1	1	Đạo giáo Tam Thanh Bảo Điển. 	0
+Thái Thanh Chân Kinh	4	71	\spr\item\questkey\taskobj065.spr	41	1	1	Đạo giáo Tam Thanh Bảo Điển. 	0
+Râu cằm	4	72	\spr\item\questkey\taskobj066.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Cái quạt	4	73	\spr\item\questkey\taskobj067.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Thủ phách	4	74	\spr\item\questkey\taskobj068.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Ban Chỉ	4	75	\spr\item\questkey\taskobj069.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Huệ Tuyền Tửu 	4	76	\spr\item\questkey\taskobj070.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Kim Lăng Xuân	4	77	\spr\item\questkey\taskobj071.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Bách Hoa Nhưỡng	4	78	\spr\item\questkey\taskobj072.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Kinh Hoa Lộ	4	79	\spr\item\questkey\taskobj073.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Song Câu Đại Khúc	4	80	\spr\item\questkey\taskobj074.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Văn thư 	4	81	\spr\item\questkey\taskobj075.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Địa đồ Sơn Hà Xã Tắc 	4	82	\spr\item\questkey\taskobj076.spr	41	2	1	Vật phẩm trong nhiệm vụ	0
+Túi vải	4	83	\spr\item\questkey\taskobj077.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Một sợi lông chim Khổng Tước	4	84	\spr\item\questkey\taskobj078.spr	41	1	2	Vật phẩm trong nhiệm vụ	0
+Đầu người	4	85	\spr\item\questkey\taskobj079.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+ Nhền Nhện	4	86	\spr\item\questkey\taskobj080.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Mộc Hương Đỉnh	4	87	\spr\item\questkey\taskobj081.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Ngọc San hô	4	88	\spr\item\questkey\taskobj082.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+"Chánh phái chi bảo"	4	89	\spr\item\questkey\taskobj083.spr	41	1	2	Vật phẩm trong nhiệm vụ	0
+Bồng Lai Xuân	4	90	\spr\item\questkey\taskobj084.spr	41	1	1	Là "Tiên Tửu" ở Động Đình hồ. mùi vị thơm nồng, nuốt rồi vẫn còn tiếc, rất thích hợp với các vị đại hán. 	0
+Kê Huyết thạch 	4	91	\spr\item\questkey\taskobj085.spr	41	1	1	Một loại bảo thạch hiếm thấy, màu đỏ như máu, tươi hồng quý phái, không dễ mua được. Tương truyền có thể trừ yêu diệt tà, mang đến nhiều may mắn	0
+Một lá cờ Gấm	4	92	\spr\item\questkey\taskobj086.spr	41	1	2	Một lá cờ Gấm màu hồng, phía trên có thêu 4 chữ Vàng "Yêu dân như con". 	0
+Hỏa Tích Dịch Lân Phiến	4	93	\spr\item\questkey\taskobj087.spr	41	1	1	Một loại giáp thông thường, được may thêm da kỳ lân. 	0
+Lục Thủ Quy	4	94	\spr\item\questkey\taskobj088.spr	41	1	1	Một loại động vật quý hiếm, võ của nó cứng có thể thể sử dụng nhiều phương diện. 	0
+Ngũ Sắc Thạch	4	95	\spr\item\questkey\taskobj089.spr	41	1	1	Trong truyền thuyết, nó tượng trưng cho hạnh phúc, Loại đá có thể mang đến sự an bình, phát ra hào quang ngũ sắc lung linh	0
+Thiên Vương Di thư	4	96	\spr\item\questkey\taskobj090.spr	41	1	1	Mật thư của Thiên Vương Bang, bên trong không những chỉ có ghi lại những phương thức bố trận tâm đắc của Thiên Vương, mà còn vẽ rất chi tiết vị trí bố trí hải quân, bộ quân xung quanh Động Đình hồ. 	0
+Thư tín, Mật tín, Mật hàm. . . v. v. . 	4	97	\spr\item\questkey\taskobj091.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Chìa khóa thứ nhất	4	98	\spr\item\questkey\taskobj092.spr	41	1	1	Dùng để mở Bảo rương, bên trong có giấu quyển Mật phổ "Hỏa Khí Phổ" của Đường môn. 	0
+Chìa khóa thứ hai	4	99	\spr\item\questkey\taskobj092-1.spr	41	1	1	Dùng để đi vào tầng thứ hai Trúc Tơ động của Đường môn. 	0
+Chìa khóa thứ ba	4	100	\spr\item\questkey\taskobj092-2.spr	41	1	1	Dùng để đi vào tầng thứ ba Trúc Tơ động của Đường môn. 	0
+Chìa khóa Thiên Vương Bang	4	101	\spr\item\questkey\taskobj092-3.spr	41	1	1	Một chiếc chìa khóa để mở bảo rương. 	0
+Chìa khóa Thánh động	4	102	\spr\item\questkey\taskobj092-4.spr	41	1	1	Một chiếc chìa khóa để mở bảo rương trong Thánh động. 	0
+Chìa khóa	4	103	\spr\item\questkey\taskobj092-5.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Chìa khóa	4	104	\spr\item\questkey\taskobj092-6.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Chìa khóa	4	105	\spr\item\questkey\taskobj092.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Tình Hoa	4	106	\spr\item\questkey\taskobj093.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Đương Quy	4	107	\spr\item\questkey\taskobj094.spr	41	1	1	Một loại dược liệu trong Đông Y. 	0
+Xuyên Khung	4	108	\spr\item\questkey\taskobj095.spr	41	1	1	Một loại dược liệu trong Đông Y. 	0
+Ma Hoàng	4	109	\spr\item\questkey\taskobj096.spr	41	1	1	Một loại dược liệu trong Đông Y. 	0
+Hoài Tất	4	110	\spr\item\questkey\taskobj097.spr	41	1	1	Một loại dược liệu trong Đông Y. 	0
+Dạ Minh Châu	4	111	\spr\item\questkey\taskobj098.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Tử Mục Túc	4	112	\spr\item\questkey\taskobj099.spr	41	1	1	Vật phẩm trong nhiệm vụ	1
+Địa Cẩm thảo	4	113	\spr\item\questkey\taskobj100.spr	41	1	1	Vật phẩm trong nhiệm vụ	1
+Thiến thảo	4	114	\spr\item\questkey\taskobj101.spr	41	1	1	Vật phẩm trong nhiệm vụ	1
+Hổ Nhĩ thảo	4	115	\spr\item\questkey\taskobj102.spr	41	1	1	Vật phẩm trong nhiệm vụ	1
+Linh Chi	4	116	\spr\item\questkey\taskobj103.spr	41	1	1	"Một loại dược phẩm quý, tăng cường khí lực, tăng trí huệ. Dùng nhiều sẽ trường thọ, có công hiệu cải tử hoàn sinh""Tiên thảo""tên gọi."	1
+Sơn Lý Hồng	4	117	\spr\item\questkey\taskobj104.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Lượng Ngân Khoáng	4	118	\spr\item\questkey\taskobj105.spr	41	1	1	Một loại khoáng thạch rất bóng sáng, có thể dùng để tráng gương. 	1
+Chân gà	4	119	\spr\item\questkey\taskobj106.spr	41	1	1	Món ăn này ngoài chín trong sống, mùi thơm nực nồng, ngay cả thần tiên cũng phải thèm ăn. 	0
+Hỏa Hồ	4	120	\spr\item\questkey\taskobj107.spr	41	1	1	Một loại cáo thân nhỏ và dài, toàn thân màu đỏ huyết nên còn gọi là Hỏa Hồ, nhanh nhẹn đáng yêu. 	0
+Xích Đồng Khoáng	4	121	\spr\item\questkey\taskobj108.spr	41	1	1	Một loại Khoáng Thạch. 	1
+Quảng Hoắc Hương	4	122	\spr\item\questkey\taskobj109.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Gà nướng	4	123	\spr\item\questkey\taskobj110.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Viên đá	4	124	\spr\item\questkey\taskobj111.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Tiểu Hoàng Cẩu	4	125	\spr\item\questkey\taskobj112.spr	41	1	1	Một loại chó hoang nhỏ, lông màu vàng. 	0
+Tiểu Khôi Lư	4	126	\spr\item\questkey\taskobj113.spr	41	1	1	Một loại La lúc nhỏ lông có màu xám tro. 	0
+Đoạn Kiếm“Yểm Nhật”	4	127	\spr\item\questkey\taskobj114.spr	41	1	2	Một thanh kiếm thời cổ, tên gọi“Yểm Nhật”. 	0
+Đoạn Kiếm“Đoạn Thủy”	4	128	\spr\item\questkey\taskobj115.spr	41	1	2	Một thanh kiếm thời cổ, tên gọi“Đoạn Thủy”. 	0
+Đoạn Kiếm“Chuyển Phách”	4	129	\spr\item\questkey\taskobj116.spr	41	1	2	Một thanh kiếm thời cổ, tên gọi“Chuyển Phách”. 	0
+Đoạn Kiếm“Trừ Tà”	4	130	\spr\item\questkey\taskobj117.spr	41	1	2	Một thanh kiếm thời cổ, tên gọi“Trừ Tà”. 	0
+Đoạn Kiếm“Diệt Hồn”	4	131	\spr\item\questkey\taskobj118.spr	41	1	2	Một thanh kiếm thời cổ, tên gọi“Diệt Hồn”. 	0
+Sách da Dê	4	132	\spr\item\questkey\taskobj119.spr	41	1	1	Một quyển mật thư ghi lại tất cả những bí mật hoạt động của Kim quốc, cất trong thánh động của Thiên Nhẫn giáo. 	0
+Cỏ Họa Mi	4	133	\spr\item\questkey\taskobj120.spr	41	1	2	Một loại thảo mộc chỉ sống ở các vùng sơn cước hoang dã. 	0
+Hợp Hoan	4	134	\spr\item\questkey\taskobj121.spr	41	1	1	Một loại dược liệu trong Đông Y. 	0
+Huyền Sâm	4	135	\spr\item\questkey\taskobj122.spr	41	1	1	Một loại dược liệu, có thể thăng âm giáng hỏa, giải độc nhuận trường. 	0
+Phòng Kỷ	4	136	\spr\item\questkey\taskobj123.spr	41	1	1	Một loại dược liệu trong Đông Y. 	0
+Chu Sa 	4	137	\spr\item\questkey\taskobj124.spr	41	1	1	Một loại dược liệu trong Đông Y. 	0
+Từ Thiết Khoáng	4	138	\spr\item\questkey\taskobj125.spr	41	1	1	Một loại Khoáng Thạch. 	1
+Hoàng cung thông hành lệnh	4	139	\spr\item\questkey\taskobj126.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Một miếng mật Gấu	4	140	\spr\item\questkey\taskobj127.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Một bao Tín Thạch	4	141	\spr\item\questkey\taskobj128.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Xạ Hương	4	142	\spr\item\questkey\taskobj129.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Nhãn Kính Vương Mãng Xà	4	143	\spr\item\questkey\taskobj130.spr	41	2	1	Vật phẩm trong nhiệm vụ	0
+Hà Thủ Ô	4	144	\spr\item\questkey\taskobj131.spr	41	1	1	Một loại dược liệu, có thể tráng dương cường cốt, đen tóc trắng da. 	0
+Thiên Vương Lệnh	4	145	\spr\item\questkey\taskobj132.spr	41	1	1	Lệnh bài bằng gỗ, trên có khắc hai chữ “Thiên Vương”, Mặc dù trông không được đẹp nhưng là tín vật của Thiên vương Bang, không thể xem thường. 	0
+Con thỏ	4	146	\spr\item\questkey\taskobj133.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Bạch Hoa Xà Thiệt thảo	4	147	\spr\item\questkey\taskobj134.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Hoa sen	4	148	\spr\item\questkey\taskobj135.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Ba cái trứng gà	4	149	\spr\item\questkey\taskobj136.spr	41	1	1	Loại trứng gà thông thường. 	0
+Năm con thạch sùng	4	150	\spr\item\questkey\taskobj137.spr	41	1	1	Loại thạch sùng vàng sẫm thường thấy. 	0
+Đá to	4	151	\spr\item\questkey\taskobj138.spr	41	2	2	Vật phẩm trong nhiệm vụ	0
+Công văn từ Tương Dương đưa đến Phụng Tường	4	152	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ Tương Dương phủ đưa đến dịch trạm ở phủ Phụng Tường. 	0
+Công văn từ Phụng Tường đưa đến Đại Lý	4	153	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ Phụng Tường phủ đưa đến dịch trạm ở phủ Đại Lý. 	0
+Công văn từ Phụng Tường đưa đến Lâm An	4	154	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ Phụng Tường phủ đưa đến dịch trạm ở phủ Lâm An. 	0
+Công văn từ Thành Đô đưa đến Biện Kinh	4	155	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ Đô Thành phủ đưa đến dịch trạm ở phủ Biện Kinh. 	0
+Công văn từ Đại Lý đưa đến Tương Dương	4	156	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ Đại Lý phủ đưa đến dịch trạm ở phủ Tương Dương. 	0
+Công văn từ Đại Lý đưa đến Dương Châu	4	157	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ Đại Lý phủ đưa đến dịch trạm ở phủ Dương Châu. 	0
+Công văn từ Tương Dương đưa đếnThành Đô	4	158	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ Tương Dương phủ đưa đến dịch trạm ở phủ Dương Châu. 	0
+Thiên Nhẫn Mật thư	4	159	\spr\item\questkey\taskobj091.spr	41	1	1	Một bức mật thư. 	0
+Chìa khóa thứ nhất của Thiết Tháp	4	160	\spr\item\questkey\taskobj092-6.spr	41	1	1	Chìa khóa mở cơ quan thứ nhất của Thiết Tháp. 	0
+Chìa khóa thứ hai của Thiết Tháp	4	161	\spr\item\questkey\taskobj092-6.spr	41	1	1	Chìa khóa mở cơ quan thứ hai của Thiết Tháp. 	0
+Chìa khóa thứ ba của Thiết Tháp	4	162	\spr\item\questkey\taskobj092-6.spr	41	1	1	Chìa khóa mở cơ quan thứ ba của Thiết Tháp. 	0
+Thư tín của chưởng môn Võ Đang	4	163	\spr\item\questkey\taskobj091.spr	41	1	1	Một bức thư. 	0
+Hồi thư của Nhuận Nương	4	164	\spr\item\questkey\taskobj091.spr	41	1	1	Một bức thư. 	0
+chiếc nhẫn Mã Não 	4	165	\spr\item\equip\ring\obj-ring09.spr	41	1	1	Một chiếc nhẫn Mã Não. 	0
+Linh Xạ Hương Nang	4	166	\spr\item\equip\waist\obj-waist08.spr	41	1	2	Một túi Linh Xạ Hương. 	0
+Nhạn Tình hộ thân phù	4	167	\spr\item\equip\nick\obj-neck14.spr	41	2	1	Một cái Nhạn Tình hộ thân phù. 	0
+Bích Tỷ Giới Chỉ	4	168	\spr\item\equip\ring\obj-ring04.spr	41	1	1	Một cái Bích Tỷ Giới Chỉ. 	0
+Công văn từ Dương Châu đưa đến Phụng Tường	4	169	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ phủ Dương Châu đưa đến dịch trạm ở phủ Phụng Tường. 	0
+Công văn từ Biện Kinh đưa đến Đại Lý	4	170	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ phủ Biện Kinh đưa đến dịch trạm ở phủ Đại Lý. 	0
+Công văn từ Thành Đô đưa đến Lâm An	4	171	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ phủ Thành Đô đưa đến dịch trạm ở phủ Lâm An. 	0
+Công văn từ Lâm An đưa đến Biện Kinh	4	172	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ phủ Lâm An đưa đến dịch trạm ở phủ Biện Kinh. 	0
+Công văn từ Lâm An đưa đến Tương Dương	4	173	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ phủ Lâm An đưa đến dịch trạm ở phủ Tương Dương. 	0
+Công văn từ Biện Kinh đưa đến Dương Châu	4	174	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ phủ Biện Kinh đưa đến dịch trạm ở phủ Dương Châu. 	0
+Công văn từ Dương Châu đưa đến Thành Đô	4	175	\spr\item\questkey\taskobj075.spr	41	1	1	Công văn từ phủ Dương Châu đưa đến dịch trạm ở phủ Thành Đô. 	0
+Giàn ná	4	176	\spr\item\questkey\taskobj139.spr	41	1	1	Một cái giàn ná vừa làm xong, là một trong những món mà đứa bé thích nhất. 	0
+Nhánh cây	4	177	\spr\item\questkey\taskobj142.spr	41	1	1	Nhánh cây có hình chữ Y. 	0
+Ngưu Bì	4	178	\spr\item\questkey\taskobj143.spr	41	1	1	Loại da Trâu thuộc theo cách thông thường. 	0
+Xuyên Bối hoàn	4	179	\spr\item\questkey\taskobj144.spr	41	1	1	Loại thuốc thường dùng để trị ho. 	0
+Tỳ Bà hoàn	4	180	\spr\item\questkey\taskobj144.spr	41	1	1	Loại thuốc thường dùng để trị phong hàn. 	0
+Nhĩ Hoàn	4	181	\spr\item\questkey\taskobj145.spr	41	1	1	Một đôi khuyên tai nhỏ bằng vàng. 	0
+Tử Yên Ngọc Bội	4	182	\spr\item\questkey\taskobj140.spr	41	1	1	Một miếng Thúy Ngọc Ngọc Bội rất cũ, trên Ngọc Thạch được điêu khảm rất đẹp. 	0
+Tranh chữ	4	183	\spr\item\questkey\taskobj141.spr	41	1	1	Một bức tranh chữ cổ xưa, nhìn thấy rồi thì không thể bỏ qua. 	0
+Kim Yêu Đái	4	184	\spr\item\equip\sash\obj-sash09.spr	41	2	1	Vật phẩm trong nhiệm vụ	0
+Hổ Cốt	4	185	\spr\item\questkey\taskobj146.spr	41	1	1	Xương đầu của Hổ, một loại dược liệu không thể thiếu trong Đông Y. 	0
+Xạ Hương Hổ Cốt Cao	4	186	\spr\item\questkey\taskobj147.spr	41	1	1	Một thứ Đông dược chuyên trị các chứng viêm khớp. 	0
+Ngũ Hương Đậu Hũ Can	4	187	\spr\item\questkey\taskobj148.spr	41	1	1	Món ăn nổi tiếng ở các lữ quán trong Chu Tiên trấn, xa gần đều biết. 	0
+Kê Thần Lục	4	188	\spr\item\questkey\taskobj075.spr	41	1	1	Một dạng tiểu thuuyết thần quái thời sơ Tống, hàm 150 Một câu chuyện thần quái.	0
+Di Kiên Chí	4	189	\spr\item\questkey\taskobj075.spr	41	1	1	Một dạng tiểu thuyết thần quái thời Tống, rất được ưa chuộng. 	0
+Quạt lá sen	4	190	\spr\item\questkey\taskobj067.spr	41	1	1	Loại quạt ghép từ lá sen, Các văn nhân Nho sĩ thích dùng. 	0
+Vòng tay	4	191	\spr\item\equip\bangle\obj-bangle06.spr	41	1	2	Loại vòng nữ giới thường đeo, rất cũ kỹ nhưng có giá trị. 	0
+Khăn Uyên Ương	4	192	\spr\item\questkey\taskobj068.spr	41	1	1	Loại khăn quấn có thêu hình ong bướm, kỹ thuật tinh xảo. 	0
+BUG	4	193	\spr\item\questkey\taskobj005.spr	41	1	1	Chúc mừng, bạn gặp được bug rồi!	0
+Hoa tươi	4	194	\spr\item\questkey\flower.spr	330	1	1	Một đóa hoa tươi đẹpcó thể biểu đạt được tình cảm của mình. 	1
+Nhạc Vương Kiếm	4	195	\spr\item\questkey\岳王剑.spr	41	2	3	Bội kiếm của Nhạc Phi, tín vật để kiến lập bang hội. 	1
+Thiết Thược Thi	4	196	\spr\item\questkey\taskobj092-6.spr	41	1	1	Một chiếc chìa khóa Sắt tìm thấy trong hang động của Điểm Thương sơn	0
+Đồng Thược Thi	4	197	\spr\item\questkey\taskobj092-6.spr	41	1	1	Một chiếc chìa khóa Đồng tìm thấy trong hang động của Điểm Thương sơn	0
+Ngân Thược Thi	4	198	\spr\item\questkey\taskobj092-6.spr	41	1	1	Một chiếc chìa khóa Bạc tìm thấy trong hang động của Điểm Thương sơn	0
+Bức địa đồ Trung Nguyên	4	199	\spr\item\questkey\taskobj076.spr	41	2	1	Vật phẩm trong nhiệm vụ	0
+Túi vải thứ tám	4	200	\spr\item\questkey\taskobj077.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Túi vải thứ hai	4	201	\spr\item\questkey\taskobj077.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Chìa khóa Cái bang Bính	4	202	\spr\item\questkey\taskobj092-6.spr	41	1	1	Chìa khóa tìm thấy được trong mật động của Cái bang, trên đó có viết một chữ“ Bính ” 	0
+Chìa khóa Cái bang Giáp	4	203	\spr\item\questkey\taskobj092-6.spr	41	1	1	Chìa khóa tìm thấy được trong mật động của Cái bang, trên đó có viết một chữ“Giáp”	0
+Chìa khóa Cái bang ất	4	204	\spr\item\questkey\taskobj092-6.spr	41	1	1	Chìa khóa tìm thấy được trong mật động của Cái bang, trên đó có viết một chữ“ất”	0
+Túi vải thứ chín	4	205	\spr\item\questkey\taskobj077.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Túi vải thứ sáu	4	206	\spr\item\questkey\taskobj077.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Túi vải thứ bảy	4	207	\spr\item\questkey\taskobj077.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Túi vải thứ ba	4	208	\spr\item\questkey\taskobj077.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Túi vải thứ tư	4	209	\spr\item\questkey\taskobj077.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Túi vải thứ năm	4	210	\spr\item\questkey\taskobj077.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Túi vải thứ nhất	4	211	\spr\item\questkey\taskobj077.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Chìa khóa Kiến Tính Phong Sơn động	4	212	\spr\item\questkey\taskobj092.spr	41	1	1	Một chiếc chìa khóa tìm thấy trong hang động của Kiến Tính Phong Sơn	0
+Chìa khóa băng lao	4	213	\spr\item\questkey\taskobj092.spr	41	1	1	Chìa khóa để mở băng lao	0
+Bát nhà sư	4	214	\spr\item\questkey\taskobj032.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Thiền trượng	4	215	\spr\item\questkey\taskobj030.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Mộc Ngư	4	216	\spr\item\questkey\taskobj031.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Niệm Châu	4	217	\spr\item\questkey\taskobj029.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Kiên Tinh Thạch	4	218	\spr\item\questkey\taskobj025.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Thư tín chứng minh	4	219	\spr\item\questkey\taskobj091.spr	41	1	1	Bức thư tín mà những ăn mày ở Biện Kinh đã giao cho các chư tăng ở Thiếu Lâm Tự	0
+Mười bao Tín Thạch	4	220	\spr\item\questkey\taskobj128.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Mộc Hương Đỉnh thật	4	221	\spr\item\questkey\taskobj081.spr	41	1	1	Mộc Hương Đỉnh thật sẽ phát ra ánh sáng huyền ảo	0
+Tích Độc Châu	4	222	\spr\item\questkey\taskobj083.spr	41	1	2	Vật phẩm trong nhiệm vụ	0
+Sợi lông chim Khổng Tước thứ hai	4	223	\spr\item\questkey\taskobj079.spr	41	1	2	Vật phẩm trong nhiệm vụ	0
+Sợi lông chim Khổng Tước thứ ba	4	224	\spr\item\questkey\taskobj080.spr	41	1	2	Vật phẩm trong nhiệm vụ	0
+Sợi lông chim Khổng Tước thứ tư	4	225	\spr\item\questkey\taskobj081.spr	41	1	2	Vật phẩm trong nhiệm vụ	0
+Sợi lông chim Khổng Tước thứ năm	4	226	\spr\item\questkey\taskobj082.spr	41	1	2	Vật phẩm trong nhiệm vụ	0
+Sợi lông chim Khổng Tước thứ nhất	4	227	\spr\item\questkey\taskobj078.spr	41	1	2	Vật phẩm trong nhiệm vụ	0
+Thịt heo rừng 	4	228	\spr\item\questkey\taskobj150.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Phá Đao	4	229	\spr\item\questkey\taskobj152.spr	41	1	2	Một thanh đao bị gãy mẻ rất nham nhở	0
+Bảo đao	4	230	\spr\item\questkey\taskobj151.spr	41	1	2	Một thanh đao phát ra ánh sáng lạnh, trên đao có khắc một chữ “Bành” 	0
+Dương Xuân Linh Chi	4	231	\spr\item\questkey\taskobj153.spr	41	1	1	Một loại dược thảo chỉ mọc ở những vùng hoang dã	0
+Bạch Tuyết Bách Hợp	4	232	\spr\item\questkey\taskobj103.spr	41	1	1	Một loại Bách hợp hoa đặc thù, rất hiếm thấy	0
+Phạn Lam	4	233	\spr\item\questkey\taskobj154.spr	41	1	1	Một loại chén thông thường	0
+A Kinh Giới chỉ	4	234	\spr\item\equip\ring\obj-ring09.spr	41	1	1	Một loại nhẫn đeo bằng Mã Não, điêu rất rất tinh tế	0
+Một bức thư không viết tên người nhận	4	235	\spr\item\questkey\taskobj091.spr	41	1	1	Bức thư của một người vô danh gửi cho chưởng môn hiện thời	0
+Thích Sát Mật hàm	4	236	\spr\item\questkey\taskobj091.spr	41	1	1	Bức mật hàm của Kim quốc, muốn thích sát Trương Tuấn	0
+Thúy Yên Cấm địa	4	237	\spr\item\questkey\taskobj007.spr	41	1	1	Vật phẩm trong nhiệm vụ	0
+Lan Thủy Tinh	4	238	\spr\item\questkey\baoshi_zhuanxu.spr	333	1	1	Loại thủy tinh có thể giúp thay đổi thuộc tính Ngũ hành. 	1
+Tử Thủy Tinh	4	239	\spr\item\questkey\baoshi_xingtian.spr	333	1	1	Loại thủy tinh có thể giúp thay đổi, nâng cao đẳng cấp. 	1
+Lục Thủy Tinh	4	240	\spr\item\questkey\baoshi_nvwa.spr	333	1	1	Loại thủy tinh có thể giúp thay đổi, nâng cao Ma lực chưởng pháp. 	1
+Hoa Sơn Anh Hùng Lệnh	4	241	\spr\item\questkey\taskobj126.spr	41	1	1	Tín vật để tham gia Anh Hùng Hội ở Hoa sơn. 	0
+Bức hàm thư vô dụng	4	242	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Dịch trạm truyền thư	4	243	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Lâm An đưa đến Phụng Tường	0
+Dịch trạm truyền thư	4	244	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Lâm An đưa đến Thành Đô	0
+Dịch trạm truyền thư	4	245	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Lâm An đưa đến Đại Lý	0
+Dịch trạm truyền thư	4	246	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Lâm An đưa đến Biện Kinh	0
+Dịch trạm truyền thư	4	247	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Lâm An đưa đến Tương Dương 	0
+Dịch trạm truyền thư	4	248	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Lâm An đưa đến Dương Châu	0
+Bức hàm thư vô dụng	4	249	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	250	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	251	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Dịch trạm truyền thư	4	252	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Phụng Tường đưa đến Lâm An	0
+Bức hàm thư vô dụng	4	253	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Dịch trạm truyền thư	4	254	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Phụng Tường đưa đến Thành Đô	0
+Dịch trạm truyền thư	4	255	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Phụng Tường đưa đến Đại Lý	0
+Dịch trạm truyền thư	4	256	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Phụng Tường đưa đến Biện Kinh	0
+Dịch trạm truyền thư	4	257	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Phụng Tường đưa đến Tương Dương	0
+Dịch trạm truyền thư	4	258	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Phụng Tường đưa đến Dương Châu	0
+Bức hàm thư vô dụng	4	259	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	260	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	261	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Dịch trạm truyền thư	4	262	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Thành Đô đưa đến Lâm An	0
+Dịch trạm truyền thư	4	263	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Thành Đô đưa đến Phụng Tường	0
+Bức hàm thư vô dụng	4	264	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Dịch trạm truyền thư	4	265	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Thành Đô đưa đến Đại Lý	0
+Dịch trạm truyền thư	4	266	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Thành Đô đưa đến Biện Kinh	0
+Dịch trạm truyền thư	4	267	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Thành Đô đưa đến Tương Dương	0
+Dịch trạm truyền thư	4	268	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Thành Đô đưa đến Dương Châu	0
+Bức hàm thư vô dụng	4	269	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	270	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	271	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Dịch trạm truyền thư	4	272	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Đại Lý đưa đến Lâm An	0
+Dịch trạm truyền thư	4	273	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Đại Lý đưa đến Phụng Tường	0
+Dịch trạm truyền thư	4	274	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Đại Lý đưa đến Thành Đô	0
+Bức hàm thư vô dụng	4	275	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Dịch trạm truyền thư	4	276	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Đại Lý đưa đến Biện Kinh	0
+Dịch trạm truyền thư	4	277	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Đại Lý đưa đến Tương Dương 	0
+Dịch trạm truyền thư	4	278	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Đại Lý đưa đến Dương Châu	0
+Bức hàm thư vô dụng	4	279	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	280	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	281	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Dịch trạm truyền thư	4	282	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Biện Kinh đưa đến Lâm An	0
+Dịch trạm truyền thư	4	283	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Biện Kinh đưa đến Phụng Tường	0
+Dịch trạm truyền thư	4	284	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Biện Kinh đưa đến Thành Đô	0
+Dịch trạm truyền thư	4	285	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Biện Kinh đưa đến Đại Lý	0
+Bức hàm thư vô dụng	4	286	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Dịch trạm truyền thư	4	287	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Biện Kinh đưa đến Tương Dương	0
+Dịch trạm truyền thư	4	288	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Biện Kinh đưa đến Dương Châu	0
+Bức hàm thư vô dụng	4	289	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	290	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	291	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Dịch trạm truyền thư	4	292	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Tương Dương đưa đến Lâm An	0
+Dịch trạm truyền thư	4	293	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Tương Dương đưa đến Phụng Tường	0
+Dịch trạm truyền thư	4	294	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Tương Dương đưa đến Thành Đô	0
+Dịch trạm truyền thư	4	295	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Tương Dương đưa đến Đại Lý	0
+Dịch trạm truyền thư	4	296	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Tương Dương đưa đến Biện Kinh	0
+Bức hàm thư vô dụng	4	297	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Dịch trạm truyền thư	4	298	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Tương Dương đưa đến Dương Châu	0
+Bức hàm thư vô dụng	4	299	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	300	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	301	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Dịch trạm truyền thư	4	302	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Dương Châu đưa đến Lâm An	0
+Dịch trạm truyền thư	4	303	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Dương Châu đưa đến Phụng Tường	0
+Dịch trạm truyền thư	4	304	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Dương Châu đưa đến Thành Đô	0
+Dịch trạm truyền thư	4	305	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Dương Châu đưa đến Đại Lý	0
+Dịch trạm truyền thư	4	306	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Dương Châu đưa đến Biện Kinh	0
+Dịch trạm truyền thư	4	307	\spr\item\questkey\taskobj075.spr	41	1	1	Hàm thư từ Dương Châu đưa đến Tương Dương	0
+Bức hàm thư vô dụng	4	308	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	309	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	310	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	311	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	312	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	313	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	314	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	315	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	316	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	317	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	318	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	319	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	320	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	321	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	322	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	323	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	324	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	325	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	326	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	327	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	328	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	329	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	330	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	331	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	332	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	333	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	334	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	335	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	336	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	337	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	338	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	339	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	340	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Bức hàm thư vô dụng	4	341	\spr\item\questkey\taskobj075.spr	41	1	1	Bức hàm thư vô dụng	0
+Ngân Nguyên Bảo	4	342	\spr\item\questkey\obj_item_cards.spr	339	1	1	Một miếng Bạch Ngân Nguyên Bảo to	1
+Kim Nguyên Bảo	4	343	\spr\item\questkey\obj_item_cardg.spr	340	1	1	Một miếng Hoàng Kim Nguyên Bảo to	1
+Bao lì xì hôn lễ	4	344	\spr\item\questkey\obj_item_hehuan.spr	348	1	1	Bao lì xì hôn lễ	1
+Khăn Uyên Ương	4	345	\spr\item\questkey\obj_item_yuanyang.spr	349	1	1	Khăn Uyên Ương	1
+Tình ý kết	4	346	\spr\item\questkey\obj_item_qingyi.spr	350	1	1	Tình ý kết	1
+Huyết Hồng Anh Hùng Lệnh	4	347	\spr\item\questkey\obj_item_herokey1.spr	352	1	1	Giang hồ Anh Hùng lệnh, người có được nó có thể tham gia Đại hội Anh Hùng. 	1
+Diệp Lục Anh Hùng Lệnh	4	348	\spr\item\questkey\obj_item_herokey2.spr	352	1	1	Giang hồ Anh Hùng lệnh, người có được nó có thể tham gia Đại hội Anh Hùng. 	1
+Tinh Hồng Anh Hùng Lệnh	4	349	\spr\item\questkey\obj_item_herokey3.spr	352	1	1	Giang hồ Anh Hùng lệnh, người có được nó có thể tham gia Đại hội Anh Hùng. 	1
+ám Hoàng Anh Hùng Lệnh	4	350	\spr\item\questkey\obj_item_herokey4.spr	352	1	1	Giang hồ Anh Hùng lệnh, người có được nó có thể tham gia Đại hội Anh Hùng. 	1
+Một mành của tấm địa đồ "Sơn Hà Xã Tắc "	4	351	\spr\item\questkey\obj_item_shanhe.spr	351	1	1	Người nào có toàn bộ bức địa đồ này, nội trong vòng 3 năm, võ công và văn chương sẽ vô địch thiên hạ. 	1
+Chìa khóa cơ quan	4	352	\spr\item\questkey\taskobj092.spr	41	1	1	Chìa khóa để điều chỉnh cơ quan Hắc Lao trong động Cổ Dương. 	0
+Tinh Hồng Bảo Thạch	4	353	\spr\item\obj_item_red.spr	333	1	1	Một viên bảo thạch thần bí màu hồng huyết, người luyện võ có thể dùng nó để thông kinh mạch. 	1
+Lệnh bài thông hành phe thủ thành Thành Đô	4	354	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Thành Đô. 	1
+Lệnh bài thông hành phe công thành Thành Đô	4	355	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Thành Đô. 	1
+Lệnh bài thông hành phe thủ thành Tương Dương	4	356	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Tương Dương. 	1
+Lệnh bài thông hành phe công thành Tương Dương	4	357	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Tương Dương. 	1
+Lệnh bài thông hành phe thủ thành Biện Kinh	4	358	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Biện Kinh. 	1
+Lệnh bài thông hành phe công thành Biện Kinh	4	359	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Biện Kinh. 	1
+Lệnh bài thông hành phe thủ thành Lâm An	4	360	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Lâm An. 	1
+Lệnh bài thông hành phe công thành Lâm An	4	361	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Lâm An. 	1
+Lệnh bài thông hành phe thủ thành Phụng Tường	4	362	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Phụng Tường. 	1
+Lệnh bài thông hành phe công thành Phụng Tường	4	363	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Phụng Tường. 	1
+Lệnh bài thông hành phe thủ thành Dương Châu	4	364	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Dương Châu. 	1
+Lệnh bài thông hành phe công thành Dương Châu	4	365	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Dương Châu. 	1
+Lệnh bài thông hành phe thủ thành Đại Lý	4	366	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Đại Lý. 	1
+Lệnh bài thông hành phe công thành Đại Lý	4	367	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành để tham gia công thành Đại Lý. 	1
+Lệnh bài thông hành tham gia Lôi đài công thành chiến	4	368	\spr\item\questkey\taskobj126.spr	41	1	1	Lệnh bài thông hành tham gia Lôi đài công thành chiến. 	1
+Con đại Điêu bắt được	4	369	\spr\item\questkey\001.spr	41	1	1	Một con đại Điêu bắt được, hiện đã thuần phục	0
+Một chiếc răng dã thú	4	370	\spr\item\questkey\002.spr	41	1	1	Một chiếc răng dã thú, sắc nhọn và phát sáng. 	0
+Một chiếc bình chứa nước bằng lưu ly	4	371	\spr\item\questkey\003.spr	41	1	1	Một chiếc bình chứa nước bằng lưu ly	0
+Một cặp cánh chim mềm mại trắng tinh	4	372	\spr\item\questkey\005.spr	41	1	1	Một cặp cánh chim mềm mại trắng tinh. 	0
+Kéo sắt	4	373	\spr\item\questkey\004.spr	41	1	1	Một cây kéo thô, nhọn và nặng. 	0
+Lệnh tiễn thông hành trong phủ công chúa	4	374	\spr\item\questkey\006.spr	41	1	1	Một miếng lệnh tiễn màu vàng, trên có khắc một chữ " Lệnh". 	0
+Huyết Dũng hoàn	4	375	\spr\item\questkey\007.spr	41	1	1	Một viên Chu Sa màu đỏ. 	0
+Khăn tơ	4	376	\spr\item\questkey\008.spr	41	1	1	"Một tấm khăn tơ màu hồng phấn, trên có thêu một chữ "Hà""	0
+Đường môn Tuyệt học Mật tịch	4	377	\spr\item\questkey\009.spr	41	1	1	Đường môn Tuyệt học Mật tịch, đáng tiếc là Bạn xem nửa ngày cũng không hiểu	0
+Một quyển mật tịch vừa lấy được	4	378	\spr\item\questkey\010.spr	41	1	1	Một quyển sách bìa bằng Bạc	0
+Thư của Đường Bất Nhiễm	4	379	\spr\item\questkey\taskobj091.spr	41	1	1	Thư của Đường Bất Nhiễm gửi cho Bạch Công Tử	0
+Thư hồi âm của Bạch Công Tử	4	380	\spr\item\questkey\taskobj091.spr	41	1	1	Thư hồi âm của Bạch Công Tử cho Đường Bất Nhiễm	0
+Lôi Thược	4	381	\spr\item\questkey\taskobj092-2.spr	41	1	1	Chìa khóa của Lôi Bộ Cuồng Lang đang giữ	0
+Vân Thược	4	382	\spr\item\questkey\taskobj092-4.spr	41	1	1	Chìa khóa của Vân Bộ Sơn Ưng đang giữ	0
+Chỉ dụ của Hoàng Nhan Lượng	4	383	\spr\item\questkey\taskobj075.spr	41	1	1	"白姑娘迷惑徐中原之计甚好,现武当内部已现不和.<enter>望多加努力,最好掌握把柄令其谋师害父,乱武当于内部<enter>　　　　大金国主完颜亮。"	0
+Thư giới thiệu của Hoàng Cửu Thiên	4	384	\spr\item\questkey\taskobj075.spr	41	1	1	Thư giới thiệu bạn của Hoàng Cửu Thiên	0
+Thư của Vân Bất Tà	4	385	\spr\item\questkey\taskobj090.spr	41	1	1	Thư của Vân Bất Tà nhờ bạn mang đến cho Đường Dã	0
+Thư của Đường Dã	4	386	\spr\item\questkey\taskobj090.spr	41	1	1	Thư của Đường Dã nhờ bạn mang đến cho Vân Bất Tà	0
+Thuốc giải Âm Dương Tiếu	4	387	\spr\item\questkey\taskobj144.spr	41	1	1	Thuốc giải Âm Dương Tiếu lấy được từ tay của Vân Bất Tà	0
+Vô Tự Thiên Thư	4	388	\spr\item\questkey\taskobj119.spr	41	1	1	Truyền thuyết đây là quyển sách do sư tổ của Nga Mi phái đã ghi lại những võ học tuyệt kỹ, nhưng khi bạn Mở ra thì không hề thấy một chữ nào	0
+Nga Mi lệnh tiễn	4	389	\spr\item\questkey\006.spr	41	1	1	Lệnh tiễn của chưởng môn Nga Mi phái, có thể dùng nó để chỉ huy các đệ tử của Nga Mi	0
+Thư của Giới Vô Tà	4	390	\spr\item\questkey\taskobj091.spr	41	1	1	Thư của Giới Vô Tà nhờ bạn mang đến cho La trưởng lão của Cái Bang	0
+Thư của Đoàn Ân Thành	4	391	\spr\item\questkey\taskobj091.spr	41	1	1	Thư của Đoàn Ân Thành viết cho Lịch Thu Thủy	0
+Thiếu Lâm Tăng Chúng Lệnh	4	392	\spr\item\questkey\006.spr	41	1	1	Thiếu Lâm Tự dùng lệnh bài này để chiêu tập các đệ tử chúng tăng	0
+Thư tín	4	393	\spr\item\questkey\taskobj091.spr	41	1	1	Một bức thư tín	0
+Hồng Táo	4	394	\spr\item\questkey\taskobj394.spr	360	1	1	Một loại táo đỏ thường thấy, có thể dùng làm nhân bánh chưng	1
+hạt dẻ	4	395	\spr\item\questkey\taskobj395.spr	361	1	1	Loại hạt dẻ thường thấy, có thể dùng làm nhân bánh chưng	1
+Tống diệp	4	396	\spr\item\questkey\taskobj396.spr	362	1	1	Loại lá khi nấu chín có vị ngọt, có thể dùng làm nhân bánh chưng	1
+gạo nếp	4	397	\spr\item\questkey\taskobj397.spr	363	1	1	Loại gạo nếp thường thấy, có thể dùng làm nhân bánh chưng	1
+Thịt heo	4	398	\spr\item\questkey\taskobj398.spr	364	1	1	Thịt heo thông thường, có thể dùng làm nhân bánh chưng	1
+Thịt bò	4	399	\spr\item\questkey\taskobj399.spr	365	1	1	Thịt bò thông thường, có thể dùng làm nhân bánh chưng	1
+Mảnh có chữ "Ngũ"	4	400	\spr\item\questkey\hu.spr	41	1	1	Một mảnh giấy bị xé ra, bên trên có viết một chữ "Ngũ" thật to	1
+Mảnh có chữ "Liên"	4	401	\spr\item\questkey\lian.spr	41	1	1	Một mảnh giấy bị xé ra, bên trên có viết một chữ "Liên" thật to	1
+Mảnh có chữ "Tinh"	4	402	\spr\item\questkey\xing.spr	41	1	1	Một mảnh giấy bị xé ra, bên trên có viết một chữ "Tinh" thật to	1
+Mảnh có chữ "Không"	4	403	\spr\item\questkey\kong.spr	41	1	1	Một mảnh giấy bị xé ra, bên trên có viết một chữ "Không" thật to	1
+Khuất Nguyên mật phương	4	404	\spr\item\questkey\quyuanmifang.spr	368	1	1	Mật thư của Tô thị ở Hồ Châu, trong đó ghi lại những phương pháp làm bánh chưng nhân thập cẩm bí truyền	1
+Gạo nếp may mắn	4	405	\spr\item\questkey\taskobj397.spr	363	1	1	Gạo nếp may mắn, chuyên dùng để làm Bánh chưng may mắn 	1
+Sách dạy thuật rèn Lăng Vương Thương	4	406	\spr\item\questkey\taskobj119.spr	341	1	1	残缺的天下第一枪陵王枪的锻造密谱，<enter>可以用来提升枪类武器的等级。	1
+Sách dạy thuật đúc Huyền Vũ Chùy	4	407	\spr\item\questkey\taskobj119.spr	341	1	1	武林八大锤之一的玄武锤的铸造术，<enter>可以用来提升锤类武器的等级。	1
+Sách dạy thuật rèn Long Ngân Kiếm	4	408	\spr\item\questkey\taskobj119.spr	341	1	1	龙吟九天剑客留下的秘剑制造图，<enter>可以用来提升剑类武器的等级。	1
+Sách dạy thuật chế tạo nỏ Gia Cát Cơ Quát	4	409	\spr\item\questkey\taskobj119.spr	341	1	1	诸葛武侯传下的关于诸葛弩的机括心得，<enter>可以用来提升弩箭类暗器的等级。	1
+Liễu Diệp Toái Phong Đao-Tụy Thú Biên	4	410	\spr\item\questkey\taskobj119.spr	341	1	1	飞刀之王柳叶碎风刀的萃取术记载，<enter>可以用来提升飞刀类暗器的等级。	1
+Huyền Nguyệt Đao Tử Kinh Bảo Lục	4	411	\spr\item\questkey\taskobj119.spr	341	1	1	唐朝锻造名师玄月子的紫荆刀铸术，<enter>可以用来提升刀类武器的等级。	1
+Thiên Cơ Côn Đồ Phổ	4	412	\spr\item\questkey\taskobj119.spr	341	1	1	天机门世代相传的铸棍秘图，<enter>可以用来提升棍类武器的等级。	1
+ám khí Tổng Phổ-Quyển một	4	413	\spr\item\questkey\taskobj119.spr	341	1	1	唐门暗器制造术第一卷，描述了飞镖制造的方法，<enter>可以用来提升飞镖类暗器的等级。	1
+Uyên Ương Đao-Khai Quang biên	4	414	\spr\item\questkey\taskobj119.spr	341	1	1	武林至宝鸳鸯刀上铭刻的双刀开光法，<enter>可以用来提升双刀类武器的等级。	1
+Băng Tàm Vô Cực tơ	4	415	\spr\item\questkey\bingcanwujisi.spr	371	1	1	天山冰蚕吐的丝，产量稀少。<enter>是提升衣服帽子等级的秘宝。	1
+Nam Minh chi Tinh	4	416	\spr\item\questkey\nanmingzhijing.spr	372	1	1	小块的红色陨星，非常罕见。<enter>是降低衣服帽子等级的秘宝。	1
+Tiền đồng	4	417	\spr\item\tongqian.spr	373	1	1	Một số tiền đồng, có thể mua được một vài vật phẩm đặc thù. 	1
+“Nguyệt”	4	418	\spr\item\questkey\zq_icon_005.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Nguyệt”. 	1
+“Minh”	4	419	\spr\item\questkey\zq_icon_006.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Minh”. 	1
+“Thu”	4	420	\spr\item\questkey\zq_icon_007.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Thu”. 	1
+“Ca”	4	421	\spr\item\questkey\zq_icon_008.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Ca”. 	1
+“ảnh”	4	422	\spr\item\questkey\zq_icon_009.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“ảnh”. 	1
+“Cử”	4	423	\spr\item\questkey\zq_icon_010.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Cử”. 	1
+“Vọng”	4	424	\spr\item\questkey\zq_icon_011.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Vọng”. 	1
+“Nguyên”	4	425	\spr\item\questkey\zq_icon_012.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Nguyên”. 	1
+“Tửu”	4	426	\spr\item\questkey\zq_icon_013.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Tửu”. 	1
+“Thời”	4	427	\spr\item\questkey\zq_icon_014.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Thời”. 	1
+“Thái ”	4	428	\spr\item\questkey\zq_icon_015.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Thái ”. 	1
+"V驍 	4	429	\spr\item\questkey\zq_icon_016.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ"Vũ ”. 	1
+"Tại” 	4	430	\spr\item\questkey\zq_icon_017.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ"Tại”. 	1
+"Nhân” 	4	431	\spr\item\questkey\zq_icon_018.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ"Nhân”. 	1
+"T瓟 	4	432	\spr\item\questkey\zq_icon_019.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ"Tư”. 	1
+"Quyên” 	4	433	\spr\item\questkey\zq_icon_020.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ"Quyên”. 	1

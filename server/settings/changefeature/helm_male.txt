@@ -1,0 +1,30 @@
+﻿Name	Feature	Price
+Thiếu Lâm 	28	50
+Thiên Vương 	29	50
+Ngũ Độc 	32	50
+Đường Môn 	33	50
+Cái Bang 	34	50
+Thiên Nhẫn 	35	50
+Võ Đang 	36	50
+Côn Lôn 	37	50
+Long Tương 	40	50
+Vũ Liệt 	42	50
+Hắc Thần 	38	50
+Sa Di Giới Cô 	0	50
+Phù Dung Mão	1	50
+Tỳ Lô mão	2	50
+Trúc Lạp	6	50
+Nhân Bì Diện Tráo	7	50
+Tu La Phát kết	8	50
+Phi Yến Quán	9	50
+Anh Lạc Quán	10	50
+Thông Thiên Phát Quán	11	50
+Thiết Khôi	12	50
+Ngân Khôi	13	50
+Yểm Nhật khôi	14	50
+Phá Bố Cân	15	50
+Song Tầng Lưu Ly Hoàn	16	50
+Trích Tinh hoàn	17	50
+Bố Cân	18	50
+Chu Khởi Quán	19	50
+Ô Tàm Mão	20	50

@@ -1,0 +1,15 @@
+﻿TaskName	TaskType	Genre	Detail	Particular	Level	GoodsFive	Quality	GoodsNum	DelGoods	Money	KillNpcName	TalkNpcName	TalkNpcMap	TaskText
+Tên nhiệm vụ 	Loại hình nhiệm vụ 	Tổng loại	Phân loại	Loại nhỏ 	đẳng cấp	Ngũ Hành	Mã số Hoàng Kim	Số lượng	có thể xóa  	Giá 	Mã số thống kê số lượng quái bị giết	Tên nhân vật Đối thoại	Khu vực nhân vật Đối thoại	Miêu tả nhiệm vụ 
+Ngẫu nhiên_Đối thoại_Thúy Yên Hà Mộ Tuyết	Đối thoại										6	Hà Mộ Tuyết	Thúy Yên môn	
+Ngẫu nhiên_Đối thoại_Thúy Yên Hà Mộ Tuyết	thu thập vật phẩm 	6	0	20	1	0		1	1					1 Hoa hồng
+Ngẫu nhiên_Đối thoại__ Chủ dược điếm (Tương Dương) 	Đối thoại											Chủ dược điếm 	Tương Dương	
+Ngẫu nhiên_Đối thoại__ Chủ dược điếm (Tương Dương) 	thu thập vật phẩm 	1	2	0	5	0		10	1					10 Ngũ Hoa Bảo Lộ 
+Ngẫu nhiên_Đối thoại_Vệ binh nha môn	Đối thoại											Vệ Binh Nha Môn	Tương Dương	
+Ngẫu nhiên_Đối thoại_Học trò thợ rèn (Thành Đô) 	Đối thoại											Học trò thợ rèn 	Thành Đô	
+Ngẫu nhiên_Đối thoại_Học trò thợ rèn (Thành Đô) 	thu thập vật phẩm 	6	0	11	1	0		1	1					1 Pháo Hoa
+Ngẫu nhiên_Đối thoại_ Tân Nhị Thẩm (Thành Đô) 	Đối thoại											Tân Nhị Thẩm	Thành Đô	
+Ngẫu nhiên_Đối thoại_ Tân Nhị Thẩm (Thành Đô) 	thu thập vật phẩm 	1	1	0	5	0		3	1					3 Ô đầu Hoàn thần đơn
+Ngẫu nhiên_Đối thoại__Dịch Quan_Dương Châu	Đối thoại											Dịch Quan	Dương Châu	
+Ngẫu nhiên_Đối thoại__Dịch Quan_Dương Châu_01	Đối thoại											Thái Công Công	Lâm An	
+Ngẫu nhiên_Đối thoại_Thẩm Phong (Dương Châu) 	Đối thoại											Thẩm Phong	Dương Châu	
+Ngẫu nhiên_Đối thoại_Thẩm Phong (Dương Châu) _01	Đối thoại											Như Ngọc	Biện Kinh	

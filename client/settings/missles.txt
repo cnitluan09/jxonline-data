@@ -1,0 +1,272 @@
+﻿MissleId	MissleName	MoveKind	FollowKind	ColFollowTarget	MissleHeight	CollidRange	IsRangeDmg	DmgRange	DmgInterval	LifeTime	Speed	Zspeed	Zacc	LoopPlay	SubLoop	SubStart	SubStop	ResponseSkill	CanDestroy	ColVanish	CanSlow	CanColFriend	AutoExplode	Param1	Param2	Param3	MultiShow	AnimFile1	AnimFileInfo1	SndFile1	AnimFile2	AnimFileInfo2	SndFile2	AnimFile3	AnimFileInfo3	SndFile3	AnimFile4	AnimFileInfo4	SndFile4	AnimFileB1	AnimFileInfoB1	SndFileB1	AnimFileB2	AnimFileInfoB2	SndFileB2	AnimFileB3	AnimFileInfoB3	SndFileB3	AnimFileB4	AnimFileInfoB4	SndFileB4	RedLum	GreenLum	BlueLum	LightRadius
+1	Tứ Tượng Đồng Quy	1	0	1	18	2	1	2	14	16	12	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\峨嵋\mag_em_02_四象同归.spr	"64,16,1"	\sound\skill\sound_k029.wav				\spr\skill\峨嵋\mag_bz_bin2_爆炸效果.spr	"6,1,2"	\sound\skill\冰爆.wav													156	211	255	90
+2	Nhất Diệp Tri Thu	1	0	1	10	1	0	1	0	32	20	0	0	1	0	0	0	0	1	1	1	0	0	0	1	0	0				\spr\skill\峨嵋\mag_em_03_一叶知秋.spr	"64,16,1"	\sound\skill\sound_k029.wav				\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"14,1,1"	\sound\skill\sound_k041.wav													156	211	255	90
+3	Bất Diệt Bất Tuyệt	1	0	1	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	1	0	0	0	1	1	0	0				\spr\skill\峨嵋\mag_em_04_不灭不绝.spr	"64,16,1"	\sound\skill\不灭不绝.wav				\spr\skill\峨嵋\mag_em_bin4_爆炸效果.spr	"6,1,1"	\sound\skill\刀剑刺中声.wav													156	211	255	90
+4	Phật Quang Phổ Chiếu	0	0	1	10	4	1	4	13	12	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\峨嵋\mag_em_05_佛光普照.spr	"8,1,2"					\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"7,1,2"	\sound\skill\sound_k045.wav													156	211	255	90
+5	Từ Hàng Phổ D	0	0	0	10	5	1	5	20	19	10	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\峨嵋\mag_em_12_慈航普渡.spr	"20,1,1"					\spr\skill\峨嵋\mag_bz_bin5_爆炸效果.spr	"18,1,2"	\sound\skill\sound_k041.wav													156	166	247	90
+6	Phong Vân Đột Khởi 	1	0	1	10	1	0	1	0	20	18	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\翠烟\mag_cy_01_风云突起.spr	"48,16,1"	\sound\skill\风花雪月.wav				\spr\skill\峨嵋\mag_bz_bin2_爆炸效果.spr	"6,1,2"	\sound\skill\冰爆.wav													156	211	255	90
+7	Phong Quyển Tàn Tuyết	1	0	0	5	2	1	2	4	16	26	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1						\sound\skill\风卷残雪.wav																			156	211	255	90
+8	Vũ Đả Lê Hoa	1	0	1	450	2	1	2	0	30	0	0	1024	1	0	0	0	0	0	1	0	0	1	0	0	0	0				\spr\skill\翠烟\mag_cy_03_雨打梨花.spr	"5,1,1"		\spr\skill\峨嵋\mag_bz_bin4_爆炸效果.spr	"16,1,2"		\spr\skill\峨嵋\mag_bz_bin3_爆炸效果.spr	"19,1,2"	\sound\skill\sound_k041.wav													156	211	255	90
+9	Mục Dã Lưu Tinh a	0	0	0	320	2	1	2	0	24	0	-40960	40960	1	0	0	0	0	1	1	0	0	1	0	0	0	0				\spr\skill\翠烟\mag_cy_04_牧野流星.spr	"5,1,1"		\spr\skill\峨嵋\mag_bz_bin5_爆炸效果.spr	"18,1,2"		\spr\skill\峨嵋\mag_bz_bin5_爆炸效果.spr	"18,1,2"	\sound\skill\sound_k041.wav													156	211	255	90
+10	Bích Hải Triều Sinh a	0	0	0	10	8	1	8	5	5	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\翠烟\mag_cy_05_碧海潮生_a.spr	"6,1,1"	\sound\skill\碧海潮生.wav																			156	211	255	90
+11	Bích Hải Triều Sinhb	1	0	0	10	1	0	1	0	30	24	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\翠烟\mag_cy_05_碧海潮生_b.spr	"48,16,1"					\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"14,1,1"														156	211	255	90
+12	Phù Vân Tán Tuyết	0	0	1	15	3	1	3	15	15	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\翠烟\mag_cy_10_观音散雪.spr	"16,1,1"	\sound\skill\浮云散雪.wav																			156	166	247	90
+13	Trị liệu thuật	0	0	1	10	1	0	1	10	16	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0				\spr\skill\翠烟\mag_cy_11_补血术.spr	"20,1,1"	\sound\skill\治疗术.wav																			189	134	82	90
+14	Tật Phong Chú 	1	1	1	10	1	0	1	0	15	20	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0				\spr\skill\昆仑\kl_01_呼风法.spr	"15,1,1"	\sound\skill\疾风咒.wav				\spr\skill\昆仑\Bz_dian3_爆炸.spr	"8,1,1"														255	219	214	90
+15	Tấn Lôi Chú 	1	0	1	10	1	0	1	0	16	30	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	1						\sound\skill\迅雷咒.wav				\spr\skill\昆仑\Bz_dian3_爆炸.spr	"8,1,1"	\sound\skill\sound_k040.wav				\spr\skill\昆仑\kl_02_疾电法b.spr	"160,16,1"								255	255	239	90
+16	Cuồng Phong Sậu Điện	1	0	1	10	2	1	2	4	40	31	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\昆仑\kl_03_狂风骤电.spr	"20,1,1"	\sound\skill\狂风骤电.wav				\spr\skill\昆仑\Bz_dian3_爆炸.spr	"8,1,1"														255	255	239	90
+17	Cuồng Lôi Chấn Địa 	0	0	1	15	2	1	2	4	4	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\昆仑\KL_04_狂雷震地.spr	"5,1,2"					\spr\skill\昆仑\Bz_dian3_爆炸.spr	"8,1,1"														255	255	239	90
+18	Ngũ Lôi Chánh Pháp	0	0	1	18	2	1	2	4	4	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0				\spr\skill\昆仑\kl_05_五雷正法.spr	"5,1,2"					\spr\skill\昆仑\Bz_dian3_爆炸.spr	"8,1,1"														255	255	239	90
+19	Thanh Phong phù 	0	0	0	18	3	1	3	0	2	1	0	0	0	0	0	0	0	0	1	0	1	1	0	0	0	0										\spr\skill\昆仑\kl_11_清风符.spr	"40,1,1"														255	219	99	90
+20	Ki Bán phù 	0	0	0	18	3	1	3	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0																									255	219	99	90
+21	Nhất Khí Tam Thanh Phù 	0	0	0	18	3	1	3	0	2	0	0	0	0	0	0	0	0	0	1	0	1	1	0	0	0	0										\spr\skill\昆仑\kl_13_大力金刚符.spr	"20,1,1"														255	219	99	90
+22	Khí Tâm phù 	0	0	0	18	3	1	3	0	2	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\昆仑\kl_14_弃心符.spr	"20,1,1"														255	219	99	90
+23	Tuế Nguyệt Vô Tình phù 	0	0	0	18	3	1	3	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\昆仑\kl_15_岁月无情符.spr	"20,1,1"														255	219	99	90
+24	Nộ Lôi Chỉ 	1	0	1	10	1	0	1	0	16	20	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\武当\wd_01_怒雷指.spr	"160,16,1"	\sound\skill\怒雷指.wav				\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"	\sound\skill\sound_k040.wav													239	231	189	90
+25	Thương Hải Minh Nguyệt	1	0	1	10	1	0	1	4	16	20	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0				\spr\skill\武当\wd_02_沧海明月.spr	"8,1,1"	\sound\skill\沧海明月.wav				\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"														189	239	239	90
+26	Thiên Tế Tấn Lôi 	0	0	1	10	3	1	3	17	16	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\武当\wd_03_天际惊雷.spr	"17,1,1"	\sound\skill\剑飞惊天.wav				\spr\skill\昆仑\Bz_dian3_爆炸.spr	"8,1,1"														255	255	231	90
+27	Huyền Nhất Vô Tượng	0	0	1	15	1	0	1	10	10	0	0	0	0	0	0	0	0	1	1	0	0	1	0	0	0	0										\spr\skill\武当\wd_04_玄一无象.spr	"8,1,1"	\sound\skill\玄一无象.wav													255	255	231	90
+28	Bác Cấp Nhi Phục	0	0	1	15	4	1	4	13	12	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\武当\wd_05_剥及而复.spr	"12,1,1"	\sound\skill\剥极而复.wav																			255	255	231	90
+29	Vô Ngã Vô Kiếm  	1	0	1	10	1	0	1	0	16	20	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0				\spr\skill\武当\wd_10_无我无剑.spr	"96,16,1"																				255	255	231	90
+30	Độc Sa chưởng	1	0	1	10	1	0	1	0	16	15	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\wu\玄冥吸星.spr	"128,16,1"	\sound\skill\幽冥骷髅.wav				\spr\skill\五毒教\bz_du1_爆炸.spr	"13,1,1"														107	255	123	90
+31	Huyết Đao Độc Sát	1	0	1	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\五毒教\wdu_02_大手印.spr	"10,1,1"	\sound\skill\血手毒杀.wav				\spr\skill\五毒教\bz_du1_爆炸.spr	"13,1,1"														140	207	156	90
+32	Khô Lâu Tạc Đạn 	1	0	1	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\五毒教\wdu_03_骷髅炸弹.spr	"80,16,1"	\sound\skill\幽冥骷髅.wav				\spr\skill\五毒教\bz_du2_爆炸.spr	"6,1,1"	\sound\skill\普通爆炸.wav													140	207	156	90
+33	Cửu Âm Bạch Cốt Trảo 	0	0	0	20	3	0	3	6	6	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\五毒教\wdu_04_九阴白骨抓.spr	"8,1,1"		\spr\skill\五毒教\wdu_04_九阴白骨抓消亡.spr	"13,1,4"																	140	207	156	90
+34	Cáp Mô công	1	0	1	10	2	1	2	0	16	31	0	0	1	0	0	0	0	0	1	1	0	0	0	0	0	0				\spr\skill\五毒教\wdu_05_蛤蟆功.spr	"160,16,1"	\sound\skill\朱蛤青冥.wav				\spr\skill\五毒教\bz_du2_爆炸.spr	"6,1,1"														140	207	156	90
+35	Tích Lịch đơn	7	0	1	10	3	1	3	0	60	16	10240	5120	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\唐门\tm_03_霹雳弹.spr	"10,1,1"	\sound\skill\霹雳弹.wav				\spr\skill\天忍\mag_bz_huo1_爆炸效果.spr	"6,1,2"														132	125	107	90
+36	Thiên La Địa Võng	1	0	1	10	1	0	1	0	25	18	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\唐门\tm_驭飞刀.spr	"128,16,1"	\sound\skill\夺魂镖.wav																			255	251	214	90
+37	Truy Tâm Tiễn	1	0	1	10	1	0	1	0	16	30	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\唐门\tm_05_多向箭.spr	"160,16,1"	\sound\skill\追心箭.wav																			148	219	255	90
+38	Mạn Thiên Hoa Vũ 	0	0	1	20	3	1	3	40	39	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\唐门\tm_06_漫天花雨.spr	"40,1,3"																				255	219	214	90
+39	Giáp Tử 	0	0	1	10	1	0	1	0	28	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\唐门\tm_09_夹子.spr	"28,4,1"																				140	140	140	90
+40	Hỏa Địa Lôi 	1	0	1	10	1	0	1	0	30	16	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0				\spr\skill\唐门\tm_10_火地雷.spr	"160,16,1"																				255	255	90	90
+41	Điện Địa Lôi 	1	0	1	10	1	0	1	0	30	20	0	0	1	0	0	0	0	0	1	0	0	0	0	0	0	0				\spr\skill\唐门\tm_11_电地雷.spr	"160,16,1"																				255	255	239	90
+42	Băng Địa Lôi 	1	0	1	10	1	0	1	0	30	15	0	0	1	0	0	0	0	0	1	0	0	0	0	0	0	0				\spr\skill\唐门\tm_12_冰地雷.spr	"96,16,1"																				156	207	231	90
+43	Độc Địa Lôi 	1	0	1	10	3	1	3	0	30	12	0	0	1	0	0	0	0	0	1	0	0	0	0	0	0	0				\spr\skill\唐门\TM_13_毒地雷.spr	"160,16,1"																				90	255	90	90
+44	Đầu Thạch Vấn Lộ 	7	0	1	10	2	1	2	0	40	14	10240	2048	1	0	0	0	0	1	1	1	0	1	0	0	0	0				\spr\skill\丐帮\mag_gb_01_投石问路.spr	"1,1,1"	\sound\skill\投石问路.wav	\spr\skill\丐帮\mag_bz_tu1_爆炸效果.spr	"16,1,2"		\spr\skill\丐帮\mag_bz_tu1.spr	"16,1,2"	\sound\skill\sound_k044.wav													123	113	107	90
+45	Diên Môn Thác Bát	1	0	1	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_02_沿门托钵.spr	"64,16,1"	\sound\skill\沿门托钵.wav				\spr\skill\天忍\mag_tr_bz1_爆炸效果.spr	"8,1,2"														255	174	60	90
+46	Kiến Nhân Thần Thủ 	1	0	1	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_03_见人伸手.spr	"64,16,1"	\sound\skill\见人伸手.wav				\spr\skill\天忍\mag_tr_bz1_爆炸效果.spr	"8,1,2"														255	174	60	90
+47	Bổng Đả ác Cẩu	1	0	1	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_04_天下无狗.spr	"64,16,1"	\sound\skill\天下无狗.wav				\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	"18,1,2"														255	174	60	90
+48	Kháng Long Hữu Hối	1	0	1	10	1	0	1	0	16	10	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_05_亢龙有悔.spr	"80,16,1"	\sound\skill\亢龙无悔.wav				\spr\skill\丐帮\mag_gb_bz5_爆炸效果.spr	"6,1,2"	\sound\skill\sound_k037.wav													255	174	60	90
+49	Cô Mộc Độn Lôi 	0	0	0	20	1	0	1	0	12	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_06_孤木遁雷.spr	"13,1,2"																				255	255	214	90
+50	Bôn Lưu Đáo Hải	0	0	0	20	1	0	1	0	14	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_09_奔流到海.spr	"15,1,2"																				165	170	255	90
+51	Khuê Mộc Tinh Chiếu	0	0	0	20	1	0	1	0	14	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_08_奎木星照.spr	"15,1,2"																				123	255	189	90
+52	Kim Ô ánh Tuyết	0	0	0	10	1	0	1	0	19	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_07_金乌映雪.spr	"20,1,2"																				247	154	41	90
+53	Hóa Hiểm Vi Di	0	0	0	20	1	0	1	0	14	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_10_化险为夷.spr	"15,1,2"																				247	154	41	90
+54	Tàn Dương Như Huyết	1	0	0	10	1	0	1	0	16	15	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\天忍\mag_tr_01_残阳如雪.spr	"48,16,1"	\sound\skill\sound_k028.wav				\spr\skill\天忍\mag_bz_huo1_爆炸效果.spr	"18,1,2"	\sound\skill\sound_k037.wav													239	146	82	90
+55	Thôi sơn  Điền Hải	0	0	0	20	2	1	2	12	120	0	0	0	1	1	20	30	0	0	0	0	0	0	0	0	0	1				\spr\skill\天忍\mag_tr_02_推山填海_a1.spr	"31,1,2"	\sound\skill\推山填海.wav	\spr\skill\天忍\mag_tr_02_推山填海_a2.spr	"10,1,2"				\sound\skill\sound_k038.wav				\spr\skill\天忍\mag_tr_02_推山填海_b1.spr	"31,1,2"	\sound\skill\sound_k036.wav	\spr\skill\天忍\mag_tr_02_推山填海_b2.spr	"10,1,2"					239	146	82	90
+56	Liệt Hỏa Tình Thiên 	1	0	1	10	1	0	1	0	16	18	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\天忍\mag_tr_01_残阳如雪.spr	"48,16,1"	\sound\skill\烈火情天.wav				\spr\skill\天忍\mag_bz_huo1_爆炸效果.spr	"18,1,2"	\sound\skill\sound_k037.wav													239	146	82	90
+57	Đơn Chỉ Liệt Diệm	1	0	1	10	3	1	3	0	16	25	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\天忍\mag_tr_04_弹指烈焰.spr	"48,16,1"	\sound\skill\sound_k028.wav				\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	"18,1,2"	\sound\skill\sound_k037.wav													239	146	82	90
+58	Thất Thương Thần Quyền 	0	0	1	10	4	1	4	5	1	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0																									255	255	255	90
+59	Kim Ba 	1	0	0	10	1	0	1	0	30	20	0	0	1	0	0	0	0	1	1	0	1	0	0	0	0	0				\spr\skill\少林\bz_bo1_金波.spr	"320,32,1"																				231	227	107	90
+60	Hồng Ba 	1	0	0	10	1	0	1	0	40	16	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\少林\bz_bo2_红波.spr	"320,32,1"																				222	101	74	90
+61	Ma Ha Vô Lượng	1	0	0	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\少林\sl_01_摩诃无量.spr	"80,16,1"																				231	227	107	90
+62	Sư Tử Hống 	1	0	1	10	1	0	1	0	10	16	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\少林\bz_bo2_红波.spr	"320,32,1"																				222	101	74	90
+63	Công kích vật lý 	1	0	1	10	1	0	1	0	3	30	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0										\spr\skill\补充\刀剑爆炸.spr	"4,1,1"	\sound\skill\刀剑刺中声.wav										\spr\skill\补充\刀剑爆炸.spr	"4,1,1"		181	203	255	0
+64	Công kích vật lý  	1	0	1	10	1	0	1	6	6	20	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0										\spr\skill\补充\刀剑爆炸.spr	"4,1,1"	\sound\skill\枪刺中声.wav													181	203	255	0
+65	Công kích vật lý gần 	1	0	1	10	1	0	1	0	20	16	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\补充\远程攻击.spr	"16,16,5"					\spr\skill\补充\刀剑爆炸.spr	"4,1,1"	\sound\skill\sound_k032.wav													231	227	107	10
+66	Hàng Long Bất Vũ  	0	0	1	5	4	1	4	10	15	20	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\少林\sl_03_行龙不雨.spr	"15,1,1"	\sound\skill\行龙不雨.wav																			231	227	107	90
+67	Thiên La Địa võng 	5	0	1	10	1	0	1	0	36	16	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\唐门\tm_驭飞刀.spr	"128,16,1"	\sound\skill\sound_k031.wav																			227	247	198	90
+68	Phiêu Tuyết Xuyên Vân 	1	0	1	10	1	0	1	1	16	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\峨嵋\mag_em_01_飘雪穿云.spr	"64,16,1"	\sound\skill\飘雪穿云.wav				\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"14,1,1"														115	219	255	90
+69	Thâu Thiên Hoán Nhật	1	0	1	10	1	0	1	0	3	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0										\spr\skill\天忍\mag_tr_07_偷天换日.spr	"15,1,2"	\sound\skill\sound_k032.wav													255	113	114	90
+70	Tá Lực Đả Lực	1	0	1	10	1	0	1	0	3	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0										\spr\skill\天忍\mag_tr_09_借力打力.spr	"15,1,2"	\sound\skill\sound_k032.wav													255	255	123	90
+71	Hấp Tinh Đại Pháp	1	0	1	10	1	0	1	0	3	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0										\spr\skill\天忍\mag_tr_08_吸星大法.spr	"15,1,2"	\sound\skill\sound_k032.wav													115	166	255	90
+72	Hàng Vân Quyết 	1	0	1	10	1	0	1	0	3	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0										\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"7,1,2"	\sound\skill\sound_k041.wav													173	235	255	90
+73	Kinh Lôi Trảm 	1	0	1	10	1	0	1	0	3	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0										\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"	\sound\skill\sound_k040.wav													239	239	214	90
+74	Trảm Long Quyết  	1	0	1	10	1	0	1	0	3	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0										\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"6,1,2"	\sound\skill\sound_k036.wav													247	154	33	90
+75	Hoành Tảo Lục Hợp 	0	0	0	2	1	0	1	0	1	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0						\sound\skill\sound_k023.wav	\spr\skill\补充\棍棒爆炸.spr	"4,1,1"																	255	255	255	0
+76	Định vị đồng đội trong khu vực 	0	0	0	2	10	1	10	0	2	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0																									255	255	255	0
+77	Định vị đối phương trong khu vực	0	0	1	10	8	1	8	7	6	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0																									255	255	255	0
+78	Lam Ba 	1	0	0	2	1	0	1	0	20	24	0	0	0	0	0	0	0	1	1	0	1	0	0	0	0	0				\spr\skill\补充\mag_spe_bo_蓝.spr	"320,32,1"																				148	174	239	90
+79	Hồng Ba 	1	0	0	2	1	0	1	0	20	24	0	0	1	0	0	0	0	1	1	1	1	0	0	0	0	0				\spr\skill\少林\bz_bo2_红波.spr	"320,32,1"																				222	101	74	90
+80	Lục Ba 	1	0	0	2	1	1	1	0	20	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\补充\mag_spe_bo_绿.spr	"320,32,1"																				132	227	82	90
+81	Bạch Ba 	1	0	0	2	1	0	1	0	20	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\补充\mag_spe_bo_白.spr	"320,32,1"																				140	142	165	90
+82	Thất Thương Thần Quyền 	1	0	1	10	0	0	0	0	24	2	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\天忍\mag_bz_huo4_爆炸效果.spr	"16,1,2"					\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	"6,1,2"														239	146	82	90
+83	Kiếm Phi Kinh Thiên 	0	0	0	2	1	0	1	0	1	0	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0																									255	255	255	90
+84	Điện ba	1	0	0	2	1	0	1	0	20	25	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\补充\mag_spe_bo_电.spr	"160,16,1"																				255	255	255	90
+85	Thiên La Địa VõngPhi Đao	2	2	0	20	1	0	1	0	15	16	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\唐门\tm_04_夺魂箭.spr	"8,1,1"																				255	255	255	90
+86	Hoành Tảo Lục Hợp	0	0	0	2	4	1	4	0	1	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0										\spr\skill\补充\棍棒爆炸.spr	"4,1,1"														255	255	255	0
+87	Đá 	7	0	1	10	2	0	2	0	100	24	5120	10240	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\NPC\mag_npc_ʯͷ.spr	"9,1,1"																				148	113	66	90
+88	Lông  	1	0	1	10	1	0	1	0	40	24	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\NPC\mag_npc_短毛.spr	"64,16,20"																				148	113	66	90
+89	1 dúm lông 	1	0	1	10	1	0	1	0	20	24	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\NPC\mag_npc_尖毛.spr	"64,16,20"																				214	231	132	90
+90	Nước miếng 	1	0	1	10	1	0	1	0	15	24	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\NPC\mag_npc_口水.spr	"64,16,1"																				214	231	132	90
+91	Nước độc 	1	0	0	10	1	0	1	0	15	20	0	0	0	0	0	0		1	1	0	0	0	0	0	0	0				\spr\skill\NPC\mag_npc_毒水.spr	"64,16,1"		\spr\skill\NPC\mag_npc_毒水消失.spr	"30,1,2"																	107	32	115	90
+92	Vòng tròn hỗ trợ đồng đội	0	0	0	2	10	1	10	0	2	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0																									255	255	255	0
+93	Bắn tên 	1	0	0	10	1	0	1	0	15	20	0	0	0	0	0	0		1	1	0	0	0	0	0	0	0				\spr\skill\NPC\mag_npc_箭.spr	"16,16,1"																				255	247	214	90
+94	Vòng tròn gây sát thương 	0	0	0	2	4	0	4	0	2	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0										\spr\skill\五毒教\bz_du1_爆炸.spr	"6,1,1"														255	255	255	0
+95	Nhân Kiếm Hợp Nhất 11	0	0	1	20	1	0	1	0	10	0	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0				\spr\skill\武当\wd_09_人剑合一剑.spr	"11,1,1"					\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"														255	255	255	90
+96	Bạo Vũ Lê Hoa	0	0	1	15	1	0	1	17	90	0	0	0	1	1	1	16	0	0	0	0	0	1	0	0	0	0				\spr\skill\唐门\tm_07_小李飞刀.spr	"90,1,1"	\sound\skill\剥极而复.wav																			255	255	231	90
+97	Công kích Côn bổng 	1	0	1	10	1	0	1	0	3	30	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0										\spr\skill\补充\棍棒爆炸.spr	"4,1,2"	\sound\skill\刀剑刺中声.wav										\spr\skill\补充\刀剑爆炸.spr	"4,1,1"		181	203	255	0
+98	Công kích Song chùy 	1	0	1	10	1	0	1	0	3	30	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0										\spr\skill\补充\BZ_棰1.spr	"6,1,1"	\sound\skill\刀剑刺中声.wav										\spr\skill\补充\刀剑爆炸.spr	"4,1,1"		181	203	255	0
+99	Công kích tay không	1	0	1	10	1	0	1	0	3	30	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0										\spr\skill\补充\刀剑爆炸.spr	"4,1,1"	\sound\skill\刀剑刺中声.wav										\spr\skill\补充\刀剑爆炸.spr	"4,1,1"		181	203	255	0
+100	Song đaocông kích 	1	0	1	10	1	0	1	0	3	30	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0										\spr\skill\补充\刀剑爆炸.spr	"4,1,1"	\sound\skill\刀剑刺中声.wav										\spr\skill\补充\刀剑爆炸.spr	"4,1,1"		181	203	255	0
+101	Tứ Tượng Đồng Quy (trung tâm) 	0	0	1	18	2	1	2	5	1	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\峨嵋\mag_bz_bin5_爆炸效果.spr	"18,1,2"														156	211	255	90
+102	Ma Ha Vô Lượng npc	1	0	0	10	3	1	3	0	15	30	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\少林\sl_01_摩诃无量.spr	"80,16,1"																				231	227	107	90
+103	Bất Diệt Bất Tuyệt npc	1	0	1	10	3	1	3	0	30	30	0	0	1	0	0	0	0	1	1	0	0	0	1	1	0	0				\spr\skill\峨嵋\mag_em_04_不灭不绝.spr	"64,16,1"	\sound\skill\不灭不绝.wav				\spr\skill\峨嵋\mag_em_bin4_爆炸效果.spr	"6,1,1"	\sound\skill\刀剑刺中声.wav													156	211	255	90
+104	Đơn Chỉ Liệt Diệm npc	1	0	1	10	3	1	3	0	20	30	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\天忍\mag_tr_04_弹指烈焰.spr	"48,16,1"	\sound\skill\sound_k028.wav				\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	"18,1,2"	\sound\skill\sound_k037.wav													239	146	82	90
+105	Thiên la Địa võng  npc	1	0	1	10	3	0	3	0	40	30	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\唐门\tm_07_小李飞刀.spr	"16,1,1"	\sound\skill\sound_k031.wav																			227	247	198	90
+106	Tiểu Lý Phi Đao	0	0	1	10	2	0	2	0	1	0	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0										\spr\skill\补充\飞标爆炸.spr	"4,1,1"														227	247	198	90
+107	Tiểu Lý Phi Đao 	1	1	1	10	1	0	1	0	40	32	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0						\sound\skill\sound_k031.wav																			227	247	198	90
+108	Pháo Hoa	0	0	0	10	0	0	0	0	24	0	0	0	0	0	0	0		0	0	0	0	0	0	0	0	0				\spr\skill\补充\烟花.spr	"24,1,3"																				255	255	255	100
+109	Sư Tử Hống 	0	0	1	10	8	1	8	7	6	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0																									255	255	255	0
+110	Tam Hoàn Thao Nguyệt 	1	0	1	10	1	0	1	0	4	32	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\武当\wd_04_玄一无象.spr	"8,1,1"					\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"	\sound\skill\刀剑刺中声.wav										\spr\skill\武当\wd_04_玄一无象.spr	"8,1,1"		181	203	255	0
+111	Băng Tâm Trái ảnh	0	0	1	10	1	0	1	10	16	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0				\spr\skill\翠烟\mag_cy_11_补血术.spr	"20,1,1"	\sound\skill\治疗术.wav																			189	134	82	90
+112	Đạp Tuyết Vô Ngân 	0	0	0	18	3	1	3	0	2	1	0	0	0	0	0	0	0	0	1	0	1	1	0	0	0	0							\spr\skill\翠烟\mag_cy_09.spr	"16,1,1"		\spr\skill\翠烟\mag_cy_09.spr	"16,1,1"														255	219	99	90
+113	Long Trảo Hổ Trảo 	1	0	1	10	1	0	1	0	3	30	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0							\spr\skill\补充\BZ_棰.spr	"6,1,1"		\spr\skill\补充\BZ_棰.spr	"6,1,1"	\sound\skill\刀剑刺中声.wav										\spr\skill\武当\wd_04_玄一无象.spr	"8,1,1"		181	203	255	0
+114	Hoạt Bất Lưu Thủ  	0	0	0	18	3	1	3	0	2	1	0	0	0	0	0	0	0	0	1	0	1	1	0	0	0	0							\spr\skill\丐帮\mag_gb_07_金乌映雪.spr	"20,1,1"																	255	219	99	90
+115	Thanh Âm Phạn Xướng 	0	0	0	10	6	1	6	44	40	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\峨嵋\em_冰心梵音.spr	"40,1,1"					\spr\skill\峨嵋\mag_bz_bin5_爆炸效果.spr	"18,1,2"	\sound\skill\sound_k041.wav													156	166	247	90
+116	Đoạt Hồn Tiêu	1	0	1	10	1	0	1	0	25	18	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\唐门\tm_07_小李飞刀.spr	"16,1,1"	\sound\skill\夺魂镖.wav																			255	251	214	90
+117	Kháng Long Hữu Hối 	0	0	0	20	2	0	2	16	16	0	0	0	1	1	20	30	0	0	0	0	0	0	0	0	0	1				\spr\skill\丐帮\mag_gb_03_见人伸手.spr	"64,16,1"	\sound\skill\推山填海.wav	\spr\skill\丐帮\mag_gb_03_见人伸手.spr	"64,16,1"				\sound\skill\sound_k038.wav				\spr\skill\丐帮\mag_gb_03_见人伸手.spr	"64,16,1"	\sound\skill\sound_k036.wav	\spr\skill\丐帮\mag_gb_03_见人伸手.spr	"64,16,1"					239	146	82	90
+118	Hoa hồng 1	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\玫瑰01.spr	"50,1,1"											\spr\skill\补充\玫瑰01.spr	"50,1,1"								156	211	255	90
+119	Hoa hồng 2	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	1	0	0	1	0	0	0	1			\sound\skill\风花雪月.wav	\spr\skill\补充\玫瑰03.spr	"50,1,1"											\spr\skill\补充\玫瑰02.spr	"50,1,1"								156	211	255	90
+120	Hoa hồng 3	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\玫瑰02.spr	"50,1,1"											\spr\skill\补充\玫瑰04.spr	"50,1,1"								156	211	255	90
+121	Hoa hồng 4	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\玫瑰05.spr	"50,1,1"											\spr\skill\补充\玫瑰03.spr	"50,1,1"								156	211	255	90
+122	Hoa hồng 5	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\玫瑰04.spr	"50,1,1"											\spr\skill\补充\玫瑰01.spr	"50,1,1"								156	211	255	90
+123	Hoa hồng 6	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\玫瑰06.spr	"50,1,1"											\spr\skill\补充\玫瑰05.spr	"50,1,1"								156	211	255	90
+124	Hoa Hồng trên mặt đất 	0	0	1	15	0	0	0	0	32	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1				\spr\skill\补充\玫瑰地面03.spr	"16,1,1"											\spr\skill\补充\玫瑰地面01.spr	"1,1,1"								255	255	231	90
+125	Vòng tròn hỗ trợ đồng đội 	0	0	0	2	8	1	8	0	2	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0																									255	255	255	0
+126	Bạo Vũ Lê Hoa 	1	0	1	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\补充\远程攻击.spr	"16,16,1"	\sound\skill\sound_k031.wav				\spr\skill\五毒教\bz_du1_爆炸.spr	"13,1,1"	\sound\skill\刀剑刺中声.wav													239	231	189	90
+127	Độc Thích Cốt 	0	0	1	15	2	1	2	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\唐门\tm_08_陷井.spr	"1080,1,1"																				255	255	231	90
+128	Độc Thích Cốt  	0	0	0	20	2	1	2	6	16	0	0	0	0	1	1	60	0	0	0	0	0	0	0	0	0	1				\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"				\sound\skill\sound_k038.wav				\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"					239	146	82	90
+129	Đầu Thạch đan (Vật lý) 	7	0	1	10	8	1	8	0	40	20	20480	1024	1	0	0	0	0	1	1	1	0	1	0	0	0	0				\spr\skill\npc\投石普.spr	"20,1,1"		\spr\skill\npc\投石普爆炸.spr	"27,1,1"	\sound\skill\补充\投石爆炸.wav	\spr\skill\npc\投石普爆炸.spr	"27,1,1"	\sound\skill\补充\投石爆炸.wav													123	113	107	90
+130	Đạn công thành	1	0	1	10	2	1	2	12	12	30	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0										\spr\skill\补充\BZ_棰.spr	"6,1,1"	\sound\skill\枪刺中声.wav													181	203	255	0
+131	Đầu Thạch đan (Hỏa) 	7	0	1	10	8	1	8	0	40	20	20480	1024	1	0	0	0	0	1	1	1	0	1	0	0	0	0				\spr\skill\npc\投石火.spr	"20,1,1"		\spr\skill\npc\投石火爆炸.spr	"27,1,1"	\sound\skill\补充\投石爆炸.wav	\spr\skill\npc\投石火爆炸.spr	"27,1,1"														156	211	255	90
+132	Đầu Thạch đan (Băng) 	7	0	1	10	8	1	8	0	40	20	20480	1024	1	0	0	0	0	1	1	1	0	1	0	0	0	0				\spr\skill\npc\投石冰.spr	"20,1,1"		\spr\skill\npc\投石冰爆炸.spr	"27,1,1"	\sound\skill\补充\投石爆炸.wav	\spr\skill\npc\投石冰爆炸.spr	"27,1,1"														115	219	255	90
+133	Đầu Thạch đan (Độc ) 	7	0	1	10	8	1	8	0	40	20	20480	1024	1	0	0	0	0	1	1	1	0	1	0	0	0	0				\spr\skill\npc\投石毒.spr	"20,1,1"		\spr\skill\npc\投石毒爆炸.spr	"27,1,1"	\sound\skill\补充\投石爆炸.wav	\spr\skill\npc\投石毒爆炸.spr	"27,1,1"														90	255	90	90
+134	Kim Phật Xuất Kích	1	0	1	10	1	0	1	0	4	24	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\少林\sl_01_达摩渡江.spr	"160,16,1"					\spr\skill\sl\金龙探爪.spr	"6,1,1"	\sound\skill\sound_k040.wav													239	231	189	90
+135	Hoành Tảo Lục Hợp	0	0	1	10	6	1	6	5	5	0	0	0	1	0	0	0	0	1	0	1	0	1	0	0	0	0				\spr\skill\sl\bz_横扫千军.spr	"8,1,1"					\spr\skill\sl\金龙探爪.spr	"6,1,1"	\sound\skill\sound_k017.wav				\spr\skill\sl\bz_横扫千军.spr	"8,1,1"	\sound\skill\sound_k017.wav						\sound\skill\sound_k014.wav	239	231	189	90
+136	Vô Tướng Trảm 	1	0	1	10	1	0	1	1	16	32	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\sl\无向斩.spr	"128,16,1"					\spr\skill\少林\sl_04_慧眼咒.spr	"20,1,1"	\sound\skill\刀剑刺中声.wav													239	231	189	90
+137	Vòng tròn hỗ trợ đồng đội 	0	0	0	2	14	1	14	0	2	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0																									255	255	255	0
+138	Phá Thiên Trảm 	1	0	1	10	1	0	1	0	3	24	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0										\spr\skill\tw\追风决.spr	"8,1,1"	\sound\skill\刀剑刺中声.wav										\spr\skill\补充\刀剑爆炸.spr	"4,1,1"		181	203	255	0
+139	Truy Tinh Trục Nguyệt 	1	0	1	10	1	0	1	0	4	24	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\补充\mag_npc_短毛.spr	"64,16,1"					\spr\skill\sl\金龙探爪.spr	"4,1,1"	\sound\skill\刀剑刺中声.wav				\spr\skill\补充\mag_npc_短毛.spr	"64,16,1"					\spr\skill\补充\刀剑爆炸.spr	"4,1,1"		181	203	255	0
+140	Thừa Long Quyết 	1	0	1	10	1	0	1	0	3	24	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0				\spr\skill\少林\bz_bo1_金波.spr	"320,32,1"					\spr\skill\补充\BZ_棰1.spr	"6,1,1"	\sound\skill\刀剑刺中声.wav				\spr\skill\少林\bz_bo1_金波.spr	"320,32,1"					\spr\skill\补充\刀剑爆炸.spr	"4,1,1"		181	203	255	0
+141	Truy Phong Quyết 	1	0	1	10	1	0	1	0	3	24	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0				\spr\skill\少林\bz_bo1_金波.spr	"320,32,1"					\spr\skill\补充\BZ_棰1.spr	"6,1,1"	\sound\skill\刀剑刺中声.wav				\spr\skill\少林\bz_bo1_金波.spr	"320,32,1"					\spr\skill\补充\刀剑爆炸.spr	"4,1,1"		181	203	255	0
+142	Tam Nga Tề Tuyết Phi Kiếm 	1	0	1	10	1	0	1	0	16	32	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	0				\spr\skill\峨嵋\mag_em_04_不灭不绝.spr	"64,16,1"	\sound\skill\不灭不绝.wav				\spr\skill\峨嵋\mag_em_bin4_爆炸效果.spr	"6,1,1"	\sound\skill\刀剑刺中声.wav													156	211	255	90
+143	Tam Nga Tề Tuyết #Thân 	0	0	1	10	3	1	3	13	12	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\峨嵋\mag_em_05_佛光普照.spr	"8,1,2"					\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"7,1,2"	\sound\skill\sound_k045.wav													156	211	255	90
+144	Kim Đỉnh Phật Quang 	5	0	1	10	1	0	1	0	35	20	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\峨嵋\mag_em_01_飘雪穿云.spr	"64,16,1"	\sound\skill\飘雪穿云.wav				\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"14,1,1"														115	219	255	90
+145	Thiên Phật Thiên Diệp 	1	0	1	10	1	0	1	0	16	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\补充\mag_spe_bo_蓝.spr	"320,32,1"	\sound\skill\飘雪穿云.wav				\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"14,1,1"														115	219	255	90
+146	Băng Tung Vô ảnh 	1	0	1	10	1	0	1	0	24	32	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\翠烟\mag_cy_01_风云突起.spr	"48,16,1"	\sound\skill\风花雪月.wav				\spr\skill\峨嵋\mag_bz_bin2_爆炸效果.spr	"6,1,2"	\sound\skill\冰爆.wav													156	211	255	90
+147	Băng Tâm Tiên Tử  	1	0	1	10	1	0	1	0	16	30	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\cy\风雪冰天.spr	"128,16,1"	\sound\skill\飘雪穿云.wav				\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"14,1,1"														115	219	255	90
+148	Phong Tuyết Băng Thiên 	0	0	1	15	3	1	3	15	15	32	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\cy\xx_风雪冰天.spr	"40,1,1"	\sound\skill\浮云散雪.wav																			156	166	247	90
+149	Nhiếp Hồn Nguyệt ảnh	1	0	1	10	1	0	1	0	16	32	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\tm\银刀射月_02.spr	"18,1,1"	\sound\skill\追心箭.wav																			148	219	255	90
+150	Ngân Đao Xạ Nguyệt 	0	0	1	20	3	1	3	8	16	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\tm\bz_银刀射月.spr	"16,1,1"																				255	219	214	90
+151	Tán Hoa Tiêu 	100	0	1	10	1	0	1	0	32	30	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\tm\忍者镖.spr	"15,1,1"	\sound\skill\sound_k040.wav				\spr\skill\tm\忍者镖.spr	"15,1,1"	\sound\skill\sound_k040.wav													239	231	189	90
+152	Cửu Cung Phi Tinh	100	0	1	10	1	0	1	0	32	32	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\tm\九宫飞星.spr	"8,1,1"	\sound\skill\sound_k040.wav				\spr\skill\tm\九宫飞星.spr	"8,1,1"	\sound\skill\sound_k040.wav													239	231	189	90
+153	Xuyên Tâm Thích 	0	0	1	15	2	1	2	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\xj_穿心刺.spr	"1080,1,1"																				255	255	231	90
+154	Xuyên Tâm Thích 	0	0	0	20	2	1	2	6	27	0	0	0	0	1	1	60	0	0	0	0	0	0	0	0	0	0				\spr\skill\tm\穿心刺.spr	"27,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\tm\穿心刺.spr	"27,1,1"	\sound\skill\霹雳弹.wav			\sound\skill\sound_k038.wav				\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"					239	146	82	90
+155	Hàn Băng Thích 	0	0	1	15	2	1	2	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\xj_寒冰刺.spr	"1080,1,1"																				255	255	231	90
+156	Hàn Băng Thích 	0	0	0	20	2	1	2	6	27	0	0	0	0	1	1	60	0	0	0	0	0	0	0	0	0	0				\spr\skill\tm\bz_寒冰刺.spr	"27,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\tm\bz_寒冰刺.spr	"27,1,1"	\sound\skill\霹雳弹.wav			\sound\skill\sound_k038.wav				\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"					239	146	82	90
+157	Địa Diệm Hỏa 	0	0	1	15	2	1	2	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\xj_地焰火.01.spr	"1080,1,1"																				255	255	231	90
+158	Địa Diệm Hỏa 	0	0	0	20	2	1	2	6	27	0	0	0	0	1	1	60	0	0	0	0	0	0	0	0	0	0				\spr\skill\tm\地焰火.spr	"27,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\tm\地焰火.spr	"27,1,1"	\sound\skill\霹雳弹.wav			\sound\skill\sound_k038.wav				\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"					239	146	82	90
+159	Lôi Kích Thuật 	0	0	1	15	2	1	2	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\xj_雷击术.spr	"1080,1,1"																				255	255	231	90
+160	Lôi Kích Thuật 	0	0	0	20	2	1	2	6	27	0	0	0	0	1	1	60	0	0	0	0	0	0	0	0	0	0				\spr\skill\tm\雷击术.spr	"27,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\tm\雷击术.spr	"27,1,1"	\sound\skill\霹雳弹.wav			\sound\skill\sound_k038.wav				\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"					239	146	82	90
+161	Loạn Hoàn Kích	0	0	1	15	2	1	2	13	1080	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\xj_紫色陷阱.spr	"1080,1,1"																				255	255	231	90
+162	Loạn Hoàn Kích 	0	0	0	20	2	1	2	6	27	0	0	0	0	1	1	60	0	0	0	0	0	0	0	0	0	0				\spr\skill\tm\bz_紫色陷阱.spr	"27,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\tm\bz_紫色陷阱.spr	"27,1,1"				\sound\skill\sound_k038.wav													239	146	82	90
+163	Âm Phong Thực Cốt 	0	0	0	20	3	1	3	18	20	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\wu\阴风蚀骨.spr	"20,1,1"																				140	207	156	90
+164	Thiên Cương Độc Thủ 	0	0	0	20	3	1	3	6	6	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\五毒教\wdu_04_九阴白骨抓.spr	"8,1,1"		\spr\skill\五毒教\wdu_04_九阴白骨抓消亡.spr	"13,1,4"																	140	207	156	90
+165	Huyền Âm Trảm 	1	0	1	10	1	0	1	0	16	32	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\wu\玄冥吸星.spr	"128,16,1"	\sound\skill\幽冥骷髅.wav				\spr\skill\五毒教\bz_du2_爆炸.spr	"6,1,1"	\sound\skill\普通爆炸.wav													140	207	156	90
+166	Phi Long Tại Thiên 	5	0	1	10	1	0	1	0	24	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_05_亢龙有悔.spr	"80,16,1"	\sound\skill\亢龙无悔.wav				\spr\skill\丐帮\mag_gb_bz5_爆炸效果.spr	"6,1,2"	\sound\skill\sound_k037.wav													255	174	60	90
+167	Long Chiến Ư Dã 	0	0	1	10	3	0	3	15	15	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\gb\龙战于野.spr	"15,1,1"	\sound\skill\sound_k044.wav																			239	146	82	90
+168	Thiên Hạ Vô Cẩu 	5	0	1	10	1	0	1	0	32	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_04_天下无狗.spr	"64,16,1"	\sound\skill\天下无狗.wav				\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	"18,1,2"														255	174	60	90
+169	Vân Long Kích	1	0	1	10	1	0	1	0	6	32	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\昆仑\kl_02_疾电法a.spr	"160,16,1"	\sound\skill\烈火情天.wav				\spr\skill\tr\云龙击.spr	"6,1,1"	\sound\skill\sound_k037.wav													239	146	82	90
+170	Nghiệp Hỏa Phàn Thành 	1	0	1	10	4	1	4	6	54	2	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\tr\业火焚城.spr	"35,1,1"																				239	146	82	90
+171	Thiên Ngoại Lưu Tinh	0	0	0	320	1	0	1	10	14	0	-40960	1024	1	0	0	0	0	1	1	0	0	1	0	0	0	0				\spr\skill\tr\zd_业火焚城.spr	"18,1,1"		\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	"6,1,1"		\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	"6,1,1"	\sound\skill\sound_k037.wav													156	211	255	90
+172	Thiên Địa Vô Cực 	1	0	1	10	1	0	1	0	10	32	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0				\spr\skill\武当\wd_10_无我无剑.spr	"96,16,1"																				255	255	231	90
+173	Thiên Địa Vô Cực  	0	0	1	15	4	1	4	4	20	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\wd\天地无极.spr	"20,1,1"	\sound\skill\剥极而复.wav																			255	255	231	90
+174	Thiên Địa Vô Cực  	0	0	1	15	4	1	4	12	12	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\武当\wd_05_剥及而复.spr	"12,1,1"	\sound\skill\剥极而复.wav																			255	255	231	90
+175	Nhân Kiếm Hợp Nhất  	1	0	1	10	1	0	1	0	6	32	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\唐门\tm_11_电地雷.spr	"160,16,1"	\sound\skill\沧海明月.wav																			239	231	189	90
+176	Thái Cực Kiếm ý 	0	0	0	2	2	1	2	11	9	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0				\spr\skill\武当\wd_09_人剑合一剑.spr	"11,1,1"					\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"	\sound\skill\sound_k040.wav													255	255	255	90
+177	Nhân Kiếm Hợp Nhất 	1	0	0	2	1	0	1	0	11	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\武当\wd_03_天际惊雷.spr	"17,1,1"	\sound\skill\剑飞惊天.wav																			255	255	255	90
+178	Ngạo Tuyết Tiêu Phong 	1	0	1	10	1	1	4	4	16	31	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\昆仑\kl_03_狂风骤电.spr	"20,1,1"	\sound\skill\狂风骤电.wav				\spr\skill\昆仑\Bz_dian3_爆炸.spr	"8,1,1"														255	255	239	90
+179	Khiếu Phong Tam Liên Kích	0	0	1	15	2	0	2	5	15	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\kl\傲雪萧风.spr	"54,1,1"	\sound\skill\剥极而复.wav																			255	255	231	90
+180	Triền Tự Quyết 	0	0	1	10	2	1	2	20	20	0	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\昆仑\Bz_dian4_爆炸.spr	"15,1,1"	\sound\skill\怒雷指.wav				\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"	\sound\skill\sound_k040.wav													239	231	189	90
+181	Lôi động Cửu Thiên 	0	0	1	18	2	0	2	10	12	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0				\spr\skill\kl\雷动九天.spr	"6,1,2"					\spr\skill\昆仑\Bz_dian3_爆炸.spr	"8,1,1"														255	255	239	90
+182	Thiên Địa Vô Cực Nộ Lôi Chỉ 	1	0	1	10	1	0	1	0	40	10	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\武当\wd_01_怒雷指.spr	"160,16,1"	\sound\skill\怒雷指.wav				\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"	\sound\skill\sound_k040.wav													239	231	189	90
+183	Minh Nguyệt Vô Tâm 	1	0	1	10	1	0	1	0	3	20	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0				\spr\skill\武当\wd_02_沧海明月.spr	"8,1,1"	\sound\skill\沧海明月.wav				\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"														189	239	239	90
+184	Vân Long Kích  	1	0	1	10	1	0	1	0	6	10	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\天忍\mag_tr_01_残阳如雪.spr	"48,16,1"	\sound\skill\烈火情天.wav				\spr\skill\天忍\mag_bz_huo1_爆炸效果.spr	"18,1,2"	\sound\skill\sound_k037.wav													239	146	82	90
+185	Ma Viêm Tại Thiên  	1	0	1	10	2	1	2	7	28	4	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\天忍\mag_tr_02_推山填海_a1.spr	"31,1,2"	\sound\skill\推山填海.wav	\spr\skill\天忍\mag_tr_02_推山填海_a2.spr	"10,1,2"				\sound\skill\sound_k038.wav				\spr\skill\天忍\mag_tr_02_推山填海_b1.spr	"31,1,2"	\sound\skill\sound_k036.wav	\spr\skill\天忍\mag_tr_02_推山填海_b2.spr	"10,1,2"					239	146	82	90
+186	Phong Sương Toái ảnh 	0	0	1	10	3	1	3	13	12	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\em\em_冰心梵音.spr	"40,1,1"					\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"7,1,2"	\sound\skill\sound_k045.wav													156	211	255	90
+187	Băng Tâm Ngọc Lăng 	0	0	1	10	2	1	2	13	12	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0				\spr\skill\cy\冰心雪莲01.spr	"20,1,1"					\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"7,1,2"	\sound\skill\sound_k045.wav													156	211	255	90
+188	Băng Tâm Tuyết Liên 	0	0	1	10	3	1	3	13	22	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\cy\冰心雪莲爆炸.spr	"22,1,1"					\spr\skill\峨嵋\mag_bz_bin1_爆炸效果.spr	"7,1,2"	\sound\skill\sound_k045.wav													156	211	255	90
+189	Tam Tinh Liệt 	1	0	1	10	1	1	1	0	16	20	0	0	1	0	0	0	0	1	1	1	0	0	1	0	200	0				\spr\skill\五毒教\wdu_02_大手印.spr	"10,1,1"	\sound\skill\幽冥骷髅.wav				\spr\skill\五毒教\bz_du2_爆炸.spr	"6,1,1"	\sound\skill\普通爆炸.wav													140	207	156	90
+190	Bách Độc Xuyên Tâm 	3	0	1	10	3	1	3	0	24	20	0	0	1	0	0	0	0	1	0	1	0	0	1	0	64	0				\spr\skill\五毒教\wdu_02_大手印.spr	"10,1,1"	\sound\skill\幽冥骷髅.wav				\spr\skill\五毒教\bz_du2_爆炸.spr	"6,1,1"	\sound\skill\普通爆炸.wav													140	207	156	90
+191	Thôi Song Vọng Nguyệt	1	0	1	10	1	0	1	0	16	32	0	0	1	0	0	0	0	1	1	0	0	0	1	1	0	0				\spr\skill\em\em_风霜碎影_平飞.spr	"96,16,1"	\sound\skill\不灭不绝.wav				\spr\skill\峨嵋\mag_em_bin4_爆炸效果.spr	"6,1,1"	\sound\skill\刀剑刺中声.wav													156	211	255	90
+192	Ngự Phong thuật	3	0	1	10	3	1	3	4	160	31	0	0	1	0	0	0	0	0	0	0	0	0	1	0	64	0				\spr\skill\昆仑\kl_01_呼风法.spr	"15,1,1"	\sound\skill\狂风骤电.wav				\spr\skill\昆仑\Bz_dian3_爆炸.spr	"8,1,1"														255	255	239	90
+193	Bình Địa Hám Lôi 	0	0	1	18	2	1	2	4	12	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\雷击术.spr	"27,1,1"					\spr\skill\昆仑\Bz_dian3_爆炸.spr	"8,1,1"														255	255	239	90
+194	Truy Phong Độc Cát 	1	0	1	10	1	0	1	0	3	32	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\补充\mag_spe_bo_绿.spr	"320,32,1"	\sound\skill\幽冥骷髅.wav				\spr\skill\五毒教\bz_du2_爆炸.spr	"6,1,1"	\sound\skill\普通爆炸.wav													140	207	156	90
+195	Tiềm Long Tại Uyên	0	0	1	10	3	0	3	15	15	0	0	0	1	0	0	0	0	0	1	0	0	0	0	0	0	0				\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	"6,1,1"	\sound\skill\sound_k044.wav																			239	146	82	90
+196	Phong Quyển Tàn Tuyết (ảnh động) 	1	0	0	5	3	0	3	4	20	26	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1				\spr\skill\翠烟\mag_cy_02_风卷残雪_a.spr	"7,1,1"	\sound\skill\风卷残雪.wav										\spr\skill\翠烟\mag_cy_02_风卷残雪_b.spr	"7,1,1"								156	211	255	90
+197	Tấn Lôi Chú 	1	0	1	10	1	0	1	0	16	30	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	1				\spr\skill\昆仑\kl_02_疾电法a.spr	"160,16,1"	\sound\skill\迅雷咒.wav				\spr\skill\昆仑\Bz_dian3_爆炸.spr	"8,1,1"	\sound\skill\sound_k040.wav				\spr\skill\昆仑\kl_02_疾电法b.spr	"160,16,1"								255	255	239	90
+198	NPC đánh xa (Kim) 	1	0	1	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\少林\bz_bo1_金波.spr	"320,32,1"	\sound\skill\怒雷指.wav				\spr\skill\丐帮\mag_gb_bz5_爆炸效果.spr	"6,1,2"	\sound\skill\sound_k037.wav													239	231	189	90
+199	NPC đánh xa (Kim) 	1	0	1	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\唐门\tm_驭飞刀.spr	"128,16,1"	\sound\skill\夺魂镖.wav				\spr\skill\五毒教\bz_du2_爆炸.spr	"6,1,1"	\sound\skill\普通爆炸.wav													239	231	189	90
+200	NPC đánh xa (thủy) 	1	0	1	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\翠烟\mag_cy_01_风云突起.spr	"48,16,1"	\sound\skill\风花雪月.wav				\spr\skill\翠烟\mag_bz_bin6_爆炸效果.spr	"16,1,1"	\sound\skill\sound_k040.wav													239	231	189	90
+201	NPC đánh xa (hỏa) 	1	0	1	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\天忍\mag_tr_04_弹指烈焰.spr	"48,16,1"	\sound\skill\怒雷指.wav				\spr\skill\天忍\mag_bz_huo1_爆炸效果.spr	"6,1,2"	\sound\skill\sound_k037.wav													239	231	189	90
+202	NPC đánh xa (thổ) 	1	0	1	10	1	0	1	0	16	31	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\武当\wd_01_怒雷指.spr	"160,16,1"	\sound\skill\怒雷指.wav				\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"	\sound\skill\sound_k040.wav													239	231	189	90
+203	npc chiến đấu	1	0	1	10	1	0	1	0	3	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0																									255	113	114	90
+204	Độc Thích Cốt  	0	0	0	20	2	0	2	15	16	0	0	0	0	1	1	60	0	0	0	0	0	0	0	0	0	1				\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"				\sound\skill\sound_k038.wav				\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"	\sound\skill\霹雳弹.wav	\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"					239	146	82	90
+205	Hôn mê toàn bộ 	0	0	1	15	16	1	16	13	12	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0										\spr\skill\武当\wd_05_剥及而复.spr	"12,1,1"	\sound\skill\迅雷咒.wav													255	255	231	90
+206	đóng băng toàn bộ 	0	0	1	15	16	1	16	13	12	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\tm\bz_寒冰刺.spr	"27,1,1"	\sound\skill\冰爆.wav													255	255	231	90
+207	trúng độc toàn bộ 	0	0	1	15	16	1	16	13	12	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\wu\阴风蚀骨.spr	"20,1,1"	\sound\skill\血手毒杀.wav													255	255	231	90
+208	giảm tốc toàn bộ 	0	0	1	15	16	1	16	13	12	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\昆仑\kl_12_ 羁绊符.spr	"16,1,1"	\sound\skill\sound_k029.wav													255	255	231	90
+209	Ngân Câu Thiết Hoạch 	1	0	1	10	1	0	1	5	4	30	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0										\spr\skill\sl\金龙探爪.spr	"6,1,1"	\sound\skill\刀剑刺中声.wav													181	203	255	0
+210	Hải Thiên Nhất Tuyến 	1	0	1	10	1	0	1	0	6	30	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\少林\sl_01_摩诃无量.spr	"80,16,1"					\spr\skill\sl\金龙探爪.spr	"6,1,1"	\sound\skill\刀剑刺中声.wav													181	203	255	0
+211	Phá Không Trảm ảnh 	1	0	1	10	1	0	1	7	6	20	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0				\spr\skill\少林\bz_bo1_金波.spr	"320,32,1"					\spr\skill\sl\金龙探爪.spr	"6,1,1"	\sound\skill\刀剑刺中声.wav													181	203	255	0
+212	Bất Diệt Sát ý 	0	0	1	10	3	1	3	10	12	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\少林\sl_03_行龙不雨.spr	"15,1,1"	\sound\skill\行龙不雨.wav				\spr\skill\sl\金龙探爪.spr	"6,1,1"	\sound\skill\刀剑刺中声.wav													181	203	255	0
+213	Hắc Sát Thần Sa 	1	0	1	10	1	0	1	12	11	30	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\唐门\tm_10_火地雷.spr	"160,16,1"					\spr\skill\五毒教\bz_du1_爆炸.spr	"13,1,1"	\sound\skill\霹雳弹.wav													148	219	255	0
+214	Thiên Thù Vạn Độc  	100	0	1	10	1	0	1	0	30	21	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\五毒教\wdu_01_毒砂掌.spr	"160,16,1"					\spr\skill\五毒教\bz_du1_爆炸.spr	"13,1,1"	\sound\skill\霹雳弹.wav													148	219	255	0
+215	Bi Ma Huyết Quang 	1	0	1	10	2	0	3	34	20	18	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\唐门\tm_05_多向箭.spr	"160,16,1"					\spr\skill\五毒教\wdu_02_大手印.spr	"10,1,1"	\sound\skill\霹雳弹.wav													148	219	255	0
+216	Cô Yên Trục Vân 	1	0	1	10	3	1	4	21	20	18	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\唐门\小李飞刀.spr	"64,16,1"					\spr\skill\唐门\bz_du3_爆炸.spr	"16,1,1"	\sound\skill\霹雳弹.wav													148	219	255	0
+217	Triều Khởi Nguyệt Doanh 	1	0	1	10	1	0	1	0	15	20	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\峨嵋\mag_em_02_四象同归.spr	"64,16,1"					\spr\skill\翠烟\mag_bz_bin7_爆炸效果.spr	"18,1,1"	\sound\skill\冰爆.wav													148	219	255	0
+218	Vạn Liễu Phiêu Phong  	0	0	1	10	1	0	1	2	1	0	0	0	1	0	0	0	0	1	0	1	0	1	0	0	0	0										\spr\skill\峨嵋\mag_bz_bin2_爆炸效果.spr	"6,1,1"	\sound\skill\冰爆.wav													148	219	255	0
+219	Tuyết ánh Hồng Trần  	1	0	1	300	4	1	4	31	30	0	0	2048	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\em\em_风霜碎影_下落.spr	"16,1,1"					\spr\skill\峨嵋\mag_bz_bin3_爆炸效果.spr	"19,1,2"	\sound\skill\冰爆.wav													148	219	255	0
+220	Sương Dã Tiên Tung 	0	0	1	10	1	0	1	0	16	15	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0					"128,16,1"					\spr\skill\峨嵋\mag_bz_bin3_爆炸效果.spr	"19,1,1"	\sound\skill\冰爆.wav													148	219	255	0
+221	Viêm Long Chi Bào  	1	0	1	10	1	0	1	0	12	15	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_05_亢龙有悔.spr	"80,16,1"					\spr\skill\天忍\mag_bz_huo1_爆炸效果.spr	"6,1,1"	\sound\skill\sound_k037.wav													148	219	255	0
+222	Triều Dương Liệt Diệm	1	0	1	10	1	0	1	0	14	20	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0				\spr\skill\天忍\mag_tr_04_弹指烈焰.spr	"48,16,1"					\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	"6,1,1"	\sound\skill\sound_k037.wav													148	219	255	0
+223	Như Nhật Trung Thiên 	0	0	0	20	2	1	2	31	30	0	0	0	1	1	20	30	0	0	0	0	0	0	0	0	0	1				\spr\skill\天忍\mag_tr_02_推山填海_a1.spr	"31,1,2"	\sound\skill\推山填海.wav	\spr\skill\天忍\mag_tr_02_推山填海_a2.spr	"10,1,2"		\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	"6,1,1"	\sound\skill\sound_k037.wav				\spr\skill\天忍\mag_tr_02_推山填海_b1.spr	"31,1,2"	\sound\skill\sound_k036.wav	\spr\skill\天忍\mag_tr_02_推山填海_b2.spr	"10,1,2"					148	219	255	0
+224	Xí Không Hỏa Vũ 	5	0	1	10	2	1	2	16	15	20	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\丐帮\mag_gb_02_沿门托钵.spr	"64,16,1"					\spr\skill\天忍\mag_bz_huo4_爆炸效果.spr	"16,1,1"	\sound\skill\sound_k040.wav													148	219	255	0
+225	Hỗn Nguyên Càn Khôn 	0	0	1	10	1	0	1	13	12	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0				\spr\skill\武当\wd_05_剥及而复.spr	"12,1,1"	\sound\skill\剥极而复.wav				\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"	\sound\skill\sound_k040.wav													148	219	255	0
+226	Trường Hà Lạc Nhật 	0	0	1	10	2	1	3	17	16	0	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\武当\wd_03_天际惊雷.spr	"17,1,1"	\sound\skill\剑飞惊天.wav				\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"	\sound\skill\sound_k040.wav													148	219	255	0
+227	Tật Phong Tấn Lôi 	0	0	1	10	1	0	1	0	20	18	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0				\spr\skill\kl\雷动九天.spr	"6,1,2"	\sound\skill\狂风骤电.wav				\spr\skill\昆仑\kl_01_呼风法.spr	"15,1,1"	\sound\skill\sound_k040.wav													148	219	255	0
+228	Vô ảnh Kiếm Quyết 	1	0	1	10	1	0	1	0	15	22	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\武当\wd_10_无我无剑.spr	"96,16,1"	\sound\skill\剑飞惊天.wav				\spr\skill\武当\Bz_dian1_爆炸.spr	"8,1,1"	\sound\skill\sound_k040.wav													148	219	255	0
+229	Hoa Khí Điệp Vũ 	0	0	0	18	1	0	1	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\补充\mag_spe_登陆.spr	"20,1,1"	\sound\skill\普通爆炸.wav													148	219	255	0
+230	Lưu Quang Phi Vũ 	0	0	0	18	1	0	1	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\补充\mag_spe_登录.spr	"20,1,1"	\sound\skill\普通爆炸.wav													148	219	255	0
+231	Hoàn Bỉ Chi Thân	0	0	0	18	1	0	1	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\gb\龙战于野.spr	"15,1,1"	\sound\skill\普通爆炸.wav													148	219	255	0
+232	Đảo Hành Nghịch Thi	0	0	0	18	1	0	1	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0										\Spr\skill\翠烟\mag_bz_bin6_爆炸效果.spr	"16,1,1"	\sound\skill\普通爆炸.wav													148	219	255	0
+233	Đồng hành Chú thuật Hỏa	0	0	1	18	3	1	3	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	"18,1,2"	\sound\skill\普通爆炸.wav													148	219	255	0
+234	Đồng hành Chú thuật Thủy	0	0	1	18	3	1	3	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\峨嵋\mag_bz_bin3_爆炸效果.spr	"19,1,1"	\sound\skill\普通爆炸.wav													148	219	255	0
+235	Đồng hành Chú thuật Thổ 	0	0	1	18	3	1	3	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\昆仑\Bz_dian3_爆炸.spr	"8,1,1"	\sound\skill\普通爆炸.wav													148	219	255	0
+236	An Phủ Chi Ngữ 	0	0	0	18	1	0	1	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0																									148	219	255	0
+237	Nữu Chuyển Càn Khôn 	0	0	0	18	1	0	1	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0												\sound\skill\普通爆炸.wav													148	219	255	0
+238	Vạn Liễu Phiêu Phong  	1	0	1	10	2	0	2	0	16	15	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\翠烟\mag_cy_05_碧海潮生_b.spr	"48,16,1"					\spr\skill\峨嵋\mag_bz_bin2_爆炸效果.spr	"6,1,1"	\sound\skill\冰爆.wav													148	219	255	0
+239	Sương Dã Tiên Tung  	1	0	1	10	3	1	3	0	16	15	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\cy\风雪冰天.spr	"128,16,1"					\spr\skill\峨嵋\mag_bz_bin3_爆炸效果.spr	"19,1,1"	\sound\skill\冰爆.wav													148	219	255	0
+240	Nam Minh Tam Đoạn Kích 	1	0	1	10	1	0	1	0	15	15	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0				\spr\skill\NPC\投石普.spr	"20,1,1"					\spr\skill\丐帮\mag_bz_tu2_爆炸效果.spr	"16,1,1"	\sound\skill\普通爆炸.wav													148	219	255	0
+241	Tật Phong Tấn Lôi 	100	0	1	10	3	1	3	0	16	16	0	0	1	0	0	0	0	1	0	1	0	1	0	0	0	0				\spr\skill\kl\雷动九天.spr	"6,1,2"	\sound\skill\狂风骤电.wav				\spr\skill\昆仑\kl_01_呼风法.spr	"15,1,1"	\sound\skill\sound_k040.wav													148	219	255	0
+242	Đồng hành Chú thuật Kim 	0	0	1	18	3	1	3	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\丐帮\mag_bz_tu1_爆炸效果.spr	"19,1,1"	\sound\skill\普通爆炸.wav													148	219	255	0
+243	Đồng hành Chú thuật Mộc 	0	0	1	18	3	1	3	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\五毒教\bz_du2_爆炸.spr	"6,1,1"	\sound\skill\普通爆炸.wav													148	219	255	0
+244	Bẫy choáng (Giáng Sinh) 	0	0	1	15	2	1	2	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\xj_雷击术.spr	"1080,1,1"					\spr\skill\tm\雷击术.spr	"27,1,1"														255	255	231	90
+245	Bẫy làm chậm (Noel) 	0	0	1	15	2	1	2	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\xj_寒冰刺.spr	"1080,1,1"					\spr\skill\tm\bz_寒冰刺.spr	"27,1,1"														255	255	231	90
+246	Bẫy choáng (Noel) 	0	0	1	15	7	1	7	13	12	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0										\spr\skill\武当\wd_05_剥及而复.spr	"12,1,1"	\sound\skill\迅雷咒.wav													255	255	231	90
+247	Bẫy làm chậm (Noel) 	0	0	1	15	7	1	7	13	12	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0										\spr\skill\tm\bz_寒冰刺.spr	"27,1,1"	\sound\skill\冰爆.wav													255	255	231	90
+248	Hoa hồng 2	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	1	0	0	1	0	0	0	1			\sound\skill\风花雪月.wav	\spr\skill\补充\蓝玫瑰03.spr	"50,1,1"											\spr\skill\补充\蓝玫瑰02.spr	"50,1,1"								156	211	255	90
+249	Hoa hồng 3	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\蓝玫瑰02.spr	"50,1,1"											\spr\skill\补充\蓝玫瑰04.spr	"50,1,1"								156	211	255	90
+250	Hoa hồng 4	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\蓝玫瑰05.spr	"50,1,1"											\spr\skill\补充\蓝玫瑰03.spr	"50,1,1"								156	211	255	90
+251	Hoa hồng 5	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\蓝玫瑰04.spr	"50,1,1"											\spr\skill\补充\蓝玫瑰01.spr	"50,1,1"								156	211	255	90
+252	Hoa hồng 6	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\蓝玫瑰06.spr	"50,1,1"											\spr\skill\补充\蓝玫瑰05.spr	"50,1,1"								156	211	255	90
+253	Hoa hồng trên đất	0	0	1	15	0	0	0	0	32	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1				\spr\skill\补充\蓝玫瑰地面03.spr	"16,1,1"											\spr\skill\补充\蓝玫瑰地面01.spr	"1,1,1"								255	255	231	90
+254	Hoa Tuyết 2	1	0	1	450	1	1	3	0	240	0	0	128	1	0	0	0	0	0	1	0	0	1	0	0	0	1			\sound\skill\风花雪月.wav	\spr\skill\补充\雪花03.spr	"50,1,1"											\spr\skill\补充\雪花02.spr	"50,1,1"								156	211	255	90
+255	Hoa Tuyết 3	1	0	1	450	1	1	3	0	240	0	0	128	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\雪花02.spr	"50,1,1"											\spr\skill\补充\雪花04.spr	"50,1,1"								156	211	255	90
+256	Hoa Tuyết 4	1	0	1	450	1	1	3	0	240	0	0	128	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\雪花05.spr	"50,1,1"											\spr\skill\补充\雪花03.spr	"50,1,1"								156	211	255	90
+257	Hoa Tuyết 5	1	0	1	450	1	1	3	0	240	0	0	128	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\雪花04.spr	"50,1,1"											\spr\skill\补充\雪花01.spr	"50,1,1"								156	211	255	90
+258	Hoa Tuyết 6	1	0	1	450	1	1	3	0	240	0	0	128	1	0	0	0	0	0	1	0	0	1	0	0	0	1				\spr\skill\补充\雪花06.spr	"50,1,1"											\spr\skill\补充\雪花05.spr	"50,1,1"								156	211	255	90
+259	Hoa tuyết trên đất	0	0	1	15	0	0	0	0	32	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1				\spr\skill\补充\雪花地面03.spr	"16,1,1"											\spr\skill\补充\雪花地面01.spr	"1,1,1"								255	255	231	90
+260	Hoa	0	0	0	10	0	0	0	0	264	0	0	0	1	0	0	0		0	0	0	0	0	0	0	0	0				\spr\skill\补充\烟花.spr	"24,1,3"																				255	255	255	100
+261	bên trái	4	0	1	50	1	1	3	0	3000	10	0	0	1	0	0	0	0	0	0	0	0	1	1	1	0	0				\spr\skill\special\skill_heart.spr	"20,1,1"																				156	211	255	90
+262	bên phải	4	0	1	50	1	1	3	0	3000	10	0	0	1	0	0	0	0	0	0	0	0	1	0	1	0	0				\spr\skill\special\skill_heart.spr	"20,1,1"																				156	211	255	90
+263	Hoa hồng rơi rụng	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	0	0	0	1	0	0	0	0			\sound\skill\风花雪月.wav	\spr\skill\补充\蓝玫瑰03.spr	"50,1,1"											\spr\skill\补充\玫瑰02.spr	"50,1,1"								156	211	255	90
+264	Hoa hồng xanh rơi rụng	0	0	1	15	0	0	0	0	200	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\补充\蓝玫瑰地面03.spr	"16,1,1"																				255	255	231	90
+265	Hoa hồng đỏ rơi rụng	1	0	1	450	1	1	3	0	30	0	0	1024	1	0	0	0	0	0	0	0	0	1	0	0	0	0			\sound\skill\风花雪月.wav	\spr\skill\补充\玫瑰03.spr	"50,1,1"											\spr\skill\补充\玫瑰02.spr	"50,1,1"								156	211	255	90
+266	Hoa hồng đỏ rơi rụng	0	0	1	15	0	0	0	0	200	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\补充\玫瑰地面03.spr	"16,1,1"																				255	255	231	90
+267	noview	0	0	1	15	0	0	0	0	3000	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0																									255	255	231	90
+268	Pháo	7	0	1	20	3	1	3	0	60	16	10240	5120	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\others\firecracker.spr	"64,8,1"	\sound\skill\霹雳弹.wav				\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	"18,1,2"	\sound\skill\普通爆炸.wav													132	125	107	90
+269	Pháo Trung Thiên	1	0	1	20	2	1	2	0	12	25	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\others\firecracker.spr	"64,8,1"	\sound\skill\霹雳弹.wav				\spr\skill\天忍\mag_bz_huo4_爆炸效果.spr	"16,1,1"	\sound\skill\普通爆炸.wav													255	174	60	90
+270	chuột	5	0	1	20	2	1	2	0	32	24	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\others\firecracker.spr	"64,8,1"	\sound\skill\霹雳弹.wav				\spr\skill\丐帮\mag_gb_bz5_爆炸效果.spr	"6,1,2"	\sound\skill\普通爆炸.wav													255	174	60	90
+271	Vật phẩm trong những ngày xuân	0	0	1	15	2	1	14	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\xj_穿心刺.spr	"1080,1,1"					\spr\skill\tm\穿心刺.spr	"27,1,1"														255	255	231	90

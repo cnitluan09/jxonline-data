@@ -1,0 +1,5 @@
+﻿TaskId	TaskName	MapName	NpcName	NpcGender
+1		Chiến trường đại chiến Tống Kim	Tiểu Kỳ Nhi	1
+2		Trong bản đồ vượt ải	Phụng Phụng	1
+3		Thuyền Phong Lăng Độ	Tiểu Chiêu	1
+4		Thiên Bảo Khố	Tiêu Trấn	0

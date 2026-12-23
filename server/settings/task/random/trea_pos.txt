@@ -1,0 +1,172 @@
+﻿MapName	MapID	WorldX	WorldY	MapX	MapY	Text	Pic
+Tên khu vực	ID khu vực	Trục tọa độ lớn X	Trục tọa độ lớn Y	Trục tọa độ nhỏ X	Trục tọa độ nhỏ Y	Thuyết minh	Đường dẫn file
+Giang Tân Thôn	20	3734	6288	466	393	khe suối trước Phù Dung động Giang Tân thôn	spr\treasure\show_001.spr
+Giang Tân Thôn	20	3453	5940	431	369	Dưới cây Đào phía Tây Giang Tân thôn	spr\treasure\show_002.spr
+Giang Tân Thôn	20	3837	6131	479	383	Dưới tảng đá phía ĐôngGiang Tân thôn	spr\treasure\show_003.spr
+Giang Tân Thôn	20	3559	6445	444	402	ở giữa cầu gỗ phía Nam Giang Tân thôn	spr\treasure\show_004.spr
+Nam Nhạc trấn	54	1466	3099	183	193	giữa mộ bia trong gò đất hoang 	spr\treasure\show_005.spr
+Nam Nhạc trấn	54	1706	3057	213	191	Tảng đá lớn phía Bắc Nam Nhạc trấn	spr\treasure\show_006.spr
+Nam Nhạc trấn	54	1624	3041	203	190	Dưới gốc cây Phong trước Thiền Viện	spr\treasure\show_007.spr
+Nam Nhạc trấn	54	1525	3061	190	191	Dưới gốc cây Phong đầu tiên Cửa Tây	spr\treasure\show_008.spr
+Nam Nhạc trấn	54	1452	3013	181	188	Dưới gốc cây lá đỏ cạnh đình phái tây	spr\treasure\show_009.spr
+Ba Lăng huyện	53	1806	3148	225	196	Bến tàu hướng Đông	spr\treasure\show_010.spr
+Ba Lăng huyện	53	1568	3212	196	200	Dưới gốc cây Phong trong sân Du Cửu Châu	spr\treasure\show_011.spr
+Ba Lăng huyện	53	1608	3196	201	199	Cửa vào Ba Lăng huyện	spr\treasure\show_012.spr
+Ba Lăng huyện	53	1471	3370	183	210	Cây cầu nhỏ thứ 3 phía Nam	spr\treasure\show_013.spr
+Ba Lăng huyện	53	1793	3385	224	211	cạnh lối vào Vũ Lăng động	spr\treasure\show_014.spr
+Long Tuyền thôn	174	1783	3045	222	190	Bên hồ nhỏ hướng Bắc	spr\treasure\show_015.spr
+Long Tuyền thôn	174	1667	3146	208	196	Bên nấm mồ hướng Bắc	spr\treasure\show_016.spr
+Long Tuyền thôn	174	1480	3071	185	191	Trước Thanh Khê động	spr\treasure\show_017.spr
+Long Tuyền thôn	174	1638	3509	204	219	Giữa hai tảng đá lớn hướng Nam	spr\treasure\show_018.spr
+Long Tuyền thôn	174	1609	3306	201	206	Bên cái đầm nhỏ phía trước	spr\treasure\show_019.spr
+Long Tuyền thôn	174	1600	3054	200	190	Giữa hai tảng đá lớn phía Tây	spr\treasure\show_020.spr
+Thạch Cổ trấn	153	1455	2901	181	181	Tòa tháp phía Tây	spr\treasure\show_021.spr
+Thạch Cổ trấn	153	1708	2964	213	185	Bên đầm hoa sen phía Bắc	spr\treasure\show_022.spr
+Thạch Cổ trấn	153	1756	3175	219	198	Dưới tường đá phía Đông	spr\treasure\show_023.spr
+Thạch Cổ trấn	153	1751	3528	218	220	Bên Khe suối phía Nam	spr\treasure\show_024.spr
+Thạch Cổ trấn	153	1411	3323	175	207	Bờ hồ phía Tây	spr\treasure\show_025.spr
+Thạch Cổ trấn	153	1441	3044	180	190	Trước Vô Danh động phía Tây	spr\treasure\show_026.spr
+Đạo Hương thôn	101	1659	2852	207	178	Bên đầm nhỏ phía Bắc	spr\treasure\show_027.spr
+Đạo Hương thôn	101	1454	2971	181	185	Trên cầu nhỏ phía Bắc	spr\treasure\show_028.spr
+Đạo Hương thôn	101	1495	3171	186	198	Trên Tàn Tháp phía Tây	spr\treasure\show_029.spr
+Đạo Hương thôn	101	1818	3140	227	196	Dưới Thanh Thạch ở cửa phía Đông	spr\treasure\show_030.spr
+Đạo Hương thôn	101	1666	2966	208	185	Gần Võ Sư hướng Bắc	spr\treasure\show_031.spr
+Vĩnh Lạc trấn	99	1739	3569	217	223	Giữa rừng tháp phía Đông	spr\treasure\show_032.spr
+Vĩnh Lạc trấn	99	1449	3461	181	216	tảng đá phái nam	spr\treasure\show_033.spr
+Vĩnh Lạc trấn	99	1477	3351	184	209	Trước Băng Hà động phía Nam	spr\treasure\show_034.spr
+Vĩnh Lạc trấn	99	1506	3052	188	190	Trước Tàn Tháp hướng Bắc	spr\treasure\show_035.spr
+Vĩnh Lạc trấn	99	1809	3453	226	215	Giữa Loạn Thạch Cương hướng Đông	spr\treasure\show_036.spr
+Chu Tiên trấn	100	1811	2999	226	187	Hồ hoa sen hướng Bắc	spr\treasure\show_037.spr
+Chu Tiên trấn	100	1895	3322	236	207	Dưới Tàn tháp hướng Đông	spr\treasure\show_038.spr
+Chu Tiên trấn	100	1851	3356	231	209	Phi Thiên động hướng Đông	spr\treasure\show_039.spr
+Chu Tiên trấn	100	1558	3244	194	202	Dưới bảng hiệu trước Chu Tiên trấn	spr\treasure\show_040.spr
+Chu Tiên trấn	100	1352	3247	169	202	Bên Đầm nhỏ hướng Tây	spr\treasure\show_041.spr
+Chu Tiên trấn	100	1474	3124	184	195	Đoạn cuối khe suối nhỏ hướng Tây	spr\treasure\show_042.spr
+Chu Tiên trấn	100	1658	3036	207	189	Bên hồ hoa sen	spr\treasure\show_043.spr
+Chu Tiên trấn	100	1722	2886	215	180	Trước Miếu cũ hướng Bắc	spr\treasure\show_044.spr
+Chu Tiên trấn	100	1787	2931	223	183	Trên đình bên hồ hoa sen hướng Bắc	spr\treasure\show_045.spr
+Hoa Sơn	2	2456	3797	307	237	Trước hồ nước đục 	spr\treasure\show_046.spr
+Hoa Sơn phái	333	1227	3252	153	203	Giữa hồ hoa sen	spr\treasure\show_047.spr
+Hoa Sơn phái	333	1287	2850	160	178	Trước đỉnh Ngọc Nữ 	spr\treasure\show_048.spr
+Hoa Sơn phái	333	1261	2974	157	185	Trước đỉnh Liên Hoa	spr\treasure\show_049.spr
+Hoa Sơn phái	333	1444	3282	180	205	Trước đỉnh Lạc Nhạn	spr\treasure\show_050.spr
+Hoa Sơn phái	333	1577	3177	197	198	Trước đỉnh Triều Dương	spr\treasure\show_051.spr
+Kiếm Các Trung Nguyên	43	1705	3194	213	199	gần cửa Thiên Tâm động	spr\treasure\show_052.spr
+Kiếm Các Trung Nguyên	43	1693	3224	211	201	gần cửa Thiên Tâm động	spr\treasure\show_053.spr
+Kiếm Các Trung Nguyên	43	1670	2722	208	170	gần cửa Tỏa Vân động	spr\treasure\show_054.spr
+Kiếm Các Trung Nguyên	43	1681	2754	210	172	gần cửa Tỏa Vân động	spr\treasure\show_055.spr
+Kiếm Các Trung Nguyên	43	1670	2724	208	169	gần cửa Tỏa Vân động	spr\treasure\show_056.spr
+Thanh Thành Sơn	21	2864	3622	358	226	Gần nơi ngắm trăng hướng Bắc	spr\treasure\show_057.spr
+Thanh Thành Sơn	21	2884	3651	360	228	Gần nơi ngắm trăng hướng Bắc	spr\treasure\show_058.spr
+Thanh Thành Sơn	21	2881	3687	359	230	Gần nơi ngắm trăng hướng Bắc	spr\treasure\show_059.spr
+Điểm Thương sơn	167	1356	2520	169	157	Gần dốc gần nhất của Điểm Thương động	spr\treasure\show_060.spr
+Điểm Thương sơn	167	1373	2504	171	156	Gần dốc gần nhất của Điểm Thương động	spr\treasure\show_061.spr
+Điểm Thương sơn	167	1392	2531	174	158	Gần dốc gần nhất của Điểm Thương động	spr\treasure\show_062.spr
+Phục Ngưu sơn 	90	1677	3444	209	215	Dưới Tiểu Thach Tháp thứ hai	spr\treasure\show_063.spr
+Phục Ngưu sơn 	90	1667	3437	208	214	Dưới Tiểu Thach Tháp thứ hai	spr\treasure\show_064.spr
+Phục Ngưu sơn 	90	1667	3457	208	216	Dưới Tiểu Thach Tháp thứ hai	spr\treasure\show_065.spr
+Thục Cương sơn	92	1683	3132	210	195	Dưới tảng đá lớn thứ 1	spr\treasure\show_066.spr
+Thục Cương sơn	92	1676	3129	209	195	Dưới tảng đá lớn thứ 1	spr\treasure\show_067.spr
+Thục Cương sơn	92	1691	3137	211	196	Dưới tảng đá lớn thứ 1	spr\treasure\show_068.spr
+Nhạn Đãng sơn	195	1564	3220	196	201	Cửa vào Nhạn Đãng Sơn phía Tây 	spr\treasure\show_069.spr
+Nhạn Đãng sơn	195	1564	3205	195	200	Cửa vào Nhạn Đãng Sơn phía Tây 	spr\treasure\show_070.spr
+Vũ Di sơn	193	960	2696	120	168	Cây cầu phía Tây Nam Vũ Di Sơn	spr\treasure\show_071.spr
+Vũ Di sơn	193	969	2709	121	169	Cây cầu phía Tây Nam Vũ Di Sơn	spr\treasure\show_072.spr
+Vũ Di sơn	193	963	2641	120	165	Có thể thưởng lãm cảnh đẹp ở đình phía Tây Nam Vũ Di Sơn.	spr\treasure\show_073.spr
+Vũ Di sơn	193	949	2650	118	165	Bên hồ Hà Hoa dưới đình phía Tây Nam Vũ Di Sơn	spr\treasure\show_074.spr
+Vũ Di sơn	193	925	2647	115	165	Bên hồ Hà Hoa dưới đình phía Tây Nam Vũ Di Sơn	spr\treasure\show_075.spr
+Vũ Di sơn	193	898	2644	112	165	Gần miếu phía Nam Vũ Di Sơn	spr\treasure\show_076.spr
+Vũ Di sơn	193	881	2648	109	164	Gần miếu phía Nam Vũ Di Sơn	spr\treasure\show_077.spr
+Mạc Cao Quật	340	1228	2704	153	169	Hướng tây bắc Mạc Cao Quật, từ đây có thể nhìn thấy một dòng suối Nguyệt Nha tú lệ.	spr\treasure\show_078.spr
+Mạc Cao Quật	340	1224	2721	153	170	Hướng tây bắc Mạc Cao Quật, từ đây có thể nhìn thấy một dòng suối Nguyệt Nha tú lệ.	spr\treasure\show_079.spr
+Mạc Cao Quật	340	1922	2726	240	170	Hướng đông bắc Mạc Cao Quật, ở đây có thể ngắm cảnh sa mạc hùng vĩ	spr\treasure\show_080.spr
+Mạc Cao Quật	340	1936	2758	242	172	Hướng đông bắc Mạc Cao Quật, ở đây có thể ngắm cảnh sa mạc hùng vĩ	spr\treasure\show_081.spr
+Miêu Lĩnh	74	1590	3193	198	199	Miêu Lĩnh - một cảnh tường đá hoang tàn, có 5 viên đá lớn bao bọc.	spr\treasure\show_082.spr
+Miêu Lĩnh	74	1609	3197	201	199	Miêu Lĩnh - một cảnh tường đá hoang tàn, có 5 viên đá lớn bao bọc.	spr\treasure\show_083.spr
+Tần Lăng	7	2401	2631	300	164	Tượng đá trước lối vào Tần Lăng	spr\treasure\show_084.spr
+Tần Lăng	7	2417	2645	302	165	Tượng đá trước lối vào Tần Lăng	spr\treasure\show_085.spr
+Vũ Lăng sơn	70	1805	3132	225	195	Phía Đông Vũ Lăng Sơn	spr\treasure\show_086.spr
+Vũ Lăng sơn	70	1813	3136	226	196	Phía Đông Vũ Lăng Sơn	spr\treasure\show_087.spr
+Hoa sơn  	2	2594	3525	324	220	Dưới gốc đào trên đỉnh Hoa Sơn  	spr\treasure\show_088.spr
+Hoa sơn  	2	2606	3495	325	218	Dưới gốc đào trên đỉnh Hoa Sơn  	spr\treasure\show_089.spr
+Hoa sơn  	2	2623	3498	327	218	Dưới gốc đào trên đỉnh Hoa Sơn  	spr\treasure\show_090.spr
+Hoa sơn  	2	2619	3515	327	219	Dưới gốc đào trên đỉnh Hoa Sơn  	spr\treasure\show_091.spr
+La Tiêu sơn	179	1668	2766	208	172	Miếu và giếng trên La Tiêu sơn	spr\treasure\show_092.spr
+La Tiêu sơn	179	1675	2766	209	172	Miếu và giếng trên La Tiêu sơn	spr\treasure\show_093.spr
+Thục Cương sơn	92	1972	2503	246	156	2 tảng đá to góc cuối cùng phía bắc Thục Cương Sơn 	spr\treasure\show_094.spr
+Thục Cương sơn	92	2006	2561	250	160	Phía Bắc Thục Cương Sơn, bên cạnh có khối đá cực lớn.	spr\treasure\show_095.spr
+Kiếm Các Tây Bắc	3	1028	3984	128	249	các tảng đá to xung quanh Kiếm Các Tây Bắc	spr\treasure\show_096.spr
+Kiếm Các Tây Bắc	3	1019	3962	127	247	các tảng đá to xung quanh Kiếm Các Tây Bắc	spr\treasure\show_097.spr
+Kiếm Các Tây Bắc	3	1025	3953	128	247	các tảng đá to xung quanh Kiếm Các Tây Bắc	spr\treasure\show_098.spr
+Thanh Loa đảo	68	1459	3023	182	188	Bên hồ phía Tây Thanh Loa Đảo 	spr\treasure\show_099.spr
+Thanh Loa đảo	68	1489	3032	186	189	Dưới tháp đá phía Tây Thanh Loa Đảo 	spr\treasure\show_100.spr
+Thanh Loa đảo	68	1651	2981	206	186	Bên hồ phía Đông Thanh Loa Đảo 	spr\treasure\show_101.spr
+Thanh Loa đảo	68	1651	3009	206	188	Bên hồ phía Đông Thanh Loa Đảo 	spr\treasure\show_102.spr
+Thanh Loa đảo	68	1636	3202	204	200	Bên bờ đá phía Nam Thanh Loa Đảo	spr\treasure\show_103.spr
+Thanh Loa đảo	68	1621	3262	202	203	Bến tàu phía Nam Thanh Loa Đảo	spr\treasure\show_104.spr
+Thanh Loa đảo	68	1488	3175	186	198	Bên hồ phía Tây Thanh Loa Đảo 	spr\treasure\show_105.spr
+Thanh Loa đảo	68	1523	3067	190	191	Dưới ngôi tháp cũ ở phía Tây Thanh Loa Đảo	spr\treasure\show_106.spr
+Thiếu Lâm La Hán Trận 	114	1494	3307	186	206	Đồng nhân thứ nhất cửa vào 108 La Hán Trận	spr\treasure\show_107.spr
+Thiếu Lâm La Hán Trận 	114	1535	3322	191	207	Đồng nhân thứ hai cửa vào 108 La Hán Trận	spr\treasure\show_108.spr
+Trúc Tơ động tầng 2	27	1530	3196	191	199	Dưới tượng đá cửa vào tầng 2 Trúc Tơ động	spr\treasure\show_109.spr
+Trúc Tơ động tầng 2	27	1603	3212	200	200	trước lối vào tầng 3 Trúc Tơ động	spr\treasure\show_110.spr
+Hoa Sơn	2	2334	3435	291	214	Dưới gốc đào trên Hoa Sơn Tuyệt Đỉnh	spr\treasure\show_111.spr
+Hoa Sơn	2	2383	3440	297	214	Một ao nhỏ trên Hoa Sơn Tuyệt Đỉnh	spr\treasure\show_112.spr
+Hoa Sơn	2	2433	3479	304	217	Một mõm đá nhỏ trên Hoa Sơn	spr\treasure\show_113.spr
+Hoa Sơn	2	2446	3579	305	223	Một gốc cây trên núi Hoa Sơn	spr\treasure\show_114.spr
+Hoa Sơn	2	2510	3722	313	232	Một cây khô nằm ở giữa núi Hoa Sơn	spr\treasure\show_115.spr
+Hoa Sơn	2	2396	3726	299	232	Một cây khô và mõm đá nằm ở giữa núi Hoa Sơn	spr\treasure\show_116.spr
+Hoa Sơn	2	2397	3850	299	240	Một khối đá lớn trên núi Hoa Sơn	spr\treasure\show_117.spr
+Hoa Sơn	2	2444	3855	305	240	Một bụi rậm trên núi Hoa Sơn	spr\treasure\show_118.spr
+Nhạn Đãng sơn	195	1566	3212	195	200	Một khối đá lớn gần lối ra Tây Sơn Thôn trên Nhạn Đãng Sơn	spr\treasure\show_119.spr
+Nhạn Đãng sơn	195	1564	3074	195	192	Một cây khô gần cửa Long Cung Động trên Nhạn Đãng Sơn	spr\treasure\show_120.spr
+Nhạn Đãng sơn	195	1576	3165	197	197	Một bức tường đá trên Nhạn Đãng Sơn	spr\treasure\show_121.spr
+Nhạn Đãng sơn	195	1088	3249	136	203	Một vách đá gần Lưỡng Thủy Động trên Nhạn Đãng Sơn	spr\treasure\show_122.spr
+Nhạn Đãng sơn	195	1076	3058	134	191	Một cây khô gần cửa Dương Giác Động trên Nhạn Đãng Sơn	spr\treasure\show_123.spr
+Nhạn Đãng sơn	195	987	2911	123	181	Một cây khô nằm ở giữa núi Nhạn Đãng Sơn	spr\treasure\show_124.spr
+Nhạn Đãng sơn	195	819	2734	102	170	Cuối đường phía Tây trên Nhạn Đãng Sơn	spr\treasure\show_125.spr
+Nhạn Đãng sơn	195	921	2860	115	178	Trước Sơn động bị bỏ hoang trên Nhạn Đãng Sơn	spr\treasure\show_126.spr
+Nhạn Đãng sơn	195	901	3133	112	195	Một vách đá giữa núi Nhạn Đãng Sơn	spr\treasure\show_127.spr
+Nhạn Đãng sơn	195	698	2868	87	179	Cạnh cửa vào Long Tuyền Thôn trên Nhạn Đãng Sơn	spr\treasure\show_128.spr
+Lưỡng Thủy Động	181	1685	3075	210	192	Dưới một thùng gỗ trong Lưỡng Thủy Động	spr\treasure\show_129.spr
+Lưỡng Thủy Động	181	1594	3013	199	188	Cuối một đạo lộ trong Lưỡng Thủy Động	spr\treasure\show_130.spr
+Lưỡng Thủy Động	181	1459	3080	181	192	Lối vào Vũ Di Sơn cạnh Lưỡng Thủy Động	spr\treasure\show_131.spr
+Lưỡng Thủy Động	181	1491	2955	186	184	Cuối một đạo lộ phía Tây của Lưỡng Thủy Động	spr\treasure\show_132.spr
+Lưỡng Thủy Động	181	1468	3048	183	190	Dưới một thùng gỗ trong phía Tây của Lưỡng Thủy Động	spr\treasure\show_133.spr
+Vũ Lăng sơn	70	1567	3173	195	198	Cửa vào Võ Di Sơn từ Ba Lăng Huyện	spr\treasure\show_134.spr
+Vũ Lăng sơn	70	1535	3086	191	192	Cạnh gốc cây trước của Bạch Thủy Động trên Vũ Di Sơn	spr\treasure\show_135.spr
+Vũ Lăng sơn	70	1770	3152	221	197	Mộc góc quẹo trên đạo lộ phía nam Vũ Lăng Sơn	spr\treasure\show_136.spr
+Vũ Lăng sơn	70	1728	3099	216	193	Mộc góc quẹo trên đạo lộ phía nam Vũ Lăng Sơn	spr\treasure\show_137.spr
+Vũ Lăng sơn	70	1864	3001	233	187	Mộc cây đại thụ phía đông Vũ Lăng Sơn	spr\treasure\show_138.spr
+Vũ Lăng sơn	70	1946	2932	243	183	Trước mê cung Bạch Thủy Động trên Vũ Lăng Sơn	spr\treasure\show_139.spr
+Vũ Lăng sơn	70	1760	2870	220	179	Cạnh bụi cỏ trước Đại Tù Động trên Vũ Lăng Sơn	spr\treasure\show_140.spr
+Vũ Lăng sơn	70	1643	2819	205	176	Một ngõ quẹo trước Đại Tù Động trên Vũ Lăng Sơn	spr\treasure\show_141.spr
+Vũ Lăng sơn	70	1272	2777	159	173	Cạnh một bụi tre trước mê cung Phục Lưu Động trên Vũ Lăng Sơn	spr\treasure\show_142.spr
+Lâm Du Quan	319	1909	3530	238	220	Trong một đống gạch vụn tại Lâm Du Quan	spr\treasure\show_143.spr
+Lâm Du Quan	319	1956	3686	244	230	Cạnh một khối đa ở Lâm Du Quan	spr\treasure\show_144.spr
+Lâm Du Quan	319	2019	3765	252	235	Dưới sơn nhai ở phía đông Lâm Du Quan	spr\treasure\show_145.spr
+Lâm Du Quan	319	2022	3672	252	229	Dưới một bụi cây khô tại Lâm Du Quan	spr\treasure\show_146.spr
+Lâm Du Quan	319	1944	3363	242	210	Cạnh một khối đa ở Lâm Du Quan	spr\treasure\show_147.spr
+Lâm Du Quan	319	1687	3331	210	208	Cạnh một đống gạch vụn ở Lâm Du Quan	spr\treasure\show_148.spr
+Lâm Du Quan	319	1625	3428	203	214	Cạnh bức tường thành ở Lâm Du Quan	spr\treasure\show_149.spr
+Lâm Du Quan	319	1891	3769	236	235	Bờ sông ở Lâm Du Quan	spr\treasure\show_150.spr
+Chân núi Trường Bạch	320	1205	2978	150	186	Phía hồ tây tại Trường Bạch Sơn Cước	spr\treasure\show_151.spr
+Chân núi Trường Bạch	320	1234	2854	154	178	Phía hồ tây tại Trường Bạch Sơn Cước	spr\treasure\show_152.spr
+Chân núi Trường Bạch	320	1261	2945	157	184	Phía hồ tây tại Trường Bạch Sơn Cước	spr\treasure\show_153.spr
+Chân núi Trường Bạch	320	1525	3087	190	192	Dưới một khối đá tại Trường Bạch Sơn Cước	spr\treasure\show_154.spr
+Chân núi Trường Bạch	320	1549	2937	193	183	Dưới một gốc cây đầy tuyết tại Trường Bạch Sơn Cước	spr\treasure\show_155.spr
+Chân núi Trường Bạch	320	1367	2554	170	159	Dưới một khối đá tại Trường Bạch Sơn Cước	spr\treasure\show_156.spr
+Chân núi Trường Bạch	320	1158	2585	144	161	Dưới một khối đá tại Trường Bạch Sơn Cước	spr\treasure\show_157.spr
+Chân núi Trường Bạch	320	1220	2246	152	140	Dưới một gốc cây đầy tuyết tại Trường Bạch Sơn Cước	spr\treasure\show_158.spr
+Trường Bạch sơn Bắc	322	1792	3233	224	202	Dưới một khối đá tại Trường Bạch Sơn Bắc Lộc	spr\treasure\show_159.spr
+Trường Bạch sơn Bắc	322	1890	3281	236	205	Dưới một khối đá tại Trường Bạch Sơn Bắc Lộc	spr\treasure\show_160.spr
+Trường Bạch sơn Bắc	322	1854	3546	231	221	Cạnh hồ nước tại Trường Bạch Sơn Bách Lộc	spr\treasure\show_161.spr
+Trường Bạch sơn Bắc	322	1783	3522	222	220	Cạnh hồ nước tại Trường Bạch Sơn Bách Lộc	spr\treasure\show_162.spr
+Trường Bạch sơn Bắc	322	1737	3545	217	221	Cạnh hồ nước tại Trường Bạch Sơn Bách Lộc	spr\treasure\show_163.spr
+Trường Bạch sơn Bắc	322	1699	3555	212	222	Cạnh hồ nước tại Trường Bạch Sơn Bách Lộc	spr\treasure\show_164.spr
+Trường Bạch sơn Bắc	322	1678	3571	209	223	Cạnh hồ nước tại Trường Bạch Sơn Bách Lộc	spr\treasure\show_165.spr
+Trường Bạch sơn Bắc	322	1660	3799	207	237	Dưới một khối đá tại Trường Bạch Sơn Bắc Lộc	spr\treasure\show_166.spr
+Trường Bạch sơn Bắc	322	1896	3950	237	246	Dưới một gốc cây đầy tuyết tại Trường Bạch Sơn Bắc Lộc	spr\treasure\show_167.spr
+Trường Bạch sơn Bắc	322	2053	3883	256	242	Dưới gốc cây đầy tuyết cạnh tường đá ở Trường Bạch Sơn Bắc Lộc	spr\treasure\show_168.spr
+Trường Bạch sơn Bắc	322	1794	3724	224	232	Dưới một tảng đá lớn tại Trường Bạch Sơn Bắc Lộc	spr\treasure\show_169.spr
+Trường Bạch sơn Bắc	322	1740	3716	217	232	Cạnh hồ nước tại Trường Bạch Sơn Bách Lộc	spr\treasure\show_170.spr

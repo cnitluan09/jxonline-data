@@ -1,0 +1,22 @@
+﻿Id	Name	StartDate	EndDate	Description	TaskGroup	TaskVersion	TaskIdSet
+1	Hoạt động để test	0	0				
+2	中秋活动(过期)	200909250000	200911100000	<dec><npc>Mùa hè nào nhiệt đến rồi, triều đình đang chuẩn bị không ít hoạt động làm đại hiệp không vui vẻ không nguôi, vị đại hiệp này có muốn tham gia thử xem không?			
+3	万宝箱（长期）	0	0	Vạn Bảo Rương			
+4	2009教师节（过期）	200911160000	201002020000	Hoạt động ngày nhà giáo Việt Nam			
+5	Kim bài đổi trang bị hoàng kim			Kim bài đổi trang bị hoàng kim			
+6	烽火宋金长期开放			Tống Kim rực lửa			
+7	摘叶子交帮贡献(过期)	200912110000	201001180000				
+8	Phần thưởng sau khi chuyển sinh đạt đến cấp 160 là phiên vũ	0	0				
+9	圣诞节活动(过期)	200912110000	201001180000				
+10	在线领奖（过期）	200912110000	201001250000	Online nhận thưởng			
+11	春节主题活动(过期)	201002040000	201003290000	春节主题活动			
+12	新年幡旗（过期）	201002040000	201003290000	Cây nêu đầu năm			
+13	Bản đồ mới						
+14	BigBoss			BigBoss			
+15	Hoạt động worldcup	201006100000	201006280000		10	1	
+16	试炼堂箱子	0	0				
+17	系统奖励调整箱子	0	0				
+18	资料片主题活动	201007090000	201008230000		3	2	
+19	资料片富贵锦盒活动	201007090000	211008230000		1	2	
+20	Hoạt động chúc phúc	201008160000	201008310000		10	2	
+21	Hoạt động trung thu 2010	201009200000	201010180000		11	1	

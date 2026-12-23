@@ -1,0 +1,2401 @@
+﻿PlatinaItem	Level	SkillNo	ActiveRate	Rate1	MagicIdx1	Rate2	MagicIdx2	Rate3	MagicIdx3	Comment
+0	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+0	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+0	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+0	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+0	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+0	5	2	100	3	167	0	168	0	169	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+0	6	2	100	95	167	5	168	0	169	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+0	7	2	100	0	167	100	168	0	169	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+0	8	2	100	0	167	100	168	0	169	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+0	9	2	100	0	167	0	168	100	169	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+1	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+1	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+1	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+1	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+1	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+1	5	2	100	3	126	0	127	0	128	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+1	6	2	100	95	126	5	127	0	128	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+1	7	2	100	0	126	100	127	0	128	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+1	8	2	100	0	126	100	127	0	128	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+1	9	2	100	0	126	0	127	100	128	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+2	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+2	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+2	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+2	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+2	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+2	5	2	100	3	98	0	99	0	100	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+2	6	2	100	95	98	5	99	0	100	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+2	7	2	100	0	98	100	99	0	100	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+2	8	2	100	0	98	100	99	0	100	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+2	9	2	100	0	98	0	99	100	100	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+3	5	1	100	95	1	5	2	0	3	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+3	6	1	100	50	1	50	2	0	3	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+3	7	1	100	0	1	100	2	0	3	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+3	8	1	100	0	1	50	2	50	3	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+3	9	1	100	0	1	0	2	100	3	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+3	5	2	100	3	23	0	24	0	25	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+3	6	2	100	95	23	5	24	0	25	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+3	7	2	100	0	23	100	24	0	25	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+3	8	2	100	0	23	100	24	0	25	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+3	9	2	100	0	23	0	24	100	25	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+4	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+4	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+4	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+4	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+4	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+4	5	2	100	3	98	0	99	0	100	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+4	6	2	100	95	98	5	99	0	100	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+4	7	2	100	0	98	100	99	0	100	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+4	8	2	100	0	98	100	99	0	100	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+4	9	2	100	0	98	0	99	100	100	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+5	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Phục Ma Tử Kim Côn
+5	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Phục Ma Tử Kim Côn
+5	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Phục Ma Tử Kim Côn
+5	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Phục Ma Tử Kim Côn
+5	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Phục Ma Tử Kim Côn
+5	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Phục Ma Tử Kim Côn
+5	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Phục Ma Tử Kim Côn
+5	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Phục Ma Tử Kim Côn
+5	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Phục Ma Tử Kim Côn
+5	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Phục Ma Tử Kim Côn
+6	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+6	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+6	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+6	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+6	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+6	5	2	100	3	101	0	102	0	103	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+6	6	2	100	95	101	5	102	0	103	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+6	7	2	100	0	101	100	102	0	103	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+6	8	2	100	0	101	100	102	0	103	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+6	9	2	100	0	101	0	102	100	103	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+7	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+7	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+7	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+7	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+7	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+7	5	2	100	3	101	0	102	0	103	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+7	6	2	100	95	101	5	102	0	103	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+7	7	2	100	0	101	100	102	0	103	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+7	8	2	100	0	101	100	102	0	103	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+7	9	2	100	0	101	0	102	100	103	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+8	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+8	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+8	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+8	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+8	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+8	5	2	100	3	170	0	171	0	172	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+8	6	2	100	95	170	5	171	0	172	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+8	7	2	100	0	170	100	171	0	172	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+8	8	2	100	0	170	100	171	0	172	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+8	9	2	100	0	170	0	171	100	172	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+9	5	1	100	95	1	5	2	0	3	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+9	6	1	100	50	1	50	2	0	3	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+9	7	1	100	0	1	100	2	0	3	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+9	8	1	100	0	1	50	2	50	3	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+9	9	1	100	0	1	0	2	100	3	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+9	5	2	100	3	173	0	174	0	175	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+9	6	2	100	95	173	5	174	0	175	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+9	7	2	100	0	173	100	174	0	175	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+9	8	2	100	0	173	100	174	0	175	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+9	9	2	100	0	173	0	174	100	175	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+10	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+10	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+10	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+10	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+10	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+10	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+10	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+10	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+10	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+10	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+11	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+11	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+11	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+11	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+11	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+11	5	2	100	3	104	0	105	0	106	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+11	6	2	100	95	104	5	105	0	106	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+11	7	2	100	0	104	100	105	0	106	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+11	8	2	100	0	104	100	105	0	106	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+11	9	2	100	0	104	0	105	100	106	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+12	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+12	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+12	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+12	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+12	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+12	5	2	100	3	104	0	105	0	106	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+12	6	2	100	95	104	5	105	0	106	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+12	7	2	100	0	104	100	105	0	106	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+12	8	2	100	0	104	100	105	0	106	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+12	9	2	100	0	104	0	105	100	106	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+13	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+13	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+13	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+13	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+13	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+13	5	2	100	3	179	0	180	0	181	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+13	6	2	100	95	179	5	180	0	181	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+13	7	2	100	0	179	100	180	0	181	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+13	8	2	100	0	179	100	180	0	181	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+13	9	2	100	0	179	0	180	100	181	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+14	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+14	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+14	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+14	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+14	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+14	5	2	100	3	176	0	177	0	178	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+14	6	2	100	95	176	5	177	0	178	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+14	7	2	100	0	176	100	177	0	178	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+14	8	2	100	0	176	100	177	0	178	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+14	9	2	100	0	176	0	177	100	178	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+15	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+15	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+15	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+15	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+15	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+15	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+15	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+15	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+15	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+15	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+16	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+16	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+16	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+16	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+16	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+16	5	2	100	3	89	0	90	0	91	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+16	6	2	100	95	89	5	90	0	91	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+16	7	2	100	0	89	100	90	0	91	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+16	8	2	100	0	89	100	90	0	91	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+16	9	2	100	0	89	0	90	100	91	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+17	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+17	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+17	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+17	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+17	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+17	5	2	100	3	185	0	186	0	187	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+17	6	2	100	95	185	5	186	0	187	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+17	7	2	100	0	185	100	186	0	187	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+17	8	2	100	0	185	100	186	0	187	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+17	9	2	100	0	185	0	186	100	187	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+18	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+18	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+18	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+18	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+18	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+18	5	2	100	3	129	0	130	0	131	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+18	6	2	100	95	129	5	130	0	131	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+18	7	2	100	0	129	100	130	0	131	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+18	8	2	100	0	129	100	130	0	131	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+18	9	2	100	0	129	0	130	100	131	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+19	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+19	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+19	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+19	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+19	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+19	5	2	100	3	89	0	90	0	91	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+19	6	2	100	95	89	5	90	0	91	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+19	7	2	100	0	89	100	90	0	91	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+19	8	2	100	0	89	100	90	0	91	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+19	9	2	100	0	89	0	90	100	91	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+20	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+20	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+20	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+20	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+20	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+20	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+20	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+20	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+20	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+20	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+21	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+21	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+21	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+21	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+21	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+21	5	2	100	3	92	0	93	0	94	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+21	6	2	100	95	92	5	93	0	94	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+21	7	2	100	0	92	100	93	0	94	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+21	8	2	100	0	92	100	93	0	94	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+21	9	2	100	0	92	0	93	100	94	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+22	5	1	100	95	1	5	2	0	3	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+22	6	1	100	50	1	50	2	0	3	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+22	7	1	100	0	1	100	2	0	3	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+22	8	1	100	0	1	50	2	50	3	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+22	9	1	100	0	1	0	2	100	3	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+22	5	2	100	3	182	0	183	0	184	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+22	6	2	100	95	182	5	183	0	184	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+22	7	2	100	0	182	100	183	0	184	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+22	8	2	100	0	182	100	183	0	184	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+22	9	2	100	0	182	0	183	100	184	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+23	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+23	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+23	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+23	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+23	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+23	5	2	100	3	188	0	189	0	190	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+23	6	2	100	95	188	5	189	0	190	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+23	7	2	100	0	188	100	189	0	190	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+23	8	2	100	0	188	100	189	0	190	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+23	9	2	100	0	188	0	189	100	190	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+24	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+24	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+24	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+24	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+24	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+24	5	2	100	3	92	0	93	0	94	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+24	6	2	100	95	92	5	93	0	94	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+24	7	2	100	0	92	100	93	0	94	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+24	8	2	100	0	92	100	93	0	94	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+24	9	2	100	0	92	0	93	100	94	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+25	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+25	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+25	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+25	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+25	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+25	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+25	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+25	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+25	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+25	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+26	5	1	100	95	1	5	2	0	3	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+26	6	1	100	50	1	50	2	0	3	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+26	7	1	100	0	1	100	2	0	3	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+26	8	1	100	0	1	50	2	50	3	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+26	9	1	100	0	1	0	2	100	3	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+26	5	2	100	3	191	0	192	0	193	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+26	6	2	100	95	191	5	192	0	193	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+26	7	2	100	0	191	100	192	0	193	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+26	8	2	100	0	191	100	192	0	193	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+26	9	2	100	0	191	0	192	100	193	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+27	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+27	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+27	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+27	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+27	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+27	5	2	100	3	95	0	96	0	97	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+27	6	2	100	95	95	5	96	0	97	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+27	7	2	100	0	95	100	96	0	97	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+27	8	2	100	0	95	100	96	0	97	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+27	9	2	100	0	95	0	96	100	97	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+28	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+28	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+28	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+28	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+28	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+28	5	2	100	3	95	0	96	0	97	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+28	6	2	100	95	95	5	96	0	97	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+28	7	2	100	0	95	100	96	0	97	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+28	8	2	100	0	95	100	96	0	97	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+28	9	2	100	0	95	0	96	100	97	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+29	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+29	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+29	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+29	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+29	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+29	5	2	100	3	194	0	195	0	196	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+29	6	2	100	95	194	5	195	0	196	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+29	7	2	100	0	194	100	195	0	196	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+29	8	2	100	0	194	100	195	0	196	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+29	9	2	100	0	194	0	195	100	196	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+30	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+30	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+30	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+30	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+30	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+30	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+30	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+30	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+30	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+30	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+31	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+31	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+31	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+31	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+31	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+31	5	2	100	3	71	0	72	0	73	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+31	6	2	100	95	71	5	72	0	73	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+31	7	2	100	0	71	100	72	0	73	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+31	8	2	100	0	71	100	72	0	73	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+31	9	2	100	0	71	0	72	100	73	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+32	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+32	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+32	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+32	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+32	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+32	5	2	100	3	71	0	72	0	73	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+32	6	2	100	95	71	5	72	0	73	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+32	7	2	100	0	71	100	72	0	73	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+32	8	2	100	0	71	100	72	0	73	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+32	9	2	100	0	71	0	72	100	73	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+33	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+33	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+33	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+33	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+33	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+33	5	2	100	3	132	0	133	0	134	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+33	6	2	100	95	132	5	133	0	134	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+33	7	2	100	0	132	100	133	0	134	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+33	8	2	100	0	132	100	133	0	134	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+33	9	2	100	0	132	0	133	100	134	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+34	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+34	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+34	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+34	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+34	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+34	5	2	100	3	233	0	234	0	235	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+34	6	2	100	95	233	5	234	0	235	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+34	7	2	100	0	233	100	234	0	235	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+34	8	2	100	0	233	100	234	0	235	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+34	9	2	100	0	233	0	234	100	235	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+35	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Ma Ma Ni Quán
+35	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Ma Ma Ni Quán
+35	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Ma Ma Ni Quán
+35	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Ma Ma Ni Quán
+35	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Ma Ma Ni Quán
+35	5	2	100	3	74	0	75	0	76	[Thiên Tứ] Vô Ma Ma Ni Quán
+35	6	2	100	95	74	5	75	0	76	[Thiên Tứ] Vô Ma Ma Ni Quán
+35	7	2	100	0	74	100	75	0	76	[Thiên Tứ] Vô Ma Ma Ni Quán
+35	8	2	100	0	74	100	75	0	76	[Thiên Tứ] Vô Ma Ma Ni Quán
+35	9	2	100	0	74	0	75	100	76	[Thiên Tứ] Vô Ma Ma Ni Quán
+36	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+36	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+36	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+36	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+36	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+36	5	2	100	3	74	0	75	0	76	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+36	6	2	100	95	74	5	75	0	76	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+36	7	2	100	0	74	100	75	0	76	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+36	8	2	100	0	74	100	75	0	76	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+36	9	2	100	0	74	0	75	100	76	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+37	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+37	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+37	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+37	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+37	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+37	5	2	100	3	37	0	159	0	160	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+37	6	2	100	95	37	5	159	0	160	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+37	7	2	100	0	37	100	159	0	160	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+37	8	2	100	0	37	100	159	0	160	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+37	9	2	100	0	37	0	159	100	160	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+38	5	1	100	95	36	5	38	0	39	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+38	6	1	100	50	36	50	38	0	39	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+38	7	1	100	0	36	100	38	0	39	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+38	8	1	100	0	36	50	38	50	39	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+38	9	1	100	0	36	0	38	100	39	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+38	5	2	100	3	138	0	139	0	140	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+38	6	2	100	95	138	5	139	0	140	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+38	7	2	100	0	138	100	139	0	140	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+38	8	2	100	0	138	100	139	0	140	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+38	9	2	100	0	138	0	139	100	140	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+39	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+39	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+39	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+39	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+39	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+39	5	2	100	3	135	0	136	0	137	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+39	6	2	100	95	135	5	136	0	137	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+39	7	2	100	0	135	100	136	0	137	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+39	8	2	100	0	135	100	136	0	137	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+39	9	2	100	0	135	0	136	100	137	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+42	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+42	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+42	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+42	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+42	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+42	5	2	100	3	287	0	288	0	289	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+42	6	2	100	95	287	5	288	0	289	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+42	7	2	100	0	287	100	288	0	289	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+42	8	2	100	0	287	100	288	0	289	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+42	9	2	100	0	287	0	288	100	289	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+45	5	1	100	95	24	5	25	0	163	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+45	6	1	100	50	24	50	25	0	163	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+45	7	1	100	0	24	100	25	0	163	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+45	8	1	100	0	24	50	25	50	163	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+45	9	1	100	0	24	0	25	100	163	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+45	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+45	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+45	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+45	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+45	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+46	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+46	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+46	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+46	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+46	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+46	5	2	100	3	110	0	111	0	112	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+46	6	2	100	95	110	5	111	0	112	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+46	7	2	100	0	110	100	111	0	112	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+46	8	2	100	0	110	100	111	0	112	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+46	9	2	100	0	110	0	111	100	112	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+47	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+47	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+47	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+47	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+47	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+47	5	2	100	3	110	0	111	0	112	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+47	6	2	100	95	110	5	111	0	112	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+47	7	2	100	0	110	100	111	0	112	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+47	8	2	100	0	110	100	111	0	112	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+47	9	2	100	0	110	0	111	100	112	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+48	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+48	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+48	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+48	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+48	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+48	5	2	100	3	144	0	145	0	146	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+48	6	2	100	95	144	5	145	0	146	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+48	7	2	100	0	144	100	145	0	146	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+48	8	2	100	0	144	100	145	0	146	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+48	9	2	100	0	144	0	145	100	146	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+49	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+49	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+49	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+49	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+49	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+49	5	2	100	3	239	0	240	0	241	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+49	6	2	100	95	239	5	240	0	241	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+49	7	2	100	0	239	100	240	0	241	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+49	8	2	100	0	239	100	240	0	241	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+49	9	2	100	0	239	0	240	100	241	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+50	5	1	100	95	159	5	160	0	11	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+50	6	1	100	50	159	50	160	0	11	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+50	7	1	100	0	159	100	160	0	11	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+50	8	1	100	0	159	50	160	50	11	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+50	9	1	100	0	159	0	160	100	11	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+50	5	2	100	3	11	0	161	0	162	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+50	6	2	100	95	11	5	161	0	162	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+50	7	2	100	0	11	100	161	0	162	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+50	8	2	100	0	11	100	161	0	162	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+50	9	2	100	0	11	0	161	100	162	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+51	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+51	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+51	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+51	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+51	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+51	5	2	100	3	107	0	108	0	109	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+51	6	2	100	95	107	5	108	0	109	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+51	7	2	100	0	107	100	108	0	109	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+51	8	2	100	0	107	100	108	0	109	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+51	9	2	100	0	107	0	108	100	109	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+52	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+52	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+52	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+52	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+52	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+52	5	2	100	3	141	0	142	0	143	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+52	6	2	100	95	141	5	142	0	143	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+52	7	2	100	0	141	100	142	0	143	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+52	8	2	100	0	141	100	142	0	143	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+52	9	2	100	0	141	0	142	100	143	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+53	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+53	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+53	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+53	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+53	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+53	5	2	100	3	107	0	108	0	109	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+53	6	2	100	95	107	5	108	0	109	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+53	7	2	100	0	107	100	108	0	109	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+53	8	2	100	0	107	100	108	0	109	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+53	9	2	100	0	107	0	108	100	109	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+54	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+54	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+54	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+54	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+54	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+54	5	2	100	3	236	0	237	0	238	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+54	6	2	100	95	236	5	237	0	238	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+54	7	2	100	0	236	100	237	0	238	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+54	8	2	100	0	236	100	237	0	238	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+54	9	2	100	0	236	0	237	100	238	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+55	5	1	100	95	4	5	5	0	6	[Thiên Tứ] U Lung Kim Xà Phát Đái
+55	6	1	100	50	4	50	5	0	6	[Thiên Tứ] U Lung Kim Xà Phát Đái
+55	7	1	100	0	4	100	5	0	6	[Thiên Tứ] U Lung Kim Xà Phát Đái
+55	8	1	100	0	4	50	5	50	6	[Thiên Tứ] U Lung Kim Xà Phát Đái
+55	9	1	100	0	4	0	5	100	6	[Thiên Tứ] U Lung Kim Xà Phát Đái
+55	5	2	100	3	80	0	81	0	82	[Thiên Tứ] U Lung Kim Xà Phát Đái
+55	6	2	100	95	80	5	81	0	82	[Thiên Tứ] U Lung Kim Xà Phát Đái
+55	7	2	100	0	80	100	81	0	82	[Thiên Tứ] U Lung Kim Xà Phát Đái
+55	8	2	100	0	80	100	81	0	82	[Thiên Tứ] U Lung Kim Xà Phát Đái
+55	9	2	100	0	80	0	81	100	82	[Thiên Tứ] U Lung Kim Xà Phát Đái
+56	5	1	100	95	4	5	5	0	6	[Thiên Tứ] U Lung Xích Yết Mật Trang
+56	6	1	100	50	4	50	5	0	6	[Thiên Tứ] U Lung Xích Yết Mật Trang
+56	7	1	100	0	4	100	5	0	6	[Thiên Tứ] U Lung Xích Yết Mật Trang
+56	8	1	100	0	4	50	5	50	6	[Thiên Tứ] U Lung Xích Yết Mật Trang
+56	9	1	100	0	4	0	5	100	6	[Thiên Tứ] U Lung Xích Yết Mật Trang
+56	5	2	100	3	80	0	81	0	82	[Thiên Tứ] U Lung Xích Yết Mật Trang
+56	6	2	100	95	80	5	81	0	82	[Thiên Tứ] U Lung Xích Yết Mật Trang
+56	7	2	100	0	80	100	81	0	82	[Thiên Tứ] U Lung Xích Yết Mật Trang
+56	8	2	100	0	80	100	81	0	82	[Thiên Tứ] U Lung Xích Yết Mật Trang
+56	9	2	100	0	80	0	81	100	82	[Thiên Tứ] U Lung Xích Yết Mật Trang
+57	5	1	100	95	4	5	5	0	6	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+57	6	1	100	50	4	50	5	0	6	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+57	7	1	100	0	4	100	5	0	6	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+57	8	1	100	0	4	50	5	50	6	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+57	9	1	100	0	4	0	5	100	6	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+57	5	2	100	3	230	0	231	0	232	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+57	6	2	100	95	230	5	231	0	232	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+57	7	2	100	0	230	100	231	0	232	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+57	8	2	100	0	230	100	231	0	232	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+57	9	2	100	0	230	0	231	100	232	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+58	5	1	100	95	40	5	41	0	42	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+58	6	1	100	50	40	50	41	0	42	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+58	7	1	100	0	40	100	41	0	42	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+58	8	1	100	0	40	50	41	50	42	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+58	9	1	100	0	40	0	41	100	42	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+58	5	2	100	3	227	0	228	0	229	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+58	6	2	100	95	227	5	228	0	229	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+58	7	2	100	0	227	100	228	0	229	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+58	8	2	100	0	227	100	228	0	229	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+58	9	2	100	0	227	0	228	100	229	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+59	5	1	100	95	4	5	5	0	6	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+59	6	1	100	50	4	50	5	0	6	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+59	7	1	100	0	4	100	5	0	6	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+59	8	1	100	0	4	50	5	50	6	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+59	9	1	100	0	4	0	5	100	6	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+59	5	2	100	3	41	0	42	0	43	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+59	6	2	100	95	41	5	42	0	43	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+59	7	2	100	0	41	100	42	0	43	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+59	8	2	100	0	41	100	42	0	43	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+59	9	2	100	0	41	0	42	100	43	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+60	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+60	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+60	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+60	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+60	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+60	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+60	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+60	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+60	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+60	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+61	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Minh ảo U Độc ám Y
+61	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Minh ảo U Độc ám Y
+61	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Minh ảo U Độc ám Y
+61	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Minh ảo U Độc ám Y
+61	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Minh ảo U Độc ám Y
+61	5	2	100	3	224	0	225	0	226	[Thiên Tứ] Minh ảo U Độc ám Y
+61	6	2	100	95	224	5	225	0	226	[Thiên Tứ] Minh ảo U Độc ám Y
+61	7	2	100	0	224	100	225	0	226	[Thiên Tứ] Minh ảo U Độc ám Y
+61	8	2	100	0	224	100	225	0	226	[Thiên Tứ] Minh ảo U Độc ám Y
+61	9	2	100	0	224	0	225	100	226	[Thiên Tứ] Minh ảo U Độc ám Y
+62	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+62	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+62	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+62	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+62	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+62	5	2	100	3	221	0	222	0	223	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+62	6	2	100	95	221	5	222	0	223	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+62	7	2	100	0	221	100	222	0	223	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+62	8	2	100	0	221	100	222	0	223	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+62	9	2	100	0	221	0	222	100	223	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+63	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+63	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+63	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+63	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+63	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+63	5	2	100	3	77	0	78	0	79	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+63	6	2	100	95	77	5	78	0	79	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+63	7	2	100	0	77	100	78	0	79	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+63	8	2	100	0	77	100	78	0	79	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+63	9	2	100	0	77	0	78	100	79	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+64	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+64	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+64	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+64	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+64	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+64	5	2	100	3	77	0	78	0	79	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+64	6	2	100	95	77	5	78	0	79	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+64	7	2	100	0	77	100	78	0	79	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+64	8	2	100	0	77	100	78	0	79	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+64	9	2	100	0	77	0	78	100	79	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+67	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+67	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+67	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+67	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+67	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+67	5	2	100	3	218	0	219	0	220	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+67	6	2	100	95	218	5	219	0	220	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+67	7	2	100	0	218	100	219	0	220	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+67	8	2	100	0	218	100	219	0	220	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+67	9	2	100	0	218	0	219	100	220	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+70	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+70	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+70	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+70	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+70	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+70	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+70	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+70	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+70	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+70	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+71	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+71	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+71	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+71	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+71	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+71	5	2	100	3	200	0	201	0	202	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+71	6	2	100	95	200	5	201	0	202	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+71	7	2	100	0	200	100	201	0	202	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+71	8	2	100	0	200	100	201	0	202	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+71	9	2	100	0	200	0	201	100	202	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+72	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+72	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+72	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+72	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+72	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+72	5	2	100	3	62	0	63	0	64	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+72	6	2	100	95	62	5	63	0	64	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+72	7	2	100	0	62	100	63	0	64	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+72	8	2	100	0	62	100	63	0	64	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+72	9	2	100	0	62	0	63	100	64	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+73	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+73	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+73	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+73	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+73	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+73	5	2	100	3	197	0	198	0	199	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+73	6	2	100	95	197	5	198	0	199	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+73	7	2	100	0	197	100	198	0	199	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+73	8	2	100	0	197	100	198	0	199	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+73	9	2	100	0	197	0	198	100	199	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+74	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+74	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+74	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+74	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+74	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+74	5	2	100	3	62	0	63	0	64	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+74	6	2	100	95	62	5	63	0	64	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+74	7	2	100	0	62	100	63	0	64	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+74	8	2	100	0	62	100	63	0	64	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+74	9	2	100	0	62	0	63	100	64	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+75	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+75	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+75	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+75	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+75	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+75	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+75	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+75	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+75	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+75	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+76	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+76	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+76	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+76	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+76	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+76	5	2	100	3	68	0	69	0	70	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+76	6	2	100	95	68	5	69	0	70	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+76	7	2	100	0	68	100	69	0	70	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+76	8	2	100	0	68	100	69	0	70	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+76	9	2	100	0	68	0	69	100	70	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+77	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+77	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+77	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+77	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+77	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+77	5	2	100	3	212	0	213	0	214	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+77	6	2	100	95	212	5	213	0	214	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+77	7	2	100	0	212	100	213	0	214	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+77	8	2	100	0	212	100	213	0	214	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+77	9	2	100	0	212	0	213	100	214	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+78	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+78	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+78	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+78	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+78	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+78	5	2	100	3	215	0	216	0	217	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+78	6	2	100	95	215	5	216	0	217	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+78	7	2	100	0	215	100	216	0	217	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+78	8	2	100	0	215	100	216	0	217	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+78	9	2	100	0	215	0	216	100	217	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+79	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+79	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+79	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+79	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+79	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+79	5	2	100	3	215	0	216	0	217	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+79	6	2	100	95	215	5	216	0	217	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+79	7	2	100	0	215	100	216	0	217	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+79	8	2	100	0	215	100	216	0	217	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+79	9	2	100	0	215	0	216	100	217	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+80	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+80	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+80	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+80	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+80	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+80	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+80	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+80	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+80	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+80	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+81	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+81	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+81	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+81	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+81	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+81	5	2	100	3	65	0	66	0	67	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+81	6	2	100	95	65	5	66	0	67	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+81	7	2	100	0	65	100	66	0	67	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+81	8	2	100	0	65	100	66	0	67	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+81	9	2	100	0	65	0	66	100	67	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+82	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+82	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+82	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+82	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+82	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+82	5	2	100	3	65	0	66	0	67	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+82	6	2	100	95	65	5	66	0	67	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+82	7	2	100	0	65	100	66	0	67	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+82	8	2	100	0	65	100	66	0	67	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+82	9	2	100	0	65	0	66	100	67	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+83	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+83	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+83	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+83	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+83	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+83	5	2	100	3	206	0	207	0	208	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+83	6	2	100	95	206	5	207	0	208	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+83	7	2	100	0	206	100	207	0	208	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+83	8	2	100	0	206	100	207	0	208	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+83	9	2	100	0	206	0	207	100	208	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+84	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+84	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+84	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+84	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+84	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+84	5	2	100	3	209	0	210	0	211	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+84	6	2	100	95	209	5	210	0	211	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+84	7	2	100	0	209	100	210	0	211	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+84	8	2	100	0	209	100	210	0	211	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+84	9	2	100	0	209	0	210	100	211	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+87	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+87	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+87	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+87	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+87	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+87	5	2	100	3	203	0	204	0	205	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+87	6	2	100	95	203	5	204	0	205	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+87	7	2	100	0	203	100	204	0	205	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+87	8	2	100	0	203	100	204	0	205	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+87	9	2	100	0	203	0	204	100	205	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+90	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+90	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+90	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+90	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+90	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+90	5	2	100	3	53	0	54	0	55	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+90	6	2	100	95	53	5	54	0	55	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+90	7	2	100	0	53	100	54	0	55	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+90	8	2	100	0	53	100	54	0	55	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+90	9	2	100	0	53	0	54	100	55	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+91	5	1	100	95	31	5	34	0	35	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+91	6	1	100	50	31	50	34	0	35	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+91	7	1	100	0	31	100	34	0	35	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+91	8	1	100	0	31	50	34	50	35	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+91	9	1	100	0	31	0	34	100	35	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+91	5	2	100	3	33	0	14	0	15	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+91	6	2	100	95	33	5	14	0	15	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+91	7	2	100	0	33	100	14	0	15	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+91	8	2	100	0	33	100	14	0	15	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+91	9	2	100	0	33	0	14	100	15	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+92	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+92	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+92	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+92	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+92	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+92	5	2	100	3	53	0	54	0	55	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+92	6	2	100	95	53	5	54	0	55	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+92	7	2	100	0	53	100	54	0	55	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+92	8	2	100	0	53	100	54	0	55	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+92	9	2	100	0	53	0	54	100	55	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+93	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+93	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+93	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+93	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+93	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+93	5	2	100	3	150	0	151	0	152	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+93	6	2	100	95	150	5	151	0	152	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+93	7	2	100	0	150	100	151	0	152	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+93	8	2	100	0	150	100	151	0	152	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+93	9	2	100	0	150	0	151	100	152	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+94	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+94	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+94	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+94	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+94	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+94	5	2	100	3	248	0	249	0	250	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+94	6	2	100	95	248	5	249	0	250	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+94	7	2	100	0	248	100	249	0	250	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+94	8	2	100	0	248	100	249	0	250	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+94	9	2	100	0	248	0	249	100	250	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+95	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+95	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+95	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+95	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+95	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+95	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+95	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+95	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+95	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+95	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+96	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+96	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+96	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+96	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+96	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+96	5	2	100	3	50	0	51	0	52	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+96	6	2	100	95	50	5	51	0	52	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+96	7	2	100	0	50	100	51	0	52	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+96	8	2	100	0	50	100	51	0	52	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+96	9	2	100	0	50	0	51	100	52	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+97	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+97	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+97	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+97	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+97	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+97	5	2	100	3	245	0	246	0	247	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+97	6	2	100	95	245	5	246	0	247	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+97	7	2	100	0	245	100	246	0	247	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+97	8	2	100	0	245	100	246	0	247	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+97	9	2	100	0	245	0	246	100	247	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+98	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+98	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+98	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+98	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+98	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+98	5	2	100	3	50	0	51	0	52	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+98	6	2	100	95	50	5	51	0	52	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+98	7	2	100	0	50	100	51	0	52	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+98	8	2	100	0	50	100	51	0	52	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+98	9	2	100	0	50	0	51	100	52	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+99	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+99	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+99	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+99	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+99	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+99	5	2	100	3	242	0	243	0	244	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+99	6	2	100	95	242	5	243	0	244	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+99	7	2	100	0	242	100	243	0	244	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+99	8	2	100	0	242	100	243	0	244	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+99	9	2	100	0	242	0	243	100	244	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+100	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+100	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+100	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+100	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+100	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+100	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+100	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+100	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+100	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+100	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+101	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+101	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+101	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+101	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+101	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+101	5	2	100	3	83	0	84	0	85	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+101	6	2	100	95	83	5	84	0	85	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+101	7	2	100	0	83	100	84	0	85	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+101	8	2	100	0	83	100	84	0	85	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+101	9	2	100	0	83	0	84	100	85	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+102	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+102	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+102	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+102	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+102	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+102	5	2	100	3	257	0	258	0	259	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+102	6	2	100	95	257	5	258	0	259	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+102	7	2	100	0	257	100	258	0	259	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+102	8	2	100	0	257	100	258	0	259	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+102	9	2	100	0	257	0	258	100	259	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+103	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+103	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+103	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+103	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+103	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+103	5	2	100	3	83	0	84	0	85	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+103	6	2	100	95	83	5	84	0	85	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+103	7	2	100	0	83	100	84	0	85	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+103	8	2	100	0	83	100	84	0	85	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+103	9	2	100	0	83	0	84	100	85	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+104	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+104	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+104	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+104	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+104	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+104	5	2	100	3	254	0	255	0	256	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+104	6	2	100	95	254	5	255	0	256	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+104	7	2	100	0	254	100	255	0	256	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+104	8	2	100	0	254	100	255	0	256	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+104	9	2	100	0	254	0	255	100	256	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+108	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+108	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+108	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+108	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+108	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+108	5	2	100	3	251	0	252	0	253	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+108	6	2	100	95	251	5	252	0	253	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+108	7	2	100	0	251	100	252	0	253	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+108	8	2	100	0	251	100	252	0	253	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+108	9	2	100	0	251	0	252	100	253	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+110	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+110	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+110	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+110	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+110	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+110	5	2	100	3	263	0	264	0	265	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+110	6	2	100	95	263	5	264	0	265	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+110	7	2	100	0	263	100	264	0	265	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+110	8	2	100	0	263	100	264	0	265	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+110	9	2	100	0	263	0	264	100	265	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+111	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+111	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+111	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+111	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+111	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+111	5	2	100	3	86	0	87	0	88	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+111	6	2	100	95	86	5	87	0	88	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+111	7	2	100	0	86	100	87	0	88	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+111	8	2	100	0	86	100	87	0	88	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+111	9	2	100	0	86	0	87	100	88	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+112	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+112	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+112	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+112	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+112	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+112	5	2	100	3	260	0	261	0	262	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+112	6	2	100	95	260	5	261	0	262	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+112	7	2	100	0	260	100	261	0	262	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+112	8	2	100	0	260	100	261	0	262	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+112	9	2	100	0	260	0	261	100	262	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+113	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+113	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+113	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+113	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+113	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+113	5	2	100	3	32	0	34	0	35	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+113	6	2	100	95	32	5	34	0	35	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+113	7	2	100	0	32	100	34	0	35	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+113	8	2	100	0	32	100	34	0	35	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+113	9	2	100	0	32	0	34	100	35	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+114	5	1	100	95	30	5	32	0	14	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+114	6	1	100	50	30	50	32	0	14	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+114	7	1	100	0	30	100	32	0	14	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+114	8	1	100	0	30	50	32	50	14	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+114	9	1	100	0	30	0	32	100	14	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+114	5	2	100	3	86	0	87	0	88	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+114	6	2	100	95	86	5	87	0	88	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+114	7	2	100	0	86	100	87	0	88	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+114	8	2	100	0	86	100	87	0	88	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+114	9	2	100	0	86	0	87	100	88	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+115	5	1	100	95	26	5	28	0	29	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+115	6	1	100	50	26	50	28	0	29	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+115	7	1	100	0	26	100	28	0	29	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+115	8	1	100	0	26	50	28	50	29	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+115	9	1	100	0	26	0	28	100	29	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+115	5	2	100	3	116	0	117	0	118	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+115	6	2	100	95	116	5	117	0	118	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+115	7	2	100	0	116	100	117	0	118	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+115	8	2	100	0	116	100	117	0	118	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+115	9	2	100	0	116	0	117	100	118	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+116	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+116	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+116	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+116	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+116	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+116	5	2	100	3	116	0	117	0	118	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+116	6	2	100	95	116	5	117	0	118	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+116	7	2	100	0	116	100	117	0	118	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+116	8	2	100	0	116	100	117	0	118	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+116	9	2	100	0	116	0	117	100	118	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+117	5	1	100	95	164	5	165	0	166	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+117	6	1	100	50	164	50	165	0	166	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+117	7	1	100	0	164	100	165	0	166	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+117	8	1	100	0	164	50	165	50	166	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+117	9	1	100	0	164	0	165	100	166	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+117	5	2	100	3	156	0	157	0	158	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+117	6	2	100	95	156	5	157	0	158	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+117	7	2	100	0	156	100	157	0	158	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+117	8	2	100	0	156	100	157	0	158	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+117	9	2	100	0	156	0	157	100	158	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+118	5	1	100	95	164	5	165	0	166	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+118	6	1	100	50	164	50	165	0	166	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+118	7	1	100	0	164	100	165	0	166	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+118	8	1	100	0	164	50	165	50	166	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+118	9	1	100	0	164	0	165	100	166	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+118	5	2	100	3	27	0	17	0	18	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+118	6	2	100	95	27	5	17	0	18	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+118	7	2	100	0	27	100	17	0	18	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+118	8	2	100	0	27	100	17	0	18	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+118	9	2	100	0	27	0	17	100	18	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+119	5	1	100	95	164	5	165	0	166	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+119	6	1	100	50	164	50	165	0	166	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+119	7	1	100	0	164	100	165	0	166	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+119	8	1	100	0	164	50	165	50	166	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+119	9	1	100	0	164	0	165	100	166	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+119	5	2	100	3	269	0	270	0	271	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+119	6	2	100	95	269	5	270	0	271	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+119	7	2	100	0	269	100	270	0	271	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+119	8	2	100	0	269	100	270	0	271	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+119	9	2	100	0	269	0	270	100	271	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+120	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+120	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+120	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+120	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+120	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+120	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+120	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+120	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+120	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+120	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+121	5	1	100	95	164	5	165	0	166	[Thiên Tứ] Cập Phong Tam Thanh Phù
+121	6	1	100	50	164	50	165	0	166	[Thiên Tứ] Cập Phong Tam Thanh Phù
+121	7	1	100	0	164	100	165	0	166	[Thiên Tứ] Cập Phong Tam Thanh Phù
+121	8	1	100	0	164	50	165	50	166	[Thiên Tứ] Cập Phong Tam Thanh Phù
+121	9	1	100	0	164	0	165	100	166	[Thiên Tứ] Cập Phong Tam Thanh Phù
+121	5	2	100	3	153	0	154	0	155	[Thiên Tứ] Cập Phong Tam Thanh Phù
+121	6	2	100	95	153	5	154	0	155	[Thiên Tứ] Cập Phong Tam Thanh Phù
+121	7	2	100	0	153	100	154	0	155	[Thiên Tứ] Cập Phong Tam Thanh Phù
+121	8	2	100	0	153	100	154	0	155	[Thiên Tứ] Cập Phong Tam Thanh Phù
+121	9	2	100	0	153	0	154	100	155	[Thiên Tứ] Cập Phong Tam Thanh Phù
+122	5	1	100	95	164	5	165	0	166	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+122	6	1	100	50	164	50	165	0	166	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+122	7	1	100	0	164	100	165	0	166	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+122	8	1	100	0	164	50	165	50	166	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+122	9	1	100	0	164	0	165	100	166	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+122	5	2	100	3	113	0	114	0	115	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+122	6	2	100	95	113	5	114	0	115	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+122	7	2	100	0	113	100	114	0	115	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+122	8	2	100	0	113	100	114	0	115	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+122	9	2	100	0	113	0	114	100	115	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+123	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+123	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+123	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+123	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+123	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+123	5	2	100	3	113	0	114	0	115	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+123	6	2	100	95	113	5	114	0	115	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+123	7	2	100	0	113	100	114	0	115	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+123	8	2	100	0	113	100	114	0	115	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+123	9	2	100	0	113	0	114	100	115	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+124	5	1	100	95	164	5	165	0	166	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+124	6	1	100	50	164	50	165	0	166	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+124	7	1	100	0	164	100	165	0	166	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+124	8	1	100	0	164	50	165	50	166	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+124	9	1	100	0	164	0	165	100	166	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+124	5	2	100	3	266	0	267	0	268	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+124	6	2	100	95	266	5	267	0	268	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+124	7	2	100	0	266	100	267	0	268	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+124	8	2	100	0	266	100	267	0	268	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+124	9	2	100	0	266	0	267	100	268	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+125	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+125	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+125	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+125	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+125	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+125	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+125	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+125	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+125	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+125	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+126	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+126	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+126	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+126	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+126	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+126	5	2	100	3	59	0	60	0	61	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+126	6	2	100	95	59	5	60	0	61	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+126	7	2	100	0	59	100	60	0	61	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+126	8	2	100	0	59	100	60	0	61	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+126	9	2	100	0	59	0	60	100	61	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+127	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+127	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+127	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+127	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+127	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+127	5	2	100	3	59	0	60	0	61	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+127	6	2	100	95	59	5	60	0	61	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+127	7	2	100	0	59	100	60	0	61	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+127	8	2	100	0	59	100	60	0	61	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+127	9	2	100	0	59	0	60	100	61	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+128	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+128	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+128	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+128	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+128	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+128	5	2	100	3	281	0	282	0	283	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+128	6	2	100	95	281	5	282	0	283	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+128	7	2	100	0	281	100	282	0	283	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+128	8	2	100	0	281	100	282	0	283	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+128	9	2	100	0	281	0	282	100	283	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+129	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+129	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+129	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+129	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+129	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+129	5	2	100	3	278	0	279	0	280	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+129	6	2	100	95	278	5	279	0	280	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+129	7	2	100	0	278	100	279	0	280	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+129	8	2	100	0	278	100	279	0	280	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+129	9	2	100	0	278	0	279	100	280	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+130	5	1	100	95	26	5	28	0	29	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+130	6	1	100	50	26	50	28	0	29	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+130	7	1	100	0	26	100	28	0	29	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+130	8	1	100	0	26	50	28	50	29	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+130	9	1	100	0	26	0	28	100	29	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+130	5	2	100	3	27	0	17	0	18	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+130	6	2	100	95	27	5	17	0	18	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+130	7	2	100	0	27	100	17	0	18	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+130	8	2	100	0	27	100	17	0	18	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+130	9	2	100	0	27	0	17	100	18	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+131	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+131	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+131	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+131	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+131	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+131	5	2	100	3	56	0	57	0	58	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+131	6	2	100	95	56	5	57	0	58	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+131	7	2	100	0	56	100	57	0	58	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+131	8	2	100	0	56	100	57	0	58	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+131	9	2	100	0	56	0	57	100	58	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+132	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+132	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+132	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+132	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+132	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+132	5	2	100	3	275	0	276	0	277	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+132	6	2	100	95	275	5	276	0	277	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+132	7	2	100	0	275	100	276	0	277	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+132	8	2	100	0	275	100	276	0	277	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+132	9	2	100	0	275	0	276	100	277	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+133	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+133	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+133	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+133	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+133	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+133	5	2	100	3	56	0	57	0	58	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+133	6	2	100	95	56	5	57	0	58	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+133	7	2	100	0	56	100	57	0	58	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+133	8	2	100	0	56	100	57	0	58	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+133	9	2	100	0	56	0	57	100	58	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+134	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+134	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+134	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+134	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+134	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+134	5	2	100	3	272	0	273	0	274	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+134	6	2	100	95	272	5	273	0	274	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+134	7	2	100	0	272	100	273	0	274	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+134	8	2	100	0	272	100	273	0	274	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+134	9	2	100	0	272	0	273	100	274	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+137	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+137	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+137	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+137	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+137	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+137	5	2	100	3	284	0	285	0	286	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+137	6	2	100	95	284	5	285	0	286	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+137	7	2	100	0	284	100	285	0	286	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+137	8	2	100	0	284	100	285	0	286	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+137	9	2	100	0	284	0	285	100	286	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+904	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+904	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+904	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+904	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+904	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+904	5	2	100	3	167	0	168	0	169	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+904	6	2	100	95	167	5	168	0	169	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+904	7	2	100	0	167	100	168	0	169	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+904	8	2	100	0	167	100	168	0	169	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+904	9	2	100	0	167	0	168	100	169	[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão
+905	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+905	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+905	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+905	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+905	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+905	5	2	100	3	126	0	127	0	128	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+905	6	2	100	95	126	5	127	0	128	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+905	7	2	100	0	126	100	127	0	128	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+905	8	2	100	0	126	100	127	0	128	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+905	9	2	100	0	126	0	127	100	128	[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa
+906	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+906	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+906	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+906	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+906	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+906	5	2	100	3	98	0	99	0	100	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+906	6	2	100	95	98	5	99	0	100	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+906	7	2	100	0	98	100	99	0	100	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+906	8	2	100	0	98	100	99	0	100	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+906	9	2	100	0	98	0	99	100	100	[Thiên Tứ] Mộng Long Huyền Ti Phát Đái
+907	5	1	100	95	1	5	2	0	3	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+907	6	1	100	50	1	50	2	0	3	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+907	7	1	100	0	1	100	2	0	3	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+907	8	1	100	0	1	50	2	50	3	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+907	9	1	100	0	1	0	2	100	3	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+907	5	2	100	3	23	0	24	0	25	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+907	6	2	100	95	23	5	24	0	25	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+907	7	2	100	0	23	100	24	0	25	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+907	8	2	100	0	23	100	24	0	25	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+907	9	2	100	0	23	0	24	100	25	[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội
+908	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+908	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+908	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+908	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+908	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+908	5	2	100	3	98	0	99	0	100	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+908	6	2	100	95	98	5	99	0	100	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+908	7	2	100	0	98	100	99	0	100	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+908	8	2	100	0	98	100	99	0	100	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+908	9	2	100	0	98	0	99	100	100	[Thiên Tứ] Mộng Long Đạt Ma Tăng hài
+909	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Phục Ma Tử Kim Côn
+909	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Phục Ma Tử Kim Côn
+909	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Phục Ma Tử Kim Côn
+909	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Phục Ma Tử Kim Côn
+909	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Phục Ma Tử Kim Côn
+909	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Phục Ma Tử Kim Côn
+909	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Phục Ma Tử Kim Côn
+909	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Phục Ma Tử Kim Côn
+909	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Phục Ma Tử Kim Côn
+909	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Phục Ma Tử Kim Côn
+910	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+910	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+910	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+910	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+910	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+910	5	2	100	3	101	0	102	0	103	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+910	6	2	100	95	101	5	102	0	103	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+910	7	2	100	0	101	100	102	0	103	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+910	8	2	100	0	101	100	102	0	103	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+910	9	2	100	0	101	0	102	100	103	[Thiên Tứ] Phục Ma Huyền Hoàng Cà Sa
+911	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+911	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+911	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+911	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+911	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+911	5	2	100	3	101	0	102	0	103	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+911	6	2	100	95	101	5	102	0	103	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+911	7	2	100	0	101	100	102	0	103	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+911	8	2	100	0	101	100	102	0	103	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+911	9	2	100	0	101	0	102	100	103	[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều
+912	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+912	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+912	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+912	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+912	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+912	5	2	100	3	170	0	171	0	172	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+912	6	2	100	95	170	5	171	0	172	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+912	7	2	100	0	170	100	171	0	172	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+912	8	2	100	0	170	100	171	0	172	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+912	9	2	100	0	170	0	171	100	172	[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu
+913	5	1	100	95	1	5	2	0	3	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+913	6	1	100	50	1	50	2	0	3	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+913	7	1	100	0	1	100	2	0	3	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+913	8	1	100	0	1	50	2	50	3	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+913	9	1	100	0	1	0	2	100	3	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+913	5	2	100	3	173	0	174	0	175	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+913	6	2	100	95	173	5	174	0	175	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+913	7	2	100	0	173	100	174	0	175	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+913	8	2	100	0	173	100	174	0	175	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+913	9	2	100	0	173	0	174	100	175	[Thiên Tứ] Phục Ma Phổ Độ Tăng Hài
+914	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+914	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+914	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+914	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+914	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+914	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+914	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+914	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+914	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+914	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Tứ Không Giáng Ma Giới Đao
+915	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+915	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+915	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+915	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+915	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+915	5	2	100	3	104	0	105	0	106	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+915	6	2	100	95	104	5	105	0	106	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+915	7	2	100	0	104	100	105	0	106	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+915	8	2	100	0	104	100	105	0	106	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+915	9	2	100	0	104	0	105	100	106	[Thiên Tứ] Tứ Không Tử Kim Cà Sa
+916	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+916	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+916	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+916	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+916	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+916	5	2	100	3	104	0	105	0	106	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+916	6	2	100	95	104	5	105	0	106	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+916	7	2	100	0	104	100	105	0	106	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+916	8	2	100	0	104	100	105	0	106	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+916	9	2	100	0	104	0	105	100	106	[Thiên Tứ] Tứ Không Hộ Pháp Yêu Đái
+917	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+917	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+917	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+917	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+917	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+917	5	2	100	3	179	0	180	0	181	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+917	6	2	100	95	179	5	180	0	181	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+917	7	2	100	0	179	100	180	0	181	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+917	8	2	100	0	179	100	180	0	181	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+917	9	2	100	0	179	0	180	100	181	[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển
+918	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+918	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+918	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+918	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+918	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+918	5	2	100	3	176	0	177	0	178	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+918	6	2	100	95	176	5	177	0	178	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+918	7	2	100	0	176	100	177	0	178	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+918	8	2	100	0	176	100	177	0	178	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+918	9	2	100	0	176	0	177	100	178	[Thiên Tứ] Tứ Không Giới Luật Pháp Giới
+919	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+919	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+919	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+919	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+919	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+919	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+919	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+919	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+919	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+919	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy
+920	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+920	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+920	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+920	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+920	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+920	5	2	100	3	89	0	90	0	91	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+920	6	2	100	95	89	5	90	0	91	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+920	7	2	100	0	89	100	90	0	91	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+920	8	2	100	0	89	100	90	0	91	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+920	9	2	100	0	89	0	90	100	91	[Thiên Tứ] Hám Thiên Vũ Thần Tương Kim Giáp
+921	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+921	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+921	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+921	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+921	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+921	5	2	100	3	185	0	186	0	187	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+921	6	2	100	95	185	5	186	0	187	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+921	7	2	100	0	185	100	186	0	187	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+921	8	2	100	0	185	100	186	0	187	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+921	9	2	100	0	185	0	186	100	187	[Thiên Tứ] Hám Thiên Uy Vũ Thúc Yêu Hoàn
+922	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+922	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+922	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+922	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+922	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+922	5	2	100	3	129	0	130	0	131	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+922	6	2	100	95	129	5	130	0	131	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+922	7	2	100	0	129	100	130	0	131	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+922	8	2	100	0	129	100	130	0	131	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+922	9	2	100	0	129	0	130	100	131	[Thiên Tứ] Hám Thiên Hổ Đầu Khẩn Thúc Uyển
+923	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+923	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+923	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+923	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+923	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+923	5	2	100	3	89	0	90	0	91	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+923	6	2	100	95	89	5	90	0	91	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+923	7	2	100	0	89	100	90	0	91	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+923	8	2	100	0	89	100	90	0	91	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+923	9	2	100	0	89	0	90	100	91	[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa
+924	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+924	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+924	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+924	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+924	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+924	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+924	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+924	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+924	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+924	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương
+925	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+925	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+925	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+925	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+925	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+925	5	2	100	3	92	0	93	0	94	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+925	6	2	100	95	92	5	93	0	94	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+925	7	2	100	0	92	100	93	0	94	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+925	8	2	100	0	92	100	93	0	94	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+925	9	2	100	0	92	0	93	100	94	[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải
+926	5	1	100	95	1	5	2	0	3	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+926	6	1	100	50	1	50	2	0	3	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+926	7	1	100	0	1	100	2	0	3	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+926	8	1	100	0	1	50	2	50	3	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+926	9	1	100	0	1	0	2	100	3	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+926	5	2	100	3	182	0	183	0	184	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+926	6	2	100	95	182	5	183	0	184	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+926	7	2	100	0	182	100	183	0	184	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+926	8	2	100	0	182	100	183	0	184	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+926	9	2	100	0	182	0	183	100	184	[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song Khấu
+927	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+927	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+927	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+927	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+927	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+927	5	2	100	3	188	0	189	0	190	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+927	6	2	100	95	188	5	189	0	190	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+927	7	2	100	0	188	100	189	0	190	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+927	8	2	100	0	188	100	189	0	190	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+927	9	2	100	0	188	0	189	100	190	[Thiên Tứ] Kế  Nghiệp Hỏa Vân Kỳ Lân Thủ
+928	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+928	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+928	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+928	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+928	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+928	5	2	100	3	92	0	93	0	94	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+928	6	2	100	95	92	5	93	0	94	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+928	7	2	100	0	92	100	93	0	94	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+928	8	2	100	0	92	100	93	0	94	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+928	9	2	100	0	92	0	93	100	94	[Thiên Tứ] Kế Nghiệp Chu Tước Lăng Vân Ngoa
+929	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+929	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+929	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+929	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+929	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+929	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+929	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+929	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+929	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+929	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao
+930	5	1	100	95	1	5	2	0	3	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+930	6	1	100	50	1	50	2	0	3	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+930	7	1	100	0	1	100	2	0	3	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+930	8	1	100	0	1	50	2	50	3	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+930	9	1	100	0	1	0	2	100	3	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+930	5	2	100	3	191	0	192	0	193	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+930	6	2	100	95	191	5	192	0	193	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+930	7	2	100	0	191	100	192	0	193	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+930	8	2	100	0	191	100	192	0	193	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+930	9	2	100	0	191	0	192	100	193	[Thiên Tứ] Ngự Long Chiến Thần Phi Quái Giáp
+931	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+931	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+931	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+931	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+931	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+931	5	2	100	3	95	0	96	0	97	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+931	6	2	100	95	95	5	96	0	97	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+931	7	2	100	0	95	100	96	0	97	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+931	8	2	100	0	95	100	96	0	97	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+931	9	2	100	0	95	0	96	100	97	[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu Hoàn
+932	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+932	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+932	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+932	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+932	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+932	5	2	100	3	95	0	96	0	97	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+932	6	2	100	95	95	5	96	0	97	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+932	7	2	100	0	95	100	96	0	97	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+932	8	2	100	0	95	100	96	0	97	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+932	9	2	100	0	95	0	96	100	97	[Thiên Tứ] Ngự Long Tấn Phong Hộ Yển
+933	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+933	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+933	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+933	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+933	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+933	5	2	100	3	194	0	195	0	196	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+933	6	2	100	95	194	5	195	0	196	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+933	7	2	100	0	194	100	195	0	196	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+933	8	2	100	0	194	100	195	0	196	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+933	9	2	100	0	194	0	195	100	196	[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ Hoàn
+934	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+934	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+934	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+934	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+934	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+934	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+934	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+934	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+934	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+934	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Vô Gian ỷ Thiên Kiếm
+935	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+935	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+935	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+935	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+935	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+935	5	2	100	3	71	0	72	0	73	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+935	6	2	100	95	71	5	72	0	73	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+935	7	2	100	0	71	100	72	0	73	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+935	8	2	100	0	71	100	72	0	73	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+935	9	2	100	0	71	0	72	100	73	[Thiên Tứ] Vô Gian Thanh Phong Nhuyễn Lý
+936	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+936	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+936	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+936	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+936	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+936	5	2	100	3	71	0	72	0	73	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+936	6	2	100	95	71	5	72	0	73	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+936	7	2	100	0	71	100	72	0	73	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+936	8	2	100	0	71	100	72	0	73	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+936	9	2	100	0	71	0	72	100	73	[Thiên Tứ] Vô Gian Phật Vân Ti Đái
+937	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+937	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+937	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+937	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+937	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+937	5	2	100	3	132	0	133	0	134	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+937	6	2	100	95	132	5	133	0	134	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+937	7	2	100	0	132	100	133	0	134	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+937	8	2	100	0	132	100	133	0	134	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+937	9	2	100	0	132	0	133	100	134	[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển
+938	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+938	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+938	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+938	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+938	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+938	5	2	100	3	233	0	234	0	235	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+938	6	2	100	95	233	5	234	0	235	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+938	7	2	100	0	233	100	234	0	235	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+938	8	2	100	0	233	100	234	0	235	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+938	9	2	100	0	233	0	234	100	235	[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ
+939	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Ma Ma Ni Quán
+939	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Ma Ma Ni Quán
+939	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Ma Ma Ni Quán
+939	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Ma Ma Ni Quán
+939	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Ma Ma Ni Quán
+939	5	2	100	3	74	0	75	0	76	[Thiên Tứ] Vô Ma Ma Ni Quán
+939	6	2	100	95	74	5	75	0	76	[Thiên Tứ] Vô Ma Ma Ni Quán
+939	7	2	100	0	74	100	75	0	76	[Thiên Tứ] Vô Ma Ma Ni Quán
+939	8	2	100	0	74	100	75	0	76	[Thiên Tứ] Vô Ma Ma Ni Quán
+939	9	2	100	0	74	0	75	100	76	[Thiên Tứ] Vô Ma Ma Ni Quán
+940	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+940	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+940	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+940	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+940	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+940	5	2	100	3	74	0	75	0	76	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+940	6	2	100	95	74	5	75	0	76	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+940	7	2	100	0	74	100	75	0	76	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+940	8	2	100	0	74	100	75	0	76	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+940	9	2	100	0	74	0	75	100	76	[Thiên Tứ] Vô Ma Thu Thủy Lưu Quang Đái
+941	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+941	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+941	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+941	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+941	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+941	5	2	100	3	37	0	159	0	160	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+941	6	2	100	95	37	5	159	0	160	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+941	7	2	100	0	37	100	159	0	160	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+941	8	2	100	0	37	100	159	0	160	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+941	9	2	100	0	37	0	159	100	160	[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn
+942	5	1	100	95	36	5	38	0	39	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+942	6	1	100	50	36	50	38	0	39	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+942	7	1	100	0	36	100	38	0	39	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+942	8	1	100	0	36	50	38	50	39	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+942	9	1	100	0	36	0	38	100	39	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+942	5	2	100	3	138	0	139	0	140	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+942	6	2	100	95	138	5	139	0	140	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+942	7	2	100	0	138	100	139	0	140	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+942	8	2	100	0	138	100	139	0	140	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+942	9	2	100	0	138	0	139	100	140	[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu
+943	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+943	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+943	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+943	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+943	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+943	5	2	100	3	135	0	136	0	137	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+943	6	2	100	95	135	5	136	0	137	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+943	7	2	100	0	135	100	136	0	137	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+943	8	2	100	0	135	100	136	0	137	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+943	9	2	100	0	135	0	136	100	137	[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp Hài
+946	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+946	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+946	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+946	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+946	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+946	5	2	100	3	287	0	288	0	289	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+946	6	2	100	95	287	5	288	0	289	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+946	7	2	100	0	287	100	288	0	289	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+946	8	2	100	0	287	100	288	0	289	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+946	9	2	100	0	287	0	288	100	289	[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ
+949	5	1	100	95	24	5	25	0	163	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+949	6	1	100	50	24	50	25	0	163	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+949	7	1	100	0	24	100	25	0	163	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+949	8	1	100	0	24	50	25	50	163	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+949	9	1	100	0	24	0	25	100	163	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+949	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+949	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+949	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+949	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+949	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Tê Hoàng Phụng Nghi Đao
+950	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+950	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+950	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+950	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+950	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+950	5	2	100	3	110	0	111	0	112	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+950	6	2	100	95	110	5	111	0	112	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+950	7	2	100	0	110	100	111	0	112	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+950	8	2	100	0	110	100	111	0	112	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+950	9	2	100	0	110	0	111	100	112	[Thiên Tứ] Tê Hoàng Tuệ Tâm Khinh Sa Y
+951	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+951	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+951	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+951	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+951	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+951	5	2	100	3	110	0	111	0	112	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+951	6	2	100	95	110	5	111	0	112	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+951	7	2	100	0	110	100	111	0	112	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+951	8	2	100	0	110	100	111	0	112	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+951	9	2	100	0	110	0	111	100	112	[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái
+952	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+952	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+952	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+952	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+952	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+952	5	2	100	3	144	0	145	0	146	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+952	6	2	100	95	144	5	145	0	146	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+952	7	2	100	0	144	100	145	0	146	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+952	8	2	100	0	144	100	145	0	146	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+952	9	2	100	0	144	0	145	100	146	[Thiên Tứ] Tê Hoàng Băng Tung Cẩm Uyên
+953	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+953	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+953	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+953	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+953	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+953	5	2	100	3	239	0	240	0	241	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+953	6	2	100	95	239	5	240	0	241	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+953	7	2	100	0	239	100	240	0	241	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+953	8	2	100	0	239	100	240	0	241	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+953	9	2	100	0	239	0	240	100	241	[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn
+954	5	1	100	95	159	5	160	0	11	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+954	6	1	100	50	159	50	160	0	11	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+954	7	1	100	0	159	100	160	0	11	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+954	8	1	100	0	159	50	160	50	11	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+954	9	1	100	0	159	0	160	100	11	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+954	5	2	100	3	11	0	161	0	162	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+954	6	2	100	95	11	5	161	0	162	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+954	7	2	100	0	11	100	161	0	162	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+954	8	2	100	0	11	100	161	0	162	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+954	9	2	100	0	11	0	161	100	162	[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao
+955	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+955	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+955	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+955	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+955	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+955	5	2	100	3	107	0	108	0	109	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+955	6	2	100	95	107	5	108	0	109	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+955	7	2	100	0	107	100	108	0	109	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+955	8	2	100	0	107	100	108	0	109	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+955	9	2	100	0	107	0	108	100	109	[Thiên Tứ] Bích Hải Hoàn Châu Vũ Liên
+956	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+956	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+956	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+956	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+956	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+956	5	2	100	3	141	0	142	0	143	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+956	6	2	100	95	141	5	142	0	143	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+956	7	2	100	0	141	100	142	0	143	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+956	8	2	100	0	141	100	142	0	143	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+956	9	2	100	0	141	0	142	100	143	[Thiên Tứ] Bích Hải Hồng Linh Kim Ti Đái
+957	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+957	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+957	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+957	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+957	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+957	5	2	100	3	107	0	108	0	109	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+957	6	2	100	95	107	5	108	0	109	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+957	7	2	100	0	107	100	108	0	109	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+957	8	2	100	0	107	100	108	0	109	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+957	9	2	100	0	107	0	108	100	109	[Thiên Tứ] Bích Hải Hồng Lăng Ba
+958	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+958	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+958	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+958	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+958	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+958	5	2	100	3	236	0	237	0	238	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+958	6	2	100	95	236	5	237	0	238	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+958	7	2	100	0	236	100	237	0	238	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+958	8	2	100	0	236	100	237	0	238	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+958	9	2	100	0	236	0	237	100	238	[Thiên Tứ] Bích Hải Tiêm Tế Chỉ Hoàn
+959	5	1	100	95	4	5	5	0	6	[Thiên Tứ] U Lung Kim Xà Phát Đái
+959	6	1	100	50	4	50	5	0	6	[Thiên Tứ] U Lung Kim Xà Phát Đái
+959	7	1	100	0	4	100	5	0	6	[Thiên Tứ] U Lung Kim Xà Phát Đái
+959	8	1	100	0	4	50	5	50	6	[Thiên Tứ] U Lung Kim Xà Phát Đái
+959	9	1	100	0	4	0	5	100	6	[Thiên Tứ] U Lung Kim Xà Phát Đái
+959	5	2	100	3	80	0	81	0	82	[Thiên Tứ] U Lung Kim Xà Phát Đái
+959	6	2	100	95	80	5	81	0	82	[Thiên Tứ] U Lung Kim Xà Phát Đái
+959	7	2	100	0	80	100	81	0	82	[Thiên Tứ] U Lung Kim Xà Phát Đái
+959	8	2	100	0	80	100	81	0	82	[Thiên Tứ] U Lung Kim Xà Phát Đái
+959	9	2	100	0	80	0	81	100	82	[Thiên Tứ] U Lung Kim Xà Phát Đái
+960	5	1	100	95	4	5	5	0	6	[Thiên Tứ] U Lung Xích Yết Mật Trang
+960	6	1	100	50	4	50	5	0	6	[Thiên Tứ] U Lung Xích Yết Mật Trang
+960	7	1	100	0	4	100	5	0	6	[Thiên Tứ] U Lung Xích Yết Mật Trang
+960	8	1	100	0	4	50	5	50	6	[Thiên Tứ] U Lung Xích Yết Mật Trang
+960	9	1	100	0	4	0	5	100	6	[Thiên Tứ] U Lung Xích Yết Mật Trang
+960	5	2	100	3	80	0	81	0	82	[Thiên Tứ] U Lung Xích Yết Mật Trang
+960	6	2	100	95	80	5	81	0	82	[Thiên Tứ] U Lung Xích Yết Mật Trang
+960	7	2	100	0	80	100	81	0	82	[Thiên Tứ] U Lung Xích Yết Mật Trang
+960	8	2	100	0	80	100	81	0	82	[Thiên Tứ] U Lung Xích Yết Mật Trang
+960	9	2	100	0	80	0	81	100	82	[Thiên Tứ] U Lung Xích Yết Mật Trang
+961	5	1	100	95	4	5	5	0	6	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+961	6	1	100	50	4	50	5	0	6	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+961	7	1	100	0	4	100	5	0	6	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+961	8	1	100	0	4	50	5	50	6	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+961	9	1	100	0	4	0	5	100	6	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+961	5	2	100	3	230	0	231	0	232	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+961	6	2	100	95	230	5	231	0	232	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+961	7	2	100	0	230	100	231	0	232	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+961	8	2	100	0	230	100	231	0	232	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+961	9	2	100	0	230	0	231	100	232	[Thiên Tứ] U Lung Thanh Ngô Triền Yêu
+962	5	1	100	95	40	5	41	0	42	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+962	6	1	100	50	40	50	41	0	42	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+962	7	1	100	0	40	100	41	0	42	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+962	8	1	100	0	40	50	41	50	42	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+962	9	1	100	0	40	0	41	100	42	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+962	5	2	100	3	227	0	228	0	229	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+962	6	2	100	95	227	5	228	0	229	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+962	7	2	100	0	227	100	228	0	229	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+962	8	2	100	0	227	100	228	0	229	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+962	9	2	100	0	227	0	228	100	229	[Thiên Tứ] U Lung Ngân Thiềm Hộ Uyển
+963	5	1	100	95	4	5	5	0	6	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+963	6	1	100	50	4	50	5	0	6	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+963	7	1	100	0	4	100	5	0	6	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+963	8	1	100	0	4	50	5	50	6	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+963	9	1	100	0	4	0	5	100	6	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+963	5	2	100	3	41	0	42	0	43	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+963	6	2	100	95	41	5	42	0	43	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+963	7	2	100	0	41	100	42	0	43	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+963	8	2	100	0	41	100	42	0	43	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+963	9	2	100	0	41	0	42	100	43	[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý
+964	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+964	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+964	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+964	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+964	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+964	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+964	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+964	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+964	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+964	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Minh ảo Tà Sát Độc Nhận
+965	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Minh ảo U Độc ám Y
+965	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Minh ảo U Độc ám Y
+965	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Minh ảo U Độc ám Y
+965	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Minh ảo U Độc ám Y
+965	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Minh ảo U Độc ám Y
+965	5	2	100	3	224	0	225	0	226	[Thiên Tứ] Minh ảo U Độc ám Y
+965	6	2	100	95	224	5	225	0	226	[Thiên Tứ] Minh ảo U Độc ám Y
+965	7	2	100	0	224	100	225	0	226	[Thiên Tứ] Minh ảo U Độc ám Y
+965	8	2	100	0	224	100	225	0	226	[Thiên Tứ] Minh ảo U Độc ám Y
+965	9	2	100	0	224	0	225	100	226	[Thiên Tứ] Minh ảo U Độc ám Y
+966	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+966	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+966	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+966	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+966	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+966	5	2	100	3	221	0	222	0	223	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+966	6	2	100	95	221	5	222	0	223	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+966	7	2	100	0	221	100	222	0	223	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+966	8	2	100	0	221	100	222	0	223	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+966	9	2	100	0	221	0	222	100	223	[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn
+967	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+967	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+967	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+967	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+967	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+967	5	2	100	3	77	0	78	0	79	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+967	6	2	100	95	77	5	78	0	79	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+967	7	2	100	0	77	100	78	0	79	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+967	8	2	100	0	77	100	78	0	79	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+967	9	2	100	0	77	0	78	100	79	[Thiên Tứ] Minh ảo Hủ Cốt Hộ Uyển
+968	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+968	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+968	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+968	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+968	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+968	5	2	100	3	77	0	78	0	79	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+968	6	2	100	95	77	5	78	0	79	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+968	7	2	100	0	77	100	78	0	79	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+968	8	2	100	0	77	100	78	0	79	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+968	9	2	100	0	77	0	78	100	79	[Thiên Tứ] Minh ảo Song Hoàn Xà Hài
+971	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+971	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+971	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+971	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+971	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+971	5	2	100	3	218	0	219	0	220	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+971	6	2	100	95	218	5	219	0	220	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+971	7	2	100	0	218	100	219	0	220	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+971	8	2	100	0	218	100	219	0	220	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+971	9	2	100	0	218	0	219	100	220	[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn
+974	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+974	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+974	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+974	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+974	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+974	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+974	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+974	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+974	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+974	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao
+975	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+975	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+975	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+975	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+975	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+975	5	2	100	3	200	0	201	0	202	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+975	6	2	100	95	200	5	201	0	202	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+975	7	2	100	0	200	100	201	0	202	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+975	8	2	100	0	200	100	201	0	202	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+975	9	2	100	0	200	0	201	100	202	[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp
+976	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+976	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+976	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+976	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+976	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+976	5	2	100	3	62	0	63	0	64	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+976	6	2	100	95	62	5	63	0	64	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+976	7	2	100	0	62	100	63	0	64	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+976	8	2	100	0	62	100	63	0	64	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+976	9	2	100	0	62	0	63	100	64	[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu
+977	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+977	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+977	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+977	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+977	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+977	5	2	100	3	197	0	198	0	199	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+977	6	2	100	95	197	5	198	0	199	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+977	7	2	100	0	197	100	198	0	199	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+977	8	2	100	0	197	100	198	0	199	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+977	9	2	100	0	197	0	198	100	199	[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội
+978	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+978	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+978	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+978	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+978	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+978	5	2	100	3	62	0	63	0	64	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+978	6	2	100	95	62	5	63	0	64	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+978	7	2	100	0	62	100	63	0	64	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+978	8	2	100	0	62	100	63	0	64	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+978	9	2	100	0	62	0	63	100	64	[Thiên Tứ] Băng Hàn Nguyệt ảnh Ngoa
+979	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+979	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+979	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+979	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+979	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+979	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+979	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+979	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+979	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+979	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên
+980	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+980	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+980	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+980	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+980	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+980	5	2	100	3	68	0	69	0	70	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+980	6	2	100	95	68	5	69	0	70	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+980	7	2	100	0	68	100	69	0	70	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+980	8	2	100	0	68	100	69	0	70	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+980	9	2	100	0	68	0	69	100	70	[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù
+981	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+981	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+981	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+981	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+981	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+981	5	2	100	3	212	0	213	0	214	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+981	6	2	100	95	212	5	213	0	214	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+981	7	2	100	0	212	100	213	0	214	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+981	8	2	100	0	212	100	213	0	214	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+981	9	2	100	0	212	0	213	100	214	[Thiên Tứ] Thiên Quang Sâm La Thúc Đái
+982	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+982	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+982	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+982	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+982	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+982	5	2	100	3	215	0	216	0	217	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+982	6	2	100	95	215	5	216	0	217	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+982	7	2	100	0	215	100	216	0	217	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+982	8	2	100	0	215	100	216	0	217	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+982	9	2	100	0	215	0	216	100	217	[Thiên Tứ] Thiên Quang Địa Hành Thiên Lý Ngoa
+983	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+983	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+983	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+983	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+983	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+983	5	2	100	3	215	0	216	0	217	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+983	6	2	100	95	215	5	216	0	217	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+983	7	2	100	0	215	100	216	0	217	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+983	8	2	100	0	215	100	216	0	217	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+983	9	2	100	0	215	0	216	100	217	[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn
+984	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+984	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+984	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+984	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+984	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+984	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+984	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+984	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+984	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+984	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn
+985	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+985	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+985	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+985	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+985	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+985	5	2	100	3	65	0	66	0	67	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+985	6	2	100	95	65	5	66	0	67	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+985	7	2	100	0	65	100	66	0	67	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+985	8	2	100	0	65	100	66	0	67	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+985	9	2	100	0	65	0	66	100	67	[Thiên Tứ] Sâm Hoang Kim Tiền Liên Hoàn Giáp
+986	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+986	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+986	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+986	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+986	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+986	5	2	100	3	65	0	66	0	67	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+986	6	2	100	95	65	5	66	0	67	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+986	7	2	100	0	65	100	66	0	67	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+986	8	2	100	0	65	100	66	0	67	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+986	9	2	100	0	65	0	66	100	67	[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc
+987	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+987	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+987	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+987	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+987	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+987	5	2	100	3	206	0	207	0	208	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+987	6	2	100	95	206	5	207	0	208	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+987	7	2	100	0	206	100	207	0	208	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+987	8	2	100	0	206	100	207	0	208	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+987	9	2	100	0	206	0	207	100	208	[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội
+988	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+988	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+988	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+988	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+988	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+988	5	2	100	3	209	0	210	0	211	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+988	6	2	100	95	209	5	210	0	211	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+988	7	2	100	0	209	100	210	0	211	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+988	8	2	100	0	209	100	210	0	211	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+988	9	2	100	0	209	0	210	100	211	[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý
+991	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+991	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+991	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+991	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+991	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+991	5	2	100	3	203	0	204	0	205	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+991	6	2	100	95	203	5	204	0	205	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+991	7	2	100	0	203	100	204	0	205	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+991	8	2	100	0	203	100	204	0	205	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+991	9	2	100	0	203	0	204	100	205	[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới
+994	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+994	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+994	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+994	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+994	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+994	5	2	100	3	53	0	54	0	55	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+994	6	2	100	95	53	5	54	0	55	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+994	7	2	100	0	53	100	54	0	55	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+994	8	2	100	0	53	100	54	0	55	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+994	9	2	100	0	53	0	54	100	55	[Thiên Tứ] Đồng Cừu Ngự Long Ngọc Bội
+995	5	1	100	95	31	5	34	0	35	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+995	6	1	100	50	31	50	34	0	35	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+995	7	1	100	0	31	100	34	0	35	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+995	8	1	100	0	31	50	34	50	35	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+995	9	1	100	0	31	0	34	100	35	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+995	5	2	100	3	33	0	14	0	15	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+995	6	2	100	95	33	5	14	0	15	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+995	7	2	100	0	33	100	14	0	15	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+995	8	2	100	0	33	100	14	0	15	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+995	9	2	100	0	33	0	14	100	15	[Thiên Tứ] Ngự Long Giáng Long Cái Y
+996	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+996	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+996	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+996	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+996	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+996	5	2	100	3	53	0	54	0	55	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+996	6	2	100	95	53	5	54	0	55	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+996	7	2	100	0	53	100	54	0	55	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+996	8	2	100	0	53	100	54	0	55	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+996	9	2	100	0	53	0	54	100	55	[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái
+997	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+997	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+997	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+997	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+997	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+997	5	2	100	3	150	0	151	0	152	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+997	6	2	100	95	150	5	151	0	152	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+997	7	2	100	0	150	100	151	0	152	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+997	8	2	100	0	150	100	151	0	152	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+997	9	2	100	0	150	0	151	100	152	[Thiên Tứ] Đồng Cừu Kháng Long Hộ Thủ
+998	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+998	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+998	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+998	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+998	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+998	5	2	100	3	248	0	249	0	250	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+998	6	2	100	95	248	5	249	0	250	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+998	7	2	100	0	248	100	249	0	250	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+998	8	2	100	0	248	100	249	0	250	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+998	9	2	100	0	248	0	249	100	250	[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ
+999	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+999	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+999	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+999	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+999	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+999	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+999	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+999	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+999	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+999	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Địch Khái Lục Ngọc Trượng
+1000	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+1000	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+1000	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+1000	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+1000	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+1000	5	2	100	3	50	0	51	0	52	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+1000	6	2	100	95	50	5	51	0	52	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+1000	7	2	100	0	50	100	51	0	52	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+1000	8	2	100	0	50	100	51	0	52	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+1000	9	2	100	0	50	0	51	100	52	[Thiên Tứ] Địch Khái Cửu Đại Cái Y
+1001	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+1001	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+1001	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+1001	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+1001	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+1001	5	2	100	3	245	0	246	0	247	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+1001	6	2	100	95	245	5	246	0	247	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+1001	7	2	100	0	245	100	246	0	247	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+1001	8	2	100	0	245	100	246	0	247	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+1001	9	2	100	0	245	0	246	100	247	[Thiên Tứ] Địch Khái Triền Mãng Yêu Đái
+1002	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+1002	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+1002	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+1002	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+1002	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+1002	5	2	100	3	50	0	51	0	52	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+1002	6	2	100	95	50	5	51	0	52	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+1002	7	2	100	0	50	100	51	0	52	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+1002	8	2	100	0	50	100	51	0	52	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+1002	9	2	100	0	50	0	51	100	52	[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ Uyển
+1003	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+1003	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+1003	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+1003	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+1003	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+1003	5	2	100	3	242	0	243	0	244	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+1003	6	2	100	95	242	5	243	0	244	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+1003	7	2	100	0	242	100	243	0	244	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+1003	8	2	100	0	242	100	243	0	244	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+1003	9	2	100	0	242	0	243	100	244	[Thiên Tứ] Địch Khái Thảo Gian Thạch Giới
+1004	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+1004	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+1004	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+1004	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+1004	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+1004	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+1004	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+1004	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+1004	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+1004	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương
+1005	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+1005	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+1005	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+1005	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+1005	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+1005	5	2	100	3	83	0	84	0	85	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+1005	6	2	100	95	83	5	84	0	85	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+1005	7	2	100	0	83	100	84	0	85	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+1005	8	2	100	0	83	100	84	0	85	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+1005	9	2	100	0	83	0	84	100	85	[Thiên Tứ] Ma Sát Tàn Dương Anh Huyết Giáp
+1006	5	1	100	95	5	5	6	0	7	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+1006	6	1	100	50	5	50	6	0	7	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+1006	7	1	100	0	5	100	6	0	7	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+1006	8	1	100	0	5	50	6	50	7	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+1006	9	1	100	0	5	0	6	100	7	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+1006	5	2	100	3	257	0	258	0	259	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+1006	6	2	100	95	257	5	258	0	259	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+1006	7	2	100	0	257	100	258	0	259	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+1006	8	2	100	0	257	100	258	0	259	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+1006	9	2	100	0	257	0	258	100	259	[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu
+1007	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+1007	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+1007	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+1007	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+1007	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+1007	5	2	100	3	83	0	84	0	85	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+1007	6	2	100	95	83	5	84	0	85	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+1007	7	2	100	0	83	100	84	0	85	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+1007	8	2	100	0	83	100	84	0	85	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+1007	9	2	100	0	83	0	84	100	85	[Thiên Tứ] Ma Sát Cử Hỏa Liêu Thiên Uyên
+1008	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+1008	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+1008	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+1008	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+1008	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+1008	5	2	100	3	254	0	255	0	256	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+1008	6	2	100	95	254	5	255	0	256	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+1008	7	2	100	0	254	100	255	0	256	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+1008	8	2	100	0	254	100	255	0	256	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+1008	9	2	100	0	254	0	255	100	256	[Thiên Tứ] Ma Sát Vân Long Thổ Châu Giới
+1012	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+1012	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+1012	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+1012	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+1012	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+1012	5	2	100	3	251	0	252	0	253	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+1012	6	2	100	95	251	5	252	0	253	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+1012	7	2	100	0	251	100	252	0	253	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+1012	8	2	100	0	251	100	252	0	253	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+1012	9	2	100	0	251	0	252	100	253	[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc
+1014	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+1014	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+1014	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+1014	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+1014	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+1014	5	2	100	3	263	0	264	0	265	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+1014	6	2	100	95	263	5	264	0	265	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+1014	7	2	100	0	263	100	264	0	265	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+1014	8	2	100	0	263	100	264	0	265	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+1014	9	2	100	0	263	0	264	100	265	[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện
+1015	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+1015	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+1015	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+1015	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+1015	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+1015	5	2	100	3	86	0	87	0	88	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+1015	6	2	100	95	86	5	87	0	88	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+1015	7	2	100	0	86	100	87	0	88	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+1015	8	2	100	0	86	100	87	0	88	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+1015	9	2	100	0	86	0	87	100	88	[Thiên Tứ] Ma Thị Lệ Ma Phệ Tâm Liên
+1016	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+1016	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+1016	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+1016	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+1016	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+1016	5	2	100	3	260	0	261	0	262	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+1016	6	2	100	95	260	5	261	0	262	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+1016	7	2	100	0	260	100	261	0	262	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+1016	8	2	100	0	260	100	261	0	262	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+1016	9	2	100	0	260	0	261	100	262	[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới
+1017	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+1017	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+1017	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+1017	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+1017	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+1017	5	2	100	3	32	0	34	0	35	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+1017	6	2	100	95	32	5	34	0	35	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+1017	7	2	100	0	32	100	34	0	35	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+1017	8	2	100	0	32	100	34	0	35	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+1017	9	2	100	0	32	0	34	100	35	[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội
+1018	5	1	100	95	30	5	32	0	14	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+1018	6	1	100	50	30	50	32	0	14	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+1018	7	1	100	0	30	100	32	0	14	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+1018	8	1	100	0	30	50	32	50	14	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+1018	9	1	100	0	30	0	32	100	14	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+1018	5	2	100	3	86	0	87	0	88	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+1018	6	2	100	95	86	5	87	0	88	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+1018	7	2	100	0	86	100	87	0	88	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+1018	8	2	100	0	86	100	87	0	88	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+1018	9	2	100	0	86	0	87	100	88	[Thiên Tứ] Ma Thị Sơn Hải Phi Hồng Lý
+1019	5	1	100	95	26	5	28	0	29	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+1019	6	1	100	50	26	50	28	0	29	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+1019	7	1	100	0	26	100	28	0	29	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+1019	8	1	100	0	26	50	28	50	29	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+1019	9	1	100	0	26	0	28	100	29	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+1019	5	2	100	3	116	0	117	0	118	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+1019	6	2	100	95	116	5	117	0	118	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+1019	7	2	100	0	116	100	117	0	118	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+1019	8	2	100	0	116	100	117	0	118	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+1019	9	2	100	0	116	0	117	100	118	[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm
+1020	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+1020	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+1020	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+1020	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+1020	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+1020	5	2	100	3	116	0	117	0	118	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+1020	6	2	100	95	116	5	117	0	118	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+1020	7	2	100	0	116	100	117	0	118	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+1020	8	2	100	0	116	100	117	0	118	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+1020	9	2	100	0	116	0	117	100	118	[Thiên Tứ] Lăng Nhạc Vô Ngã Thúc Đái
+1021	5	1	100	95	164	5	165	0	166	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+1021	6	1	100	50	164	50	165	0	166	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+1021	7	1	100	0	164	100	165	0	166	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+1021	8	1	100	0	164	50	165	50	166	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+1021	9	1	100	0	164	0	165	100	166	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+1021	5	2	100	3	156	0	157	0	158	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+1021	6	2	100	95	156	5	157	0	158	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+1021	7	2	100	0	156	100	157	0	158	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+1021	8	2	100	0	156	100	157	0	158	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+1021	9	2	100	0	156	0	157	100	158	[Thiên Tứ] Lăng Nhạc Nộ Lôi Pháp Giới
+1022	5	1	100	95	164	5	165	0	166	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+1022	6	1	100	50	164	50	165	0	166	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+1022	7	1	100	0	164	100	165	0	166	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+1022	8	1	100	0	164	50	165	50	166	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+1022	9	1	100	0	164	0	165	100	166	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+1022	5	2	100	3	27	0	17	0	18	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+1022	6	2	100	95	27	5	17	0	18	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+1022	7	2	100	0	27	100	17	0	18	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+1022	8	2	100	0	27	100	17	0	18	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+1022	9	2	100	0	27	0	17	100	18	[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội
+1023	5	1	100	95	164	5	165	0	166	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+1023	6	1	100	50	164	50	165	0	166	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+1023	7	1	100	0	164	100	165	0	166	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+1023	8	1	100	0	164	50	165	50	166	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+1023	9	1	100	0	164	0	165	100	166	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+1023	5	2	100	3	269	0	270	0	271	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+1023	6	2	100	95	269	5	270	0	271	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+1023	7	2	100	0	269	100	270	0	271	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+1023	8	2	100	0	269	100	270	0	271	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+1023	9	2	100	0	269	0	270	100	271	[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng Giới
+1024	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+1024	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+1024	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+1024	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+1024	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+1024	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+1024	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+1024	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+1024	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+1024	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Cập Phong Chân Vũ Kiếm
+1025	5	1	100	95	164	5	165	0	166	[Thiên Tứ] Cập Phong Tam Thanh Phù
+1025	6	1	100	50	164	50	165	0	166	[Thiên Tứ] Cập Phong Tam Thanh Phù
+1025	7	1	100	0	164	100	165	0	166	[Thiên Tứ] Cập Phong Tam Thanh Phù
+1025	8	1	100	0	164	50	165	50	166	[Thiên Tứ] Cập Phong Tam Thanh Phù
+1025	9	1	100	0	164	0	165	100	166	[Thiên Tứ] Cập Phong Tam Thanh Phù
+1025	5	2	100	3	153	0	154	0	155	[Thiên Tứ] Cập Phong Tam Thanh Phù
+1025	6	2	100	95	153	5	154	0	155	[Thiên Tứ] Cập Phong Tam Thanh Phù
+1025	7	2	100	0	153	100	154	0	155	[Thiên Tứ] Cập Phong Tam Thanh Phù
+1025	8	2	100	0	153	100	154	0	155	[Thiên Tứ] Cập Phong Tam Thanh Phù
+1025	9	2	100	0	153	0	154	100	155	[Thiên Tứ] Cập Phong Tam Thanh Phù
+1026	5	1	100	95	164	5	165	0	166	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+1026	6	1	100	50	164	50	165	0	166	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+1026	7	1	100	0	164	100	165	0	166	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+1026	8	1	100	0	164	50	165	50	166	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+1026	9	1	100	0	164	0	165	100	166	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+1026	5	2	100	3	113	0	114	0	115	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+1026	6	2	100	95	113	5	114	0	115	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+1026	7	2	100	0	113	100	114	0	115	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+1026	8	2	100	0	113	100	114	0	115	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+1026	9	2	100	0	113	0	114	100	115	[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn Cẩm
+1027	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+1027	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+1027	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+1027	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+1027	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+1027	5	2	100	3	113	0	114	0	115	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+1027	6	2	100	95	113	5	114	0	115	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+1027	7	2	100	0	113	100	114	0	115	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+1027	8	2	100	0	113	100	114	0	115	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+1027	9	2	100	0	113	0	114	100	115	[Thiên Tứ] Cập Phong Thúy Ngọc Huyền Hoàng Uyển
+1028	5	1	100	95	164	5	165	0	166	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+1028	6	1	100	50	164	50	165	0	166	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+1028	7	1	100	0	164	100	165	0	166	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+1028	8	1	100	0	164	50	165	50	166	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+1028	9	1	100	0	164	0	165	100	166	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+1028	5	2	100	3	266	0	267	0	268	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+1028	6	2	100	95	266	5	267	0	268	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+1028	7	2	100	0	266	100	267	0	268	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+1028	8	2	100	0	266	100	267	0	268	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+1028	9	2	100	0	266	0	267	100	268	[Thiên Tứ] Cập Phong Thanh Tùng Pháp Giới
+1029	5	1	100	95	23	5	24	0	25	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+1029	6	1	100	50	23	50	24	0	25	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+1029	7	1	100	0	23	100	24	0	25	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+1029	8	1	100	0	23	50	24	50	25	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+1029	9	1	100	0	23	0	24	100	25	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+1029	5	2	100	3	20	0	21	0	22	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+1029	6	2	100	95	20	5	21	0	22	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+1029	7	2	100	0	20	100	21	0	22	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+1029	8	2	100	0	20	100	21	0	22	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+1029	9	2	100	0	20	0	21	100	22	[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết
+1030	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+1030	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+1030	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+1030	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+1030	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+1030	5	2	100	3	59	0	60	0	61	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+1030	6	2	100	95	59	5	60	0	61	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+1030	7	2	100	0	59	100	60	0	61	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+1030	8	2	100	0	59	100	60	0	61	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+1030	9	2	100	0	59	0	60	100	61	[Thiên Tứ] Sương Tinh Lưu Tinh Cản Nguyệt Khấu
+1031	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+1031	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+1031	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+1031	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+1031	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+1031	5	2	100	3	59	0	60	0	61	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+1031	6	2	100	95	59	5	60	0	61	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+1031	7	2	100	0	59	100	60	0	61	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+1031	8	2	100	0	59	100	60	0	61	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+1031	9	2	100	0	59	0	60	100	61	[Thiên Tứ] Sương Tinh Thanh Phong Lũ Đái
+1032	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+1032	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+1032	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+1032	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+1032	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+1032	5	2	100	3	281	0	282	0	283	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+1032	6	2	100	95	281	5	282	0	283	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+1032	7	2	100	0	281	100	282	0	283	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+1032	8	2	100	0	281	100	282	0	283	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+1032	9	2	100	0	281	0	282	100	283	[Thiên Tứ] Sương Tinh Thiên Thanh Băng Tinh Thủ
+1033	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+1033	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+1033	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+1033	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+1033	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+1033	5	2	100	3	278	0	279	0	280	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+1033	6	2	100	95	278	5	279	0	280	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+1033	7	2	100	0	278	100	279	0	280	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+1033	8	2	100	0	278	100	279	0	280	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+1033	9	2	100	0	278	0	279	100	280	[Thiên Tứ] Sương Tinh Phong Bạo Chỉ Hoàn
+1034	5	1	100	95	26	5	28	0	29	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+1034	6	1	100	50	26	50	28	0	29	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+1034	7	1	100	0	26	100	28	0	29	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+1034	8	1	100	0	26	50	28	50	29	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+1034	9	1	100	0	26	0	28	100	29	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+1034	5	2	100	3	27	0	17	0	18	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+1034	6	2	100	95	27	5	17	0	18	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+1034	7	2	100	0	27	100	17	0	18	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+1034	8	2	100	0	27	100	17	0	18	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+1034	9	2	100	0	27	0	17	100	18	[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan
+1035	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+1035	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+1035	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+1035	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+1035	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+1035	5	2	100	3	56	0	57	0	58	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+1035	6	2	100	95	56	5	57	0	58	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+1035	7	2	100	0	56	100	57	0	58	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+1035	8	2	100	0	56	100	57	0	58	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+1035	9	2	100	0	56	0	57	100	58	[Thiên Tứ] Lôi Khung Thiên Địa Hộ Phù
+1036	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+1036	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+1036	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+1036	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+1036	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+1036	5	2	100	3	275	0	276	0	277	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+1036	6	2	100	95	275	5	276	0	277	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+1036	7	2	100	0	275	100	276	0	277	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+1036	8	2	100	0	275	100	276	0	277	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+1036	9	2	100	0	275	0	276	100	277	[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm Đái
+1037	5	1	100	95	4	5	5	0	6	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+1037	6	1	100	50	4	50	5	0	6	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+1037	7	1	100	0	4	100	5	0	6	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+1037	8	1	100	0	4	50	5	50	6	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+1037	9	1	100	0	4	0	5	100	6	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+1037	5	2	100	3	56	0	57	0	58	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+1037	6	2	100	95	56	5	57	0	58	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+1037	7	2	100	0	56	100	57	0	58	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+1037	8	2	100	0	56	100	57	0	58	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+1037	9	2	100	0	56	0	57	100	58	[Thiên Tứ] Lôi Khung Linh Ngọc Uẩn Lôi
+1038	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+1038	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+1038	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+1038	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+1038	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+1038	5	2	100	3	272	0	273	0	274	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+1038	6	2	100	95	272	5	273	0	274	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+1038	7	2	100	0	272	100	273	0	274	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+1038	8	2	100	0	272	100	273	0	274	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+1038	9	2	100	0	272	0	273	100	274	[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi Giới
+1041	5	1	100	95	290	5	4	0	5	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+1041	6	1	100	50	290	50	4	0	5	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+1041	7	1	100	0	290	100	4	0	5	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+1041	8	1	100	0	290	50	4	50	5	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+1041	9	1	100	0	290	0	4	100	5	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+1041	5	2	100	3	284	0	285	0	286	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+1041	6	2	100	95	284	5	285	0	286	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+1041	7	2	100	0	284	100	285	0	286	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+1041	8	2	100	0	284	100	285	0	286	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn
+1041	9	2	100	0	284	0	285	100	286	[Thiên Tứ] Vụ ảo Thúc Tâm Chỉ Hoàn

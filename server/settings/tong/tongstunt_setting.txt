@@ -1,0 +1,8 @@
+﻿StuntID	StuntName	MaxMemberCnt	MaxStuntCntPer	Cycle	Consume	RightLimit	SkillID	Describe
+ID kỹ năng	Tên kỹ năng đặc biệt	Số người nhận cao nhất	Số lượng người nhận cao nhất	Bảo trì hàng tuần	Ngân sách cần để bảo trì	Hạn chế nhận: 1 là chỉ có cấp lãnh đạo nhận	Hiệu quả đặc biệt cột biểu tượng	Mô tả kỹ năng đặc biệt
+1	Phụng Hoàng ấn	300	2	4	6000	2	739	Phụng hoàng ấn là loại đá hiếm tại chốn thâm sơn, dùng để chế tạo trang bị, có thể giúp nâng cao xác suất thành công.
+2	Luyện võ hồn	300	5	4	6000	2	740	Một kỹ nghệ tạo tác, có thể giúp tăng thêm 40 điểm độ bền trên trang bị, giúp cho trang bị trở nên cứng cáp hơn.
+3	Vô Song Sát Trận	10	2	4	6000	1	741	Kỳ binh trận pháp ghi lại trong Võ Mộc Di Thư. Sau khi phát động có thể khiến cho những thành viên bang hội trong phạm vi nhất định giảm được trị PK.
+4	Đào Chu Tiền	300	1	4	6000	2	742	Sau khi sẽ khiến cho Boss và Thủy tặc đầu lĩnh trên độ thuyền rớt ấn Sát Giả nhiều hơn.
+5	Võ thần tứ phúc	2	2	4	6000	1	743	Sau khi nhận được Võ Thần Tứ Phúc, trong vòng 2 giờ sẽ được nhân đôi phần thưởng khi tham gia Tống Kim, nhiệm vụ tín sứ, thách thức thời gian, võ lâm liên đấu, nhiệm vụ Dã Tẩu, Đêm huy hoàng.
+7	Hoàng Kim Lệnh	2	2	4	6000	1	745	Lệnh bài Hoàng Kim, dùng để gọi ra các võ sỹ thần bí. Sau khi đánh bại võ sỹ sẽ nhận được bảo tàng mà hắn đang canh giữ.

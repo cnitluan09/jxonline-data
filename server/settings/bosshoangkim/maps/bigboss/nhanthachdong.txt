@@ -1,0 +1,5 @@
+﻿MAPID	POSX	POSY	MAPNAME
+10	1667	3055	Nhạn Thạch Động
+10	1773	2935	Nhạn Thạch Động
+10	1836	3082	Nhạn Thạch Động	
+10	1750	3193	Nhạn Thạch Động

@@ -1,0 +1,5 @@
+﻿MAPID	POSX	POSY	MAPNAME
+1	1799	3265	Phượng Tường
+1	1835	3024	Phượng Tường
+1	1436	2953	Phượng Tường
+1	1404	3338	Phượng Tường

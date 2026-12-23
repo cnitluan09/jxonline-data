@@ -1,0 +1,9 @@
+﻿经脉ID	经脉名称	存放经脉进度的任务变量
+1	Đốc Mạch	4001
+2	Nhâm Mạch	4002
+3	Xung Mạch	4003
+4	Đới Mạch	4004
+5	Âm Duy Mạch	4005
+6	Dương Duy Mạch	4006
+7	Âm Khiêu Mạch	4007
+8	Dương Khiêu Mạch	4008

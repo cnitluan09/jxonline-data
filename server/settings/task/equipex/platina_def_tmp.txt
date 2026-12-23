@@ -1,0 +1,195 @@
+﻿EQUIPNAME	PLATINAID	GOLDID	TASKRATE	RECOIN	
+[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão	1	1	4	2	
+[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa	2	2	2	2	
+[Thiên Tứ] Mộng Long Huyền Ti Phát đái	3	3	2	2	
+[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội	4	4	7	5	fixnew
+[Thiên Tứ] Phục Ma Tử Kim Côn	6	6	3	2	
+[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều	8	8	2	2	
+[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu	9	9	7	5	fixnew
+[Thiên Tứ] Phục Ma Phổ Độ Tăng hài	10	10	7	5	fixnew
+[Thiên Tứ] Tứ Không Giáng Ma Giới Đao	11	11	6	5	
+[Thiên Tứ] Tứ Không Hộ pháp Yêu đái	13	13	3	3	
+[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển	14	14	7	5	fixnew
+[Thiên Tứ] Tứ Không Giới Luật Pháp giới	15	15	7	5	fixnew
+[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy	16	16	8	6	
+[Thiên Tứ] Hám Thiên Uy Vũ Thúc yêu đái	18	18	7	5	fixnew
+[Thiên Tứ] Hám Thiên Hổ đầu Khẩn Thúc Uyển	19	19	3	1	
+[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa	20	20	3	3	
+[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương	21	21	8	5	
+[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải	22	22	3	3	
+[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song khấu	23	23	4	4	
+[Thiên Tứ] Kế Nghiệp Hỏa Vân Kỳ Lân Thủ 	24	24	7	5	fixnew
+[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao	26	26	6	3	
+[Thiên Tứ] Ngự Long Chiến Thần Phi Quải giáp	27	27	7	5	fixnew
+[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu hoàn	28	28	3	3	
+[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ hoàn	30	30	7	5	fixnew
+[Thiên Tứ] Vô Gian ỷ Thiên Kiếm	31	31	5	4	
+[Thiên Tứ] Vô Gian Phất Vân Ti đái	33	33	2.5	3	
+[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển	34	34	2.5	3	
+[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ 	35	35	7	5	fixnew
+[Thiên Tứ] Vô Ma Ma Ni quán	36	36	7	5	fixnew
+[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn	38	38	2.5	1	
+[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu	39	39	5	4	
+[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp hài	40	40	2.5	3	
+[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ 	43	43	7	5	fixnew
+[Thiên Tứ] Tê Hoàng Phụng Nghi Đao	46	46	5	5	
+[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái	48	48	2.5	3	
+[Thiên Tứ] Tê Hoàng Băng Tung Cẩm uyển	49	49	2.5	3	
+[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn	50	50	7	5	fixnew
+[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao	51	51	3	2	
+[Thiên Tứ] Bích Hải Hồng Linh Kim Ti đái	53	53	2	2	
+[Thiên Tứ] Bích Hải Hồng Lăng Ba	54	54	2	2	
+[Thiên Tứ] Bích Hải Khiên Tế Chỉ hoàn	55	55	7	5	fixnew
+[Thiên Tứ] U Lung Kim Xà Phát Đái	56	56	2.5	2	
+[Thiên Tứ] U Lung Thanh Ngô Triền yêu	58	58	7	5	fixnew
+[Thiên Tứ] U Lung Ngân Thềm Hộ Uyển	59	59	7	5	fixnew
+[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý 	60	60	5	2	
+[Thiên Tứ] Minh ảo Tà Sát Độc Nhận	61	61	4	3	
+[Thiên Tứ] Minh ảo U Độc ám Y	62	62	2.5	3	
+[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn	63	63	7	5	fixnew
+[Thiên Tứ] Minh ảo Hủ Cốt Hộ uyển	64	64	2.5	3	
+[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn	68	68	7	5	fixnew
+[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao	71	71	4	3	
+[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp	72	72	7	5	fixnew
+[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu	73	73	2	2	
+[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội	74	74	7	5	fixnew
+[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên	76	76	5	4	
+[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù 	77	77	2.5	3	
+[Thiên Tứ] Thiên Quang Sâm La Thúc Đái	78	78	7	5	fixnew
+[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn	80	80	2.5	1	
+[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn	81	81	4	3	
+[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc	83	83	2	2	
+[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội	84	84	7	5	fixnew
+[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý 	85	85	7	5	fixnew
+[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới	88	88	7	5	fixnew
+[Thiên Tứ] Đồng Cừu Giáng Long Cái Y	92	92	5	2	
+[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái	93	93	3	2	
+[Thiên Tứ] Đồng Cừu Kháng Long Hộ Uyển	94	94	2.5	2	
+[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ 	95	95	7	5	fixnew
+[Thiên Tứ] Địch Khái Lục Ngọc Trượng	96	96	4	5	
+[Thiên Tứ] Địch Khái Triền Mãng yêu đái	98	98	7	5	fixnew
+[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ uyển	99	99	2.5	2	
+[Thiên Tứ] Địch Khái Thảo Gian Thạch giới	100	100	7	5	fixnew
+[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương	101	101	4	3	
+[Thiên Tứ] Ma Sát Tàn Dương ảnh Huyết Giáp	102	102	2	2	
+[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu	103	103	7	5	fixnew
+[Thiên Tứ] Ma Sát Vân Long Thổ Châu giới	105	105	7	5	fixnew
+[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc	109	109	7	5	fixnew
+[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện	111	111	2.5	2	fix
+[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới	113	113	7	5	fixnew
+[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội	114	114	2	2	
+[Thiên Tứ] Ma Thị sơn Hải Phi Hồng Lý 	115	115	4	2	
+[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm	116	116	7	5	fix
+[Thiên Tứ] Lăng Nhạc Nộ Lôi Giới	118	118	3	2	
+[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội	119	119	2.5	2	
+[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng giới	120	120	3	1	
+[Thiên Tứ] Cập Phong Chân Vũ Kiếm	121	121	7	5	
+[Thiên Tứ] Cập Phong Tam Thanh Phù 	122	122	7	5	fixnew
+[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn cẩm	123	123	3.5	3	
+[Thiên Tứ] Cập Phong Thanh Tùng Pháp giới	125	125	7	5	fixnew
+[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết	126	126	5	4	
+[Thiên Tứ] Sương Tinh Thanh Phong Lũ đái	128	128	7	5	fixnew
+[Thiên Tứ] Sương Tinh Thiên Tinh Băng Tinh thủ 	129	129	7	5	fixnew
+[Thiên Tứ] Sương Tinh Phong Bạo chỉ hoàn	130	130	2.5	1	
+[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan	131	131	3	2	
+[Thiên Tứ] Lôi Khung Thiên Địa Hộ phù 	132	132	2	2	
+[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm đái	133	133	2.5	2	
+[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi giới	135	135	7	5	fixnew
+[Thiên Tứ] Vụ ảo Thúc Tâm chỉ hoàn	138	138	7	5	fixnew
+[Thiên Tứ] Mộng Long Chính Hồng Tăng Mão	905	905	4	2	
+[Thiên Tứ] Mộng Long Kim Ti Chính Hồng Cà Sa	906	906	2	2	
+[Thiên Tứ] Mộng Long Huyền Ti Phát đái	907	907	2	2	
+[Thiên Tứ] Mộng Long Phật Pháp Huyền Bội	908	908	7	5	fixnew
+[Thiên Tứ] Phục Ma Tử Kim Côn	910	910	3	2	
+[Thiên Tứ] Phục Ma Ô Kim Nhuyễn Điều	912	912	2	2	
+[Thiên Tứ] Phục Ma Phật Tâm Nhuyễn Khấu	913	913	7	5	fixnew
+[Thiên Tứ] Phục Ma Phổ Độ Tăng hài	914	914	7	5	fixnew
+[Thiên Tứ] Tứ Không Giáng Ma Giới Đao	915	915	6	5	
+[Thiên Tứ] Tứ Không Hộ pháp Yêu đái	917	917	3	3	
+[Thiên Tứ] Tứ Không Nhuyễn Bì Hộ Uyển	918	918	7	5	fixnew
+[Thiên Tứ] Tứ Không Giới Luật Pháp giới	919	919	7	5	fixnew
+[Thiên Tứ] Hám Thiên Kim Hoàn Đại Nhãn Thần Chùy	920	920	8	6	
+[Thiên Tứ] Hám Thiên Uy Vũ Thúc yêu đái	922	922	7	5	fixnew
+[Thiên Tứ] Hám Thiên Hổ đầu Khẩn Thúc Uyển	923	923	3	1	
+[Thiên Tứ] Hám Thiên Thừa Long Chiến Ngoa	924	924	3	3	
+[Thiên Tứ] Kế Nghiệp Bôn Lôi Toàn Long Thương	925	925	8	5	
+[Thiên Tứ] Kế Nghiệp Huyền Vũ Hoàng Kim Khải	926	926	3	3	
+[Thiên Tứ] Kế Nghiệp Bạch Hổ Vô Song khấu	927	927	4	4	
+[Thiên Tứ] Kế Nghiệp Hỏa Vân Kỳ Lân Thủ 	928	928	7	5	fixnew
+[Thiên Tứ] Ngự Long Lượng Ngân Bảo Đao	930	930	6	3	
+[Thiên Tứ] Ngự Long Chiến Thần Phi Quải giáp	931	931	7	5	fixnew
+[Thiên Tứ] Ngự Long Thiên Môn Thúc Yêu hoàn	932	932	3	3	
+[Thiên Tứ] Ngự Long Tuyệt Mệnh Chỉ hoàn	934	934	7	5	fixnew
+[Thiên Tứ] Vô Gian ỷ Thiên Kiếm	935	935	5	4	
+[Thiên Tứ] Vô Gian Phất Vân Ti đái	937	937	2.5	3	
+[Thiên Tứ] Vô Gian Cầm Vận Hộ Uyển	938	938	2.5	3	
+[Thiên Tứ] Vô Gian Bạch Ngọc Bàn Chỉ 	939	939	7	5	fixnew
+[Thiên Tứ] Vô Ma Ma Ni quán	940	940	7	5	fixnew
+[Thiên Tứ] Vô Ma Băng Tinh Chỉ Hoàn	942	942	2.5	1	
+[Thiên Tứ] Vô Ma Tẩy Tượng Ngọc Khấu	943	943	5	4	
+[Thiên Tứ] Vô Ma Hồng Truy Nhuyễn Tháp hài	944	944	2.5	3	
+[Thiên Tứ] Vô Trần Từ Bi Ngọc Ban Chỉ 	947	947	7	5	fixnew
+[Thiên Tứ] Tê Hoàng Phụng Nghi Đao	950	950	5	5	
+[Thiên Tứ] Tê Hoàng Phong Tuyết Bạch Vân Thúc Đái	952	952	2.5	3	
+[Thiên Tứ] Tê Hoàng Băng Tung Cẩm uyển	953	953	2.5	3	
+[Thiên Tứ] Tê Hoàng Thúy Ngọc Chỉ Hoàn	954	954	7	5	fixnew
+[Thiên Tứ] Bích Hải Uyên Ương Liên Hoàn Đao	955	955	3	2	
+[Thiên Tứ] Bích Hải Hồng Linh Kim Ti đái	957	957	2	2	
+[Thiên Tứ] Bích Hải Hồng Lăng Ba	958	958	2	2	
+[Thiên Tứ] Bích Hải Khiên Tế Chỉ hoàn	959	959	7	5	fixnew
+[Thiên Tứ] U Lung Kim Xà Phát Đái	960	960	2.5	2	
+[Thiên Tứ] U Lung Thanh Ngô Triền yêu	962	962	7	5	fixnew
+[Thiên Tứ] U Lung Ngân Thềm Hộ Uyển	963	963	7	5	fixnew
+[Thiên Tứ] U Lung Mặc Thù Nhuyễn Lý 	964	964	5	2	
+[Thiên Tứ] Minh ảo Tà Sát Độc Nhận	965	965	4	3	
+[Thiên Tứ] Minh ảo U Độc ám Y	966	966	2.5	3	
+[Thiên Tứ] Minh ảo Độc Yết Chỉ Hoàn	967	967	7	5	fixnew
+[Thiên Tứ] Minh ảo Hủ Cốt Hộ uyển	968	968	2.5	3	
+[Thiên Tứ] Chú Phược U ảo Chỉ Hoàn	972	972	7	5	fixnew
+[Thiên Tứ] Băng Hàn Đơn Chỉ Phi Đao	975	975	4	3	
+[Thiên Tứ] Băng Hàn Huyền Y Thúc Giáp	976	976	7	5	fixnew
+[Thiên Tứ] Băng Hàn Tâm Tiễn Yêu Khấu	977	977	2	2	
+[Thiên Tứ] Băng Hàn Huyền Thiên Băng Hỏa Bội	978	978	7	5	fixnew
+[Thiên Tứ] Thiên Quang Hoa Vũ Mạn Thiên	980	980	5	4	
+[Thiên Tứ] Thiên Quang Định Tâm Ngưng Thần Phù 	981	981	2.5	3	
+[Thiên Tứ] Thiên Quang Sâm La Thúc Đái	982	982	7	5	fixnew
+[Thiên Tứ] Thiên Quang Thúc Thiên Phược Địa Hoàn	984	984	2.5	1	
+[Thiên Tứ] Sâm Hoang Phi Tinh Đoạt Hồn	985	985	4	3	
+[Thiên Tứ] Sâm Hoang Hồn Giảo Yêu Thúc	987	987	2	2	
+[Thiên Tứ] Sâm Hoang Huyền Thiết Tương Ngọc Bội	988	988	7	5	fixnew
+[Thiên Tứ] Sâm Hoang Tinh Vẫn Phi Lý 	989	989	7	5	fixnew
+[Thiên Tứ] Địa Phách Tích Lịch Lôi Hỏa Giới	992	992	7	5	fixnew
+[Thiên Tứ] Đồng Cừu Giáng Long Cái Y	996	996	5	2	
+[Thiên Tứ] Đồng Cừu Tiềm Long Yêu Đái	997	997	3	2	
+[Thiên Tứ] Đồng Cừu Kháng Long Hộ Uyển	998	998	2.5	2	
+[Thiên Tứ] Đồng Cừu Kiến Long Ban Chỉ 	999	999	7	5	fixnew
+[Thiên Tứ] Địch Khái Lục Ngọc Trượng	1000	1000	4	5	
+[Thiên Tứ] Địch Khái Triền Mãng yêu đái	1002	1002	7	5	fixnew
+[Thiên Tứ] Địch Khái Cẩu Tích Bì Hộ uyển	1003	1003	2.5	2	
+[Thiên Tứ] Địch Khái Thảo Gian Thạch giới	1004	1004	7	5	fixnew
+[Thiên Tứ] Ma Sát Quỷ Cốc U Minh Thương	1005	1005	4	3	
+[Thiên Tứ] Ma Sát Tàn Dương ảnh Huyết Giáp	1006	1006	2	2	
+[Thiên Tứ] Ma Sát Xích Ký Tỏa Yêu Khấu	1007	1007	7	5	fixnew
+[Thiên Tứ] Ma Sát Vân Long Thổ Châu giới	1009	1009	7	5	fixnew
+[Thiên Tứ] Ma Hoàng Huyết Y Thú Trạc	1013	1013	7	5	fixnew
+[Thiên Tứ] Ma Thị Liệt Diệm Quán Miện	1015	1015	2.5	2	fix
+[Thiên Tứ] Ma Thị Nghiệp Hỏa U Minh Giới	1017	1017	7	5	fixnew
+[Thiên Tứ] Ma Thị Huyết Ngọc Thất Sát Bội	1018	1018	2	2	
+[Thiên Tứ] Ma Thị sơn Hải Phi Hồng Lý 	1019	1019	4	2	
+[Thiên Tứ] Lăng Nhạc Thái Cực Kiếm	1020	1020	7	5	fix
+[Thiên Tứ] Lăng Nhạc Nộ Lôi Giới	1022	1022	3	2	
+[Thiên Tứ] Lăng Nhạc Vô Cực Huyền Ngọc Bội	1023	1023	2.5	2	
+[Thiên Tứ] Lăng Nhạc Thiên Địa Huyền Hoàng giới	1024	1024	3	1	
+[Thiên Tứ] Cập Phong Chân Vũ Kiếm	1025	1025	7	5	
+[Thiên Tứ] Cập Phong Tam Thanh Phù 	1026	1026	7	5	fixnew
+[Thiên Tứ] Cập Phong Huyền Ti Tam Đoạn cẩm	1027	1027	3.5	3	
+[Thiên Tứ] Cập Phong Thanh Tùng Pháp giới	1029	1029	7	5	fixnew
+[Thiên Tứ] Sương Tinh Thiên Niên Hàn Thiết	1030	1030	5	4	
+[Thiên Tứ] Sương Tinh Thanh Phong Lũ đái	1032	1032	7	5	fixnew
+[Thiên Tứ] Sương Tinh Thiên Tinh Băng Tinh thủ 	1033	1033	7	5	fixnew
+[Thiên Tứ] Sương Tinh Phong Bạo chỉ hoàn	1034	1034	2.5	1	
+[Thiên Tứ] Lôi Khung Hàn Tùng Băng Bạch Quan	1035	1035	3	2	
+[Thiên Tứ] Lôi Khung Thiên Địa Hộ phù 	1036	1036	2	2	
+[Thiên Tứ] Lôi Khung Phong Lôi Thanh Cẩm đái	1037	1037	2.5	2	
+[Thiên Tứ] Lôi Khung Cửu Thiên Dẫn Lôi giới	1039	1039	7	5	fixnew
+[Thiên Tứ] Vụ ảo Thúc Tâm chỉ hoàn	1042	1042	7	5	fixnew

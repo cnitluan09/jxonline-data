@@ -1,0 +1,261 @@
+﻿szName	nQuality	nItemGenre	nDetailType	nParticularType	nLevel	nSeries	nLuckly	nRate
+Phiên Vũ 	0	0	10	7	1	5	0	40
+Phi Vân	0	0	10	8	1	5	0	40000
+Kim Quang Bắc Kinh Chi Mộng	1	0	197	0	0	0	0	100
+Kim Quang Nhã Điển Chi Hồn	1	0	202	0	0	0	0	100
+Thần bí khoáng thạch	0	6	1	398	1	0	0	50000
+Huyền tinh khoáng thạch cấp 6	0	6	1	147	6	0	0	150000
+Huyền tinh khoáng thạch cấp 7	0	6	1	147	7	0	0	223220
+Huyền tinh khoáng thạch cấp 8	0	6	1	147	8	0	0	20000
+Nến Bát trân phúc nguyệt	0	6	1	1817	1	0	0	300000
+Mảnh Tục Nghiệp Bạch Hổ Vô Song Khấu (1/6)	0	4	1146	1	1	0	0	240
+Mảnh Tục Nghiệp Bạch Hổ Vô Song Khấu (2/6)	0	4	1147	1	1	0	0	240
+Mảnh Tục Nghiệp Bạch Hổ Vô Song Khấu (3/6)	0	4	1148	1	1	0	0	240
+Mảnh Tục Nghiệp Bạch Hổ Vô Song Khấu (4/6)	0	4	1149	1	1	0	0	240
+Mảnh Tục Nghiệp Bạch Hổ Vô Song Khấu (5/6)	0	4	1150	1	1	0	0	240
+Mảnh Tục Nghiệp Bạch Hổ Vô Song Khấu (6/6)	0	4	1151	1	1	0	0	240
+Mảnh Vụ Hoán Hủ Cốt Hộ Uyển (1/6)	0	4	1194	1	1	0	0	180
+Mảnh Vụ Hoán Hủ Cốt Hộ Uyển (2/6)	0	4	1195	1	1	0	0	180
+Mảnh Vụ Hoán Hủ Cốt Hộ Uyển (3/6)	0	4	1196	1	1	0	0	180
+Mảnh Vụ Hoán Hủ Cốt Hộ Uyển (4/6)	0	4	1197	1	1	0	0	180
+Mảnh Vụ Hoán Hủ Cốt Hộ Uyển (5/6)	0	4	1198	1	1	0	0	180
+Mảnh Vụ Hoán Hủ Cốt Hộ Uyển (6/6)	0	4	1199	1	1	0	0	180
+Mảnh Địch Khái Cẩu Tích Bì Hộ Uyển (1/6)	0	4	1091	1	1	0	0	450
+Mảnh Địch Khái Cẩu Tích Bì Hộ Uyển (2/6)	0	4	1092	1	1	0	0	450
+Mảnh Địch Khái Cẩu Tích Bì Hộ Uyển (3/6)	0	4	1093	1	1	0	0	450
+Mảnh Địch Khái Cẩu Tích Bì Hộ Uyển (4/6)	0	4	1094	1	1	0	0	450
+Mảnh Địch Khái Cẩu Tích Bì Hộ Uyển (5/6)	0	4	1095	1	1	0	0	450
+Mảnh Địch Khái Cẩu Tích Bì Hộ Uyển (6/6)	0	4	1096	1	1	0	0	450
+Mảnh Tứ Không Hộ Pháp Yêu Đái (1/6)	0	4	1134	1	1	0	0	180
+Mảnh Tứ Không Hộ Pháp Yêu Đái (2/6)	0	4	1135	1	1	0	0	180
+Mảnh Tứ Không Hộ Pháp Yêu Đái (3/6)	0	4	1136	1	1	0	0	180
+Mảnh Tứ Không Hộ Pháp Yêu Đái (4/6)	0	4	1137	1	1	0	0	180
+Mảnh Tứ Không Hộ Pháp Yêu Đái (5/6)	0	4	1138	1	1	0	0	180
+Mảnh Tứ Không Hộ Pháp Yêu Đái (6/6)	0	4	1139	1	1	0	0	180
+Mảnh Vô Gian Phất Vân Ty Đái (1/6)	0	4	1158	1	1	0	0	360
+Mảnh Vô Gian Phất Vân Ty Đái (2/6)	0	4	1159	1	1	0	0	360
+Mảnh Vô Gian Phất Vân Ty Đái (3/6)	0	4	1160	1	1	0	0	360
+Mảnh Vô Gian Phất Vân Ty Đái (4/6)	0	4	1161	1	1	0	0	360
+Mảnh Vô Gian Phất Vân Ty Đái (5/6)	0	4	1162	1	1	0	0	360
+Mảnh Vô Gian Phất Vân Ty Đái (6/6)	0	4	1163	1	1	0	0	360
+Mảnh Băng Hàn Tâm Tiễn Yêu Khấu (1/6)	0	4	1206	1	1	0	0	180
+Mảnh Băng Hàn Tâm Tiễn Yêu Khấu (2/6)	0	4	1207	1	1	0	0	180
+Mảnh Băng Hàn Tâm Tiễn Yêu Khấu (3/6)	0	4	1208	1	1	0	0	180
+Mảnh Băng Hàn Tâm Tiễn Yêu Khấu (4/6)	0	4	1209	1	1	0	0	180
+Mảnh Băng Hàn Tâm Tiễn Yêu Khấu (5/6)	0	4	1210	1	1	0	0	180
+Mảnh Băng Hàn Tâm Tiễn Yêu Khấu (6/6)	0	4	1211	1	1	0	0	180
+Mảnh Lăng Nhạc Nộ Lôi Pháp Giới (1/6)	0	4	1260	1	1	0	0	1200
+Mảnh Lăng Nhạc Nộ Lôi Pháp Giới (2/6)	0	4	1261	1	1	0	0	1200
+Mảnh Lăng Nhạc Nộ Lôi Pháp Giới (3/6)	0	4	1262	1	1	0	0	1200
+Mảnh Lăng Nhạc Nộ Lôi Pháp Giới (4/6)	0	4	1263	1	1	0	0	1200
+Mảnh Lăng Nhạc Nộ Lôi Pháp Giới (5/6)	0	4	1264	1	1	0	0	1200
+Mảnh Lăng Nhạc Nộ Lôi Pháp Giới (6/6)	0	4	1265	1	1	0	0	1200
+Mảnh Thê Hoàng Phong Tuyết Bạch Vân Yêu Đái(1/6)	0	4	1176	1	1	0	0	120
+Mảnh Thê Hoàng Phong Tuyết Bạch Vân Yêu Đái(2/6)	0	4	1177	1	1	0	0	120
+Mảnh Thê Hoàng Phong Tuyết Bạch Vân Yêu Đái(3/6)	0	4	1178	1	1	0	0	120
+Mảnh Thê Hoàng Phong Tuyết Bạch Vân Yêu Đái(4/6)	0	4	1179	1	1	0	0	120
+Mảnh Thê Hoàng Phong Tuyết Bạch Vân Yêu Đái(5/6)	0	4	1180	1	1	0	0	120
+Mảnh Thê Hoàng Phong Tuyết Bạch Vân Yêu Đái(6/6)	0	4	1181	1	1	0	0	120
+Mảnh Sương Tinh Thanh Phong Lữ Đái (1/6)	0	4	1272	1	1	0	0	60
+Mảnh Sương Tinh Thanh Phong Lữ Đái (2/6)	0	4	1273	1	1	0	0	60
+Mảnh Sương Tinh Thanh Phong Lữ Đái (3/6)	0	4	1274	1	1	0	0	60
+Mảnh Sương Tinh Thanh Phong Lữ Đái (4/6)	0	4	1275	1	1	0	0	60
+Mảnh Sương Tinh Thanh Phong Lữ Đái (5/6)	0	4	1276	1	1	0	0	60
+Mảnh Sương Tinh Thanh Phong Lữ Đái (6/6)	0	4	1277	1	1	0	0	60
+Mảnh Ma Sát Tàn Dương ánh Huyết Giáp (1/6)	0	4	1097	1	1	0	0	120
+Mảnh Ma Sát Tàn Dương ánh Huyết Giáp (2/6)	0	4	1098	1	1	0	0	120
+Mảnh Ma Sát Tàn Dương ánh Huyết Giáp (3/6)	0	4	1099	1	1	0	0	120
+Mảnh Ma Sát Tàn Dương ánh Huyết Giáp (4/6)	0	4	1100	1	1	0	0	120
+Mảnh Ma Sát Tàn Dương ánh Huyết Giáp (5/6)	0	4	1101	1	1	0	0	120
+Mảnh Ma Sát Tàn Dương ánh Huyết Giáp (6/6)	0	4	1102	1	1	0	0	120
+Mảnh Tứ Không Giáng Ma Giới đao (1/9) 	0	4	585	1	1	0	0	1200
+Mảnh Tứ Không Giáng Ma Giới đao (2/9) 	0	4	586	1	1	0	0	1200
+Mảnh Tứ Không Giáng Ma Giới đao (3/9) 	0	4	587	1	1	0	0	1200
+Mảnh Tứ Không Giáng Ma Giới đao (4/9) 	0	4	588	1	1	0	0	1200
+Mảnh Tứ Không Giáng Ma Giới đao (5/9) 	0	4	589	1	1	0	0	1200
+Mảnh Tứ Không Giáng Ma Giới đao (6/9) 	0	4	590	1	1	0	0	1200
+Mảnh Tứ Không Giáng Ma Giới đao (7/9) 	0	4	591	1	1	0	0	1200
+Mảnh Tứ Không Giáng Ma Giới đao (8/9) 	0	4	592	1	1	0	0	1200
+Mảnh Tứ Không Giáng Ma Giới đao (9/9) 	0	4	593	1	1	0	0	1200
+Mảnh Phục Ma Tử Kim Côn (1/9) 	0	4	576	1	1	0	0	900
+Mảnh Phục Ma Tử Kim Côn (2/9) 	0	4	577	1	1	0	0	900
+Mảnh Phục Ma Tử Kim Côn (3/9) 	0	4	578	1	1	0	0	900
+Mảnh Phục Ma Tử Kim Côn (4/9) 	0	4	579	1	1	0	0	900
+Mảnh Phục Ma Tử Kim Côn (5/9) 	0	4	580	1	1	0	0	900
+Mảnh Phục Ma Tử Kim Côn (6/9) 	0	4	581	1	1	0	0	900
+Mảnh Phục Ma Tử Kim Côn (7/9) 	0	4	582	1	1	0	0	900
+Mảnh Phục Ma Tử Kim Côn (8/9) 	0	4	583	1	1	0	0	900
+Mảnh Phục Ma Tử Kim Côn (9/9) 	0	4	584	1	1	0	0	900
+Mảnh Đại Nhãn Thần Chùy (1/9) 	0	4	594	1	1	0	0	960
+Mảnh Đại Nhãn Thần Chùy (2/9) 	0	4	595	1	1	0	0	960
+Mảnh Đại Nhãn Thần Chùy (3/9) 	0	4	596	1	1	0	0	960
+Mảnh Đại Nhãn Thần Chùy (4/9) 	0	4	597	1	1	0	0	960
+Mảnh Đại Nhãn Thần Chùy (5/9) 	0	4	598	1	1	0	0	960
+Mảnh Đại Nhãn Thần Chùy (6/9) 	0	4	599	1	1	0	0	960
+Mảnh Đại Nhãn Thần Chùy (7/9) 	0	4	600	1	1	0	0	960
+Mảnh Đại Nhãn Thần Chùy (8/9) 	0	4	601	1	1	0	0	960
+Mảnh Đại Nhãn Thần Chùy (9/9) 	0	4	602	1	1	0	0	960
+Mảnh Bôn Lôi Toàn Long Thương (1/9) 	0	4	603	1	1	0	0	960
+Mảnh Bôn Lôi Toàn Long Thương (2/9) 	0	4	604	1	1	0	0	960
+Mảnh Bôn Lôi Toàn Long Thương (3/9) 	0	4	605	1	1	0	0	960
+Mảnh Bôn Lôi Toàn Long Thương (4/9) 	0	4	606	1	1	0	0	960
+Mảnh Bôn Lôi Toàn Long Thương (5/9) 	0	4	607	1	1	0	0	960
+Mảnh Bôn Lôi Toàn Long Thương (6/9) 	0	4	608	1	1	0	0	960
+Mảnh Bôn Lôi Toàn Long Thương (7/9) 	0	4	609	1	1	0	0	960
+Mảnh Bôn Lôi Toàn Long Thương (8/9) 	0	4	610	1	1	0	0	960
+Mảnh Bôn Lôi Toàn Long Thương (9/9) 	0	4	611	1	1	0	0	960
+Mảnh Lượng Ngân Bảo Đao (1/9) 	0	4	612	1	1	0	0	1200
+Mảnh Lượng Ngân Bảo Đao (2/9) 	0	4	613	1	1	0	0	1200
+Mảnh Lượng Ngân Bảo Đao (3/9) 	0	4	614	1	1	0	0	1200
+Mảnh Lượng Ngân Bảo Đao (4/9) 	0	4	615	1	1	0	0	1200
+Mảnh Lượng Ngân Bảo Đao (5/9) 	0	4	616	1	1	0	0	1200
+Mảnh Lượng Ngân Bảo Đao (6/9) 	0	4	617	1	1	0	0	1200
+Mảnh Lượng Ngân Bảo Đao (7/9) 	0	4	618	1	1	0	0	1200
+Mảnh Lượng Ngân Bảo Đao (8/9) 	0	4	619	1	1	0	0	1200
+Mảnh Lượng Ngân Bảo Đao (9/9) 	0	4	620	1	1	0	0	1200
+Mảnh U Lung Kim Xà Phát đái (1/6) 	0	4	825	1	1	0	0	1800
+Mảnh U Lung Kim Xà Phát đái (2/6) 	0	4	826	1	1	0	0	1800
+Mảnh U Lung Kim Xà Phát đái (3/6) 	0	4	827	1	1	0	0	1800
+Mảnh U Lung Kim Xà Phát đái (4/6) 	0	4	828	1	1	0	0	1800
+Mảnh U Lung Kim Xà Phát đái (5/6) 	0	4	829	1	1	0	0	1800
+Mảnh U Lung Kim Xà Phát đái (6/6) 	0	4	830	1	1	0	0	1800
+Mảnh Minh ảo Tà Sát Độc Nhận (1/9) 	0	4	648	1	1	0	0	1200
+Mảnh Minh ảo Tà Sát Độc Nhận (2/9) 	0	4	649	1	1	0	0	1200
+Mảnh Minh ảo Tà Sát Độc Nhận (3/9) 	0	4	650	1	1	0	0	1200
+Mảnh Minh ảo Tà Sát Độc Nhận (4/9) 	0	4	651	1	1	0	0	1200
+Mảnh Minh ảo Tà Sát Độc Nhận (5/9) 	0	4	652	1	1	0	0	1200
+Mảnh Minh ảo Tà Sát Độc Nhận (6/9) 	0	4	653	1	1	0	0	1200
+Mảnh Minh ảo Tà Sát Độc Nhận (7/9) 	0	4	654	1	1	0	0	1200
+Mảnh Minh ảo Tà Sát Độc Nhận (8/9) 	0	4	655	1	1	0	0	1200
+Mảnh Minh ảo Tà Sát Độc Nhận (9/9) 	0	4	656	1	1	0	0	1200
+Mảnh Hoa Vũ Mạn Thiên (1/9) 	0	4	657	1	1	0	0	120
+Mảnh Hoa Vũ Mạn Thiên (2/9) 	0	4	658	1	1	0	0	120
+Mảnh Hoa Vũ Mạn Thiên (3/9) 	0	4	659	1	1	0	0	120
+Mảnh Hoa Vũ Mạn Thiên (4/9) 	0	4	660	1	1	0	0	120
+Mảnh Hoa Vũ Mạn Thiên (5/9) 	0	4	661	1	1	0	0	120
+Mảnh Hoa Vũ Mạn Thiên (6/9) 	0	4	662	1	1	0	0	120
+Mảnh Hoa Vũ Mạn Thiên (7/9) 	0	4	663	1	1	0	0	120
+Mảnh Hoa Vũ Mạn Thiên (8/9) 	0	4	664	1	1	0	0	120
+Mảnh Hoa Vũ Mạn Thiên (9/9) 	0	4	665	1	1	0	0	120
+Mảnh Băng Hàn Đàn Chỉ Phi Đao (1/9)	0	4	980	1	1	0	0	1200
+Mảnh Băng Hàn Đàn Chỉ Phi Đao (2/9)	0	4	981	1	1	0	0	1200
+Mảnh Băng Hàn Đàn Chỉ Phi Đao (3/9)	0	4	982	1	1	0	0	1200
+Mảnh Băng Hàn Đàn Chỉ Phi Đao (4/9)	0	4	983	1	1	0	0	1200
+Mảnh Băng Hàn Đàn Chỉ Phi Đao (5/9)	0	4	984	1	1	0	0	1200
+Mảnh Băng Hàn Đàn Chỉ Phi Đao (6/9)	0	4	985	1	1	0	0	1200
+Mảnh Băng Hàn Đàn Chỉ Phi Đao (7/9)	0	4	986	1	1	0	0	1200
+Mảnh Băng Hàn Đàn Chỉ Phi Đao (8/9)	0	4	987	1	1	0	0	1200
+Mảnh Băng Hàn Đàn Chỉ Phi Đao (9/9)	0	4	988	1	1	0	0	1200
+Mảnh Phi Tinh Đoạt Hồn (1/9) 	0	4	666	1	1	0	0	900
+Mảnh Phi Tinh Đoạt Hồn (2/9) 	0	4	667	1	1	0	0	900
+Mảnh Phi Tinh Đoạt Hồn (3/9) 	0	4	668	1	1	0	0	900
+Mảnh Phi Tinh Đoạt Hồn (4/9) 	0	4	669	1	1	0	0	900
+Mảnh Phi Tinh Đoạt Hồn (5/9) 	0	4	670	1	1	0	0	900
+Mảnh Phi Tinh Đoạt Hồn (6/9) 	0	4	671	1	1	0	0	900
+Mảnh Phi Tinh Đoạt Hồn (7/9) 	0	4	672	1	1	0	0	900
+Mảnh Phi Tinh Đoạt Hồn (8/9) 	0	4	673	1	1	0	0	900
+Mảnh Phi Tinh Đoạt Hồn (9/9) 	0	4	674	1	1	0	0	900
+Mảnh Tẩy Tượng Ngọc Khấu (1/6) 	0	4	801	1	1	0	0	900
+Mảnh Tẩy Tượng Ngọc Khấu (2/6) 	0	4	802	1	1	0	0	900
+Mảnh Tẩy Tượng Ngọc Khấu (3/6) 	0	4	803	1	1	0	0	900
+Mảnh Tẩy Tượng Ngọc Khấu (4/6) 	0	4	804	1	1	0	0	900
+Mảnh Tẩy Tượng Ngọc Khấu (5/6) 	0	4	805	1	1	0	0	900
+Mảnh Tẩy Tượng Ngọc Khấu (6/6) 	0	4	806	1	1	0	0	900
+Mảnh Hồng Truy Nhuyễn Tháp hài (1/6) 	0	4	807	1	1	0	0	1200
+Mảnh Hồng Truy Nhuyễn Tháp hài (2/6) 	0	4	808	1	1	0	0	1200
+Mảnh Hồng Truy Nhuyễn Tháp hài (3/6) 	0	4	809	1	1	0	0	1200
+Mảnh Hồng Truy Nhuyễn Tháp hài (4/6) 	0	4	810	1	1	0	0	1200
+Mảnh Hồng Truy Nhuyễn Tháp hài (5/6) 	0	4	811	1	1	0	0	1200
+Mảnh Hồng Truy Nhuyễn Tháp hài (6/6) 	0	4	812	1	1	0	0	1200
+Mảnh Vô Gian ỷ Thiên Kiếm (1/9) 	0	4	621	1	1	0	0	600
+Mảnh Vô Gian ỷ Thiên Kiếm (2/9) 	0	4	622	1	1	0	0	600
+Mảnh Vô Gian ỷ Thiên Kiếm (3/9) 	0	4	623	1	1	0	0	600
+Mảnh Vô Gian ỷ Thiên Kiếm (4/9) 	0	4	624	1	1	0	0	600
+Mảnh Vô Gian ỷ Thiên Kiếm (5/9) 	0	4	625	1	1	0	0	600
+Mảnh Vô Gian ỷ Thiên Kiếm (6/9) 	0	4	626	1	1	0	0	600
+Mảnh Vô Gian ỷ Thiên Kiếm (7/9) 	0	4	627	1	1	0	0	600
+Mảnh Vô Gian ỷ Thiên Kiếm (8/9) 	0	4	628	1	1	0	0	600
+Mảnh Vô Gian ỷ Thiên Kiếm (9/9) 	0	4	629	1	1	0	0	600
+Mảnh Tê Hoàng Phụng Nghĩa Đao (1/9) 	0	4	630	1	1	0	0	1200
+Mảnh Tê Hoàng Phụng Nghĩa Đao (2/9) 	0	4	631	1	1	0	0	1200
+Mảnh Tê Hoàng Phụng Nghĩa Đao (3/9) 	0	4	632	1	1	0	0	1200
+Mảnh Tê Hoàng Phụng Nghĩa Đao (4/9) 	0	4	633	1	1	0	0	1200
+Mảnh Tê Hoàng Phụng Nghĩa Đao (5/9) 	0	4	634	1	1	0	0	1200
+Mảnh Tê Hoàng Phụng Nghĩa Đao (6/9) 	0	4	635	1	1	0	0	1200
+Mảnh Tê Hoàng Phụng Nghĩa Đao (7/9) 	0	4	636	1	1	0	0	1200
+Mảnh Tê Hoàng Phụng Nghĩa Đao (8/9) 	0	4	637	1	1	0	0	1200
+Mảnh Tê Hoàng Phụng Nghĩa Đao (9/9) 	0	4	638	1	1	0	0	1200
+Mảnh Thê Hoàng Băng Tuy Cẩm Uyển (1/6)	0	4	1055	1	1	0	0	1200
+Mảnh Thê Hoàng Băng Tuy Cẩm Uyển (2/6)	0	4	1056	1	1	0	0	1200
+Mảnh Thê Hoàng Băng Tuy Cẩm Uyển (3/6)	0	4	1057	1	1	0	0	1200
+Mảnh Thê Hoàng Băng Tuy Cẩm Uyển (4/6)	0	4	1058	1	1	0	0	1200
+Mảnh Thê Hoàng Băng Tuy Cẩm Uyển (5/6)	0	4	1059	1	1	0	0	1200
+Mảnh Thê Hoàng Băng Tuy Cẩm Uyển (6/6)	0	4	1060	1	1	0	0	1200
+Mảnh U Minh Thương (1/9) 	0	4	684	1	1	0	0	1200
+Mảnh U Minh Thương (2/9) 	0	4	685	1	1	0	0	1200
+Mảnh U Minh Thương (3/9) 	0	4	686	1	1	0	0	1200
+Mảnh U Minh Thương (4/9) 	0	4	687	1	1	0	0	1200
+Mảnh U Minh Thương (5/9) 	0	4	688	1	1	0	0	1200
+Mảnh U Minh Thương (6/9) 	0	4	689	1	1	0	0	1200
+Mảnh U Minh Thương (7/9) 	0	4	690	1	1	0	0	1200
+Mảnh U Minh Thương (8/9) 	0	4	691	1	1	0	0	1200
+Mảnh U Minh Thương (9/9) 	0	4	692	1	1	0	0	1200
+Mảnh Ma Thị sơn  Hải Phi Hồng Lý (1/6) 	0	4	873	1	1	0	0	1800
+Mảnh Ma Thị sơn  Hải Phi Hồng Lý (2/6) 	0	4	874	1	1	0	0	1800
+Mảnh Ma Thị sơn  Hải Phi Hồng Lý (3/6) 	0	4	875	1	1	0	0	1800
+Mảnh Ma Thị sơn  Hải Phi Hồng Lý (4/6) 	0	4	876	1	1	0	0	1800
+Mảnh Ma Thị sơn  Hải Phi Hồng Lý (5/6) 	0	4	877	1	1	0	0	1800
+Mảnh Ma Thị sơn  Hải Phi Hồng Lý (6/6) 	0	4	878	1	1	0	0	1800
+Mảnh Đồng Cừu Giáng Long Cái Y (1/6) 	0	4	849	1	1	0	0	3600
+Mảnh Đồng Cừu Giáng Long Cái Y (2/6) 	0	4	850	1	1	0	0	3600
+Mảnh Đồng Cừu Giáng Long Cái Y (3/6) 	0	4	851	1	1	0	0	3600
+Mảnh Đồng Cừu Giáng Long Cái Y (4/6) 	0	4	852	1	1	0	0	3600
+Mảnh Đồng Cừu Giáng Long Cái Y (5/6) 	0	4	853	1	1	0	0	3600
+Mảnh Đồng Cừu Giáng Long Cái Y (6/6) 	0	4	854	1	1	0	0	3600
+Mảnh Đồng Cừu Kháng Long Hộ Uyển (1/6) 	0	4	855	1	1	0	0	960
+Mảnh Đồng Cừu Kháng Long Hộ Uyển (2/6) 	0	4	856	1	1	0	0	960
+Mảnh Đồng Cừu Kháng Long Hộ Uyển (3/6) 	0	4	857	1	1	0	0	960
+Mảnh Đồng Cừu Kháng Long Hộ Uyển (4/6) 	0	4	858	1	1	0	0	960
+Mảnh Đồng Cừu Kháng Long Hộ Uyển (5/6) 	0	4	859	1	1	0	0	960
+Mảnh Đồng Cừu Kháng Long Hộ Uyển (6/6) 	0	4	860	1	1	0	0	960
+Mảnh Lục Ngọc Trượng (1/9) 	0	4	675	1	1	0	0	840
+Mảnh Lục Ngọc Trượng (2/9) 	0	4	676	1	1	0	0	840
+Mảnh Lục Ngọc Trượng (3/9) 	0	4	677	1	1	0	0	840
+Mảnh Lục Ngọc Trượng (4/9) 	0	4	678	1	1	0	0	840
+Mảnh Lục Ngọc Trượng (5/9) 	0	4	679	1	1	0	0	840
+Mảnh Lục Ngọc Trượng (6/9) 	0	4	680	1	1	0	0	840
+Mảnh Lục Ngọc Trượng (7/9) 	0	4	681	1	1	0	0	840
+Mảnh Lục Ngọc Trượng (8/9) 	0	4	682	1	1	0	0	840
+Mảnh Lục Ngọc Trượng (9/9) 	0	4	683	1	1	0	0	840
+Mảnh Lôi Khung Hàn Tùng Băng Bách Quán (1/6)	0	4	1004	1	1	0	0	240
+Mảnh Lôi Khung Hàn Tùng Băng Bách Quán (2/6)	0	4	1005	1	1	0	0	240
+Mảnh Lôi Khung Hàn Tùng Băng Bách Quán (3/6)	0	4	1006	1	1	0	0	240
+Mảnh Lôi Khung Hàn Tùng Băng Bách Quán (4/6)	0	4	1007	1	1	0	0	240
+Mảnh Lôi Khung Hàn Tùng Băng Bách Quán (5/6)	0	4	1008	1	1	0	0	240
+Mảnh Lôi Khung Hàn Tùng Băng Bách Quán (6/6)	0	4	1009	1	1	0	0	240
+Mảnh Thiên Niên Hàn Thiết (1/9) 	0	4	702	1	1	0	0	960
+Mảnh Thiên Niên Hàn Thiết (2/9) 	0	4	703	1	1	0	0	960
+Mảnh Thiên Niên Hàn Thiết (3/9) 	0	4	704	1	1	0	0	960
+Mảnh Thiên Niên Hàn Thiết (4/9) 	0	4	705	1	1	0	0	960
+Mảnh Thiên Niên Hàn Thiết (5/9) 	0	4	706	1	1	0	0	960
+Mảnh Thiên Niên Hàn Thiết (6/9) 	0	4	707	1	1	0	0	960
+Mảnh Thiên Niên Hàn Thiết (7/9) 	0	4	708	1	1	0	0	960
+Mảnh Thiên Niên Hàn Thiết (8/9) 	0	4	709	1	1	0	0	960
+Mảnh Thiên Niên Hàn Thiết (9/9) 	0	4	710	1	1	0	0	960
+Mảnh Chân Vũ Kiếm (1/9) 	0	4	693	1	1	0	0	360
+Mảnh Chân Vũ Kiếm (2/9) 	0	4	694	1	1	0	0	360
+Mảnh Chân Vũ Kiếm (3/9) 	0	4	695	1	1	0	0	360
+Mảnh Chân Vũ Kiếm (4/9) 	0	4	696	1	1	0	0	360
+Mảnh Chân Vũ Kiếm (5/9) 	0	4	697	1	1	0	0	360
+Mảnh Chân Vũ Kiếm (6/9) 	0	4	698	1	1	0	0	360
+Mảnh Chân Vũ Kiếm (7/9) 	0	4	699	1	1	0	0	360
+Mảnh Chân Vũ Kiếm (8/9) 	0	4	700	1	1	0	0	360
+Mảnh Chân Vũ Kiếm (9/9) 	0	4	701	1	1	0	0	360
+Mảnh Lăng Nhạc Vô Cực Huyền Ngọc Bội (1/6) 	0	4	879	1	1	0	0	600
+Mảnh Lăng Nhạc Vô Cực Huyền Ngọc Bội (2/6) 	0	4	880	1	1	0	0	600
+Mảnh Lăng Nhạc Vô Cực Huyền Ngọc Bội (3/6) 	0	4	881	1	1	0	0	600
+Mảnh Lăng Nhạc Vô Cực Huyền Ngọc Bội (4/6) 	0	4	882	1	1	0	0	600
+Mảnh Lăng Nhạc Vô Cực Huyền Ngọc Bội (5/6) 	0	4	883	1	1	0	0	600
+Mảnh Lăng Nhạc Vô Cực Huyền Ngọc Bội (6/6) 	0	4	884	1	1	0	0	600
+不中奖	-1	-1	-1	-1	-1	-1	-1	0
+总计	-1	-1	-1	-1	-1	-1	-1	1000000
