@@ -27,7 +27,7 @@ function main()
 	
 	tinsert(aryTalk, "<dec><npc>Thời thế loạn lạc, chư vị nên giữ đạo chính phái, tạo phúc chúng sinh. Có thế mới hi vọng trở thành một đại hiệp được mọi người ngưỡng mộ.");
 	--dinhhq_20110124:Vip acc 2011
-	tbVNG_VipAcc2011_VLTN:addDialog(aryTalk)
+-- [stripped post-SHXT] 	tbVNG_VipAcc2011_VLTN:addDialog(aryTalk)
 	
 	if ndate >= 2007042800 and ndate <= 2007051324 then
 	tinsert(aryTalk,"Hoạt động 30-4 và Quốc tế lao động/nanfangjiefangri_main");

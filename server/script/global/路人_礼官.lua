@@ -88,9 +88,9 @@ function main()
 	--[20110107]:Nhận thưởng giải đấu Phương Anh Hào
 	--	tbPAH122010_Head:addDialog(tbDailog)
 	--[20110124]:Vip account 2011
-	tbVNG_VipAcc2011_LeQuan:addDialog(tbDailog)
+-- [stripped post-SHXT] 	tbVNG_VipAcc2011_LeQuan:addDialog(tbDailog)
 	--[20110216]:THDNB8
-	tbVNG_THDNB8:AddDialog(tbDailog)
+-- [stripped post-SHXT] 	tbVNG_THDNB8:AddDialog(tbDailog)
 	--[20110225]: 8/3/2011
 	tbVNGWD2011_LeQuan:AddDialog(tbDailog)
 	--[20110311]: NPAH thang 02 2011
