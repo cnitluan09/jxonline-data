@@ -3,7 +3,7 @@
 
 function OnDeath()
 	UTask_wu = GetTask(10)
-	i = GetItemCount("Đầu người  ")
+	i = GetItemCount(85)
 	if (UTask_wu == 20*256+10) and (i < 7) and (random(0,99) < 80) then		-- 在任务中，按机率打出。
 		AddEventItem(85)
 		if (i >= 6) then

@@ -92,7 +92,7 @@ function main()
 	--[20110216]:THDNB8
 -- [stripped post-SHXT] 	tbVNG_THDNB8:AddDialog(tbDailog)
 	--[20110225]: 8/3/2011
-	tbVNGWD2011_LeQuan:AddDialog(tbDailog)
+-- [stripped post-SHXT] 	tbVNGWD2011_LeQuan:AddDialog(tbDailog)
 	--[20110311]: NPAH thang 02 2011
 	tbVNG_NPAH0211:AddDialog(tbDailog)
 	--Trao vòng hào quang VLMC2011 - Modified by DinhHQ - 20110523

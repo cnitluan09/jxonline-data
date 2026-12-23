@@ -11,7 +11,7 @@ function main()
 --	Uworld137 = GetTask(137)
 --	UTask_world13 = GetTask(13)
 	Uworld42 = GetTask(42)
-	tbTrainSkill150:ResetDailyTask()
+-- [stripped post-SHXT] 	tbTrainSkill150:ResetDailyTask()
 --	SetTaskTemp(1,0)		-- 复位，避免任何干扰
 	if (Uworld42 == 40) then					-- 小儿失踪任务
 		Talk(12,"","Vô danh đại sư! Ta đến tìm đứa bé mất tích ở Đại Lý, Bả Đạo Nhân giới thiệu ta đến! ","A di đà phật! Lão Tạp Mao này là người trong sạch. Không biết! Không biết. ","Mong đại sư từ bi bỏ qua, nói cho tại hạ biết!","Năm xưa lão nạp bị trục xuất khỏi sư môn,Phương Trượng Hà tăng có từ bi không","Không biết đại sự bị trục xuất vì lý do gì? ","Thật kỳ lạ! Ngươi hỏi nhiều làm gi?Ha! Ha! Lão nạp không những nói cho ngươi biết lý do trục xuất, mà còn sẽ tiết lộ về chuyện mất tích của đứa bé ","Ha! Ha! Thì ra hòa thượng đã phạm giới","Nói nhỏ thôi! A di đà phật! Thiện tai thiện tai!","Rượu thịt đã nếm qua, tâm không hướng Phật tổ nữa. Tham một chút không phải là cái sai quá lớn. ","Ha! Ha! Tốt! Ngươi hợp với ta đấy! Ta nói cho ngươi biết! Kỳ thực đứa bé ăn cắp đó không phải là người xấu gì, chẳng qua nó muốn làm một việc rất quan trọng, chỉ mượn một chút sau đó sẽ trả!","Đại sư! Mười mạng người không phải là đồ vật, nói mượn là sao?","Được! Ngươi đi tìm một người tên là Long Truy Vũ. Năm xưa hắn, ta, Phả Tạp Mao, thằng bé ăn cắp hợp lại thành 'Võ Lâm Tứ Kỳ'. Chỉ có hắn mới biết người kia hiện thời ở đâu")
@@ -41,7 +41,7 @@ function main()
 		
 		local tbOpt = {}
 		--- Thêm Nộp vật phẩm tăng độ tu luyên skill 150 -- Modified By NgaVN - 20121207
-		tinsert(tbOpt, {"Nộp vật phẩm Tu chân yếu quyết", tbTrainSkill150.LoadItem, {tbTrainSkill150}})
+-- [stripped post-SHXT] 		tinsert(tbOpt, {"Nộp vật phẩm Tu chân yếu quyết", tbTrainSkill150.LoadItem, {tbTrainSkill150}})
 		-- 进去之前需要判断 是否具有150级技能，否则不送
 		
 		-- Mở tính năng đưa ta đi Vô Danh Mật Cảnh - - Modified By NgaVN - 20121207

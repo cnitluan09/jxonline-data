@@ -7,7 +7,7 @@
 function main()
 
 	-- 剧情篇
-	if taskProcess_003_02:doTaskEntity()~=0 then return end;
+-- [stripped post-SHXT] 	if taskProcess_003_02:doTaskEntity()~=0 then return end;
 	if taskProcess_003_04:doTaskEntity()~=0 then return end;
 
 	-- 修炼篇
