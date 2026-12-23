@@ -4,6 +4,8 @@ Include("\\script\\task\\lv120skill\\head.lua")
 Include("\\script\\item\\skillbook.lua")
 
 function main(idxItem)
+	-- SHXT u33b: khong cap ky nang 120 cho Thien Nhan.
+	if GetLastFactionNumber() == 7 then return 1 end
 	
 	if GetLastFactionNumber()==-1 then	
 		Msg2Player("<color=yellow>Chưa gia nhập môn phái, không thể học kỹ năng này!<color>");

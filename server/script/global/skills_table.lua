@@ -964,7 +964,6 @@ function add_tr(lvl)			-- 根据任务等级加相应的天忍技能
 ---			end
 ---		end
 		if (HaveMagic(391) <= 0) then AddMagic(391) end		--90诅咒辅助技能
-		if (HaveMagic(715) <= 0) then AddMagic(715,20) end		--门派120技能
 		if (HaveMagic(1075) <= 0) then AddMagic(1075,20) end		--门派150技能
 		if (HaveMagic(1076) <= 0) then AddMagic(1076,20) end		--门派150技能
 		--AddItem(6,1,2841,1,0,0)
@@ -1721,7 +1720,7 @@ tbAllSkill = {
 		[5] = {364},
 		[6] = {143},
 		[7] = {142,148,150},
-		[9] = {361,362,391,715},
+		[9] = {361,362,391},
 	},
 	wudang = {
 		[1] = {153,155},

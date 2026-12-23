@@ -193,7 +193,7 @@ local tbFaction =
 		szShowName = "Thiên Nhẫn Giáo",
 		szFaction = "tianren",
 		nShortFaction = "tr",
-		tbSkill = {361, 362, 715, 1075, 1076,1226},
+		tbSkill = {361, 362, 1075, 1076,1226},
 		tbRank={81},
 	},
 	[9] =

@@ -92,7 +92,6 @@ tbSkill120 =
 	},
 	tianren = --thien nhan
 	{
-		{nID = 715}
 	},
 	wudang = --vo dang
 	{
