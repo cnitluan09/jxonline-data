@@ -1,12 +1,5 @@
 ﻿tbVNGWORDPOS= tbVNGWORDPOS or {}
 tbVNGWORDPOS.tbOtherMap = {
-		{523,1579,3121	,"Minh nguyệt trấn Tương Dương",},
-		{521,1579,3121	,"Minh nguyệt trấn Thành Đô",},
-		{520,1579,3121	,"Minh nguyệt trấn Phượng Tường",},
-		{525,1579,3121	,"Minh nguyệt trấn Đại Lý",},
-		{524,1579,3121	,"Minh nguyệt trấn Dương Châu",},
-		{522,1579,3121	,"Minh nguyệt trấn Biện Kinh",},
-		{526,1579,3121	,"Minh nguyệt trấn Lâm An",},
 		{55,1602,3125		,"Đào Hoa Nguyên",},
 	};
 
