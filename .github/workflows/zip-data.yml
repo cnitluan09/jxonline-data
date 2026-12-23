@@ -1,4 +1,4 @@
-name: Zip Data
+name: Release Data Zip
 
 on:
   push:
@@ -6,22 +6,35 @@ on:
       - main
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
-  zip-data:
+  release-data:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Compress data into zip
+      - name: Compress client and server into zips
         run: |
-          zip -r -q jxonline-data.zip . \
-            -x ".git/*" ".github/*" ".gitignore" "jxonline-data.zip"
-          ls -lh jxonline-data.zip
+          zip -r -q client.zip client -x "client/skill_binds/*"
+          zip -r -q server.zip server
+          ls -lh client.zip server.zip
 
-      - name: Upload zip artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: jxonline-data
-          path: jxonline-data.zip
-          retention-days: 30
+      - name: Create or update latest GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="latest"
+          TITLE="JXOnline Data (latest - ${GITHUB_SHA::7})"
+          NOTES="Tự động đóng gói từ commit \`${GITHUB_SHA}\` trên nhánh \`main\`."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" client.zip server.zip --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES" --target "$GITHUB_SHA"
+          else
+            gh release create "$TAG" client.zip server.zip \
+              --title "$TITLE" \
+              --notes "$NOTES" \
+              --target "$GITHUB_SHA"
+          fi
