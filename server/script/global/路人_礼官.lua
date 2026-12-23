@@ -94,10 +94,10 @@ function main()
 	--[20110225]: 8/3/2011
 -- [stripped post-SHXT] 	tbVNGWD2011_LeQuan:AddDialog(tbDailog)
 	--[20110311]: NPAH thang 02 2011
-	tbVNG_NPAH0211:AddDialog(tbDailog)
+-- [stripped post-SHXT] 	tbVNG_NPAH0211:AddDialog(tbDailog)
 	--Trao vòng hào quang VLMC2011 - Modified by DinhHQ - 20110523
-	tbVLMC2011_Tittle:AddDialog(tbDailog)
-	tbVngToolAward:AddDialog(tbDailog)	
+-- [stripped post-SHXT] 	tbVLMC2011_Tittle:AddDialog(tbDailog)
+-- [stripped post-SHXT] 	tbVngToolAward:AddDialog(tbDailog)	
 	G_ACTIVITY:OnMessage("ClickNpc", tbDailog, nNpcIndex)
 	--弹出对话框
 	tbDailog:AddOptEntry("Đêm Huy Hoàng", onGreat_Night)
@@ -107,7 +107,7 @@ function main()
 --	if (VH_ActiveDay()==1) then
 --		tbDailog:AddOptEntry("Ta đến đổi vật phẩm event tháng 8", ExChangeItem_main)
 --	end
-	tbDailog:AddOptEntry("Mở Pass Rương", ResetBox.ShowDialog, {ResetBox})
+-- [stripped post-SHXT] 	tbDailog:AddOptEntry("Mở Pass Rương", ResetBox.ShowDialog, {ResetBox})
 	
 	--tinhpn 20101022: Event Thang 10
 --	if (Event201010:IsActive() == 1) then
