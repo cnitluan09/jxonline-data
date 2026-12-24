@@ -827,10 +827,6 @@ function add_em(lvl)			-- 根据任务等级加相应的峨嵋技能
 ---			end
 ---		end
 		if (HaveMagic(332) <= 0) then AddMagic(332) end		--90诅咒辅助技能
-		if (HaveMagic(712) <= 0) then AddMagic(712,20) end		--门派120技能
-		if (HaveMagic(1061) <= 0) then AddMagic(1061,20) end		--门派150技能
-		if (HaveMagic(1062) <= 0) then AddMagic(1062,20) end		--门派150技能
-		if (HaveMagic(1114) <= 0) then AddMagic(1114,20) end		--门派150技能
 		--AddItem(6,1,2841,1,0,0)
 	end
 end
@@ -1684,7 +1680,7 @@ tbAllSkill = {
 		[5] = {86},
 		[6] = {92},
 		[7] = {88,91,252,282},
-		[9] = {328,332,380,712},
+		[9] = {328,332,380},
 	},
 	cuiyan = {
 		[1] = {99,102},
