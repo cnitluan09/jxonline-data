@@ -888,11 +888,8 @@ function add_cy(lvl)			-- 根据任务等级加相应的翠烟技能
 		end
 	end
 	if (lvl >= 90) then		-- 90级任务（加90级技能）
-		if (HaveMagic(336) <= 0) then AddMagic(336,20) end		--冰踪无影[336]（90级）
-		if (HaveMagic(337) <= 0) then AddMagic(337,20) end		--冰心仙子[337]（90级）
-		if (HaveMagic(713) <= 0) then AddMagic(713,20) end		--门派120技能
-		if (HaveMagic(1063) <= 0) then AddMagic(1063,20) end		--门派150技能
-		if (HaveMagic(1065) <= 0) then AddMagic(1065,20) end		--门派150技能
+		if (HaveMagic(336) <= 0) then AddMagic(336,1) end		--冰踪无影[336]（90级）
+		if (HaveMagic(337) <= 0) then AddMagic(337,1) end		--冰心仙子[337]（90级）
 		--AddItem(6,1,2841,1,0,0)
 	end
 end

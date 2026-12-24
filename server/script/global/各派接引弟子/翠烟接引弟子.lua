@@ -88,7 +88,7 @@ function go()
 --	nt_setTask(6,80*256)
 --	SetRank(67)
 --	Msg2Player("欢迎你加入翠烟门，测试中直接学会本门所有技能。")
-	add_cy(GetLevel())			-- 调用skills_table.lua中的函数，参数为学到多少级技能。
+	add_cy(10)			-- 调用skills_table.lua中的函数，参数为学到多少级技能。
 -- 结束
 	Msg2Player("Hoan nghênh bạn gia nhập Thúy Yên môn! Trở thành Hoa Tỳ. Họcđược Phong Hoa Tuyết Nguyệt, Phong Quyển Tàn Tuyết")
 	AddNote("gia nhập Thúy Yên môn, trở thành Hoa Tỳ ")
