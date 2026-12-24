@@ -18,7 +18,6 @@ function main()
 	end
 	local tbDailog = DailogClass:new(szNpcName)
 	tbDailog.szTitleMsg = "<npc>Gần đây ta có rất nhiều việc giải quyết, ngươi đến đây có việc gì."
-	tbDailog:AddOptEntry("Nhiệm vụ kỹ năng cấp 150", dailog150skill)
 	tbDailog:AddOptEntry("Muốn thỉnh giáo việc khác", org_dailog)
 	EventSys:GetType("AddNpcOption"):OnEvent(szNpcName,tbDailog , nNpcIndex)
 	tbDailog:Show()

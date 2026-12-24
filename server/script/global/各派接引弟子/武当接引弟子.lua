@@ -81,7 +81,7 @@ function go()
 --	nt_setTask(5,80*256)
 --	SetRank(73)
 --	Msg2Player("欢迎你加入武当派，测试中直接学会本门所有技能。")
-	add_wd(GetLevel())		-- 调用skills_table.lua中的函数，参数为学到多少级技能。
+	add_wd(10)		-- 调用skills_table.lua中的函数，参数为学到多少级技能。
 -- 结束
 	Msg2Player("Hoan nghên bạn gia nhập Võ Đang phái! Hãy bắt đầu từ một Đạo đồng! Học được võ công Nộ Lôi Chỉ, Thương hải Minh Nguyệt!")
 	AddNote("gia nhập Võ Đang phái, trở thành Đạo đồng!")

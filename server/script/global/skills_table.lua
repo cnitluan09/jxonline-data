@@ -1082,11 +1082,8 @@ function add_wd(lvl)			-- 根据任务等级加相应的武当技能
 		end
 	end
 	if (lvl >= 90) then		-- 90级任务（加90级技能）
-		if (HaveMagic(365) <= 0) then AddMagic(365,20) end		--天地无极[365]（90级）
-		if (HaveMagic(368) <= 0) then AddMagic(368,20) end		--人剑合一[368]（90级）
-		if (HaveMagic(716) <= 0) then AddMagic(716,20) end		--门派120技能
-		if (HaveMagic(1078) <= 0) then AddMagic(1078,20) end		--门派150技能
-		if (HaveMagic(1079) <= 0) then AddMagic(1079,20) end		--门派150技能
+		if (HaveMagic(365) <= 0) then AddMagic(365,1) end		--天地无极[365]（90级）
+		if (HaveMagic(368) <= 0) then AddMagic(368,1) end		--人剑合一[368]（90级）
 		--AddItem(6,1,2841,1,0,0)
 	end
 end
