@@ -428,8 +428,8 @@ Tiền đồng	4	417	\spr\item\tongqian.spr	373	1	1	Một số tiền đồng, c
 “Tửu”	4	426	\spr\item\questkey\zq_icon_013.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Tửu”. 	1
 “Thời”	4	427	\spr\item\questkey\zq_icon_014.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Thời”. 	1
 “Thái ”	4	428	\spr\item\questkey\zq_icon_015.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ“Thái ”. 	1
-"V驍 	4	429	\spr\item\questkey\zq_icon_016.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ"Vũ ”. 	1
+"Vũ”	4	429	\spr\item\questkey\zq_icon_016.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ"Vũ ”. 	1
 "Tại” 	4	430	\spr\item\questkey\zq_icon_017.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ"Tại”. 	1
 "Nhân” 	4	431	\spr\item\questkey\zq_icon_018.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ"Nhân”. 	1
-"T瓟 	4	432	\spr\item\questkey\zq_icon_019.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ"Tư”. 	1
+"Tư”	4	432	\spr\item\questkey\zq_icon_019.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ"Tư”. 	1
 "Quyên” 	4	433	\spr\item\questkey\zq_icon_020.spr	378	1	1	Một mảnh giấy xé từ một bài thơ đã tản lạc khắp nơi, bên trên có viết một chữ"Quyên”. 	1
